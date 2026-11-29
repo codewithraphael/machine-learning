@@ -1,5 +1,5 @@
-from sklearn.model_selection import RandomizedSearchCV, GridSearchCV, KFold, cross_val_score
-from sklearn.metrics import accuracy_score, r2_score, mean_absolute_error, mean_squared_error, root_mean_squared_error
+from sklearn.model_selection import KFold, cross_val_score, RandomizedSearchCV, GridSearchCV
+from sklearn.metrics import r2_score, mean_absolute_error, mean_squared_error, root_mean_squared_error
 
 from config import RANDOM_STATE
 
@@ -7,7 +7,7 @@ def evaluate_models(name, pipe, x_train, y_train, x_test, y_test):
 
     y_pred = pipe.predict(x_test)
     train_score = pipe.score(x_train, y_train)
-    accuracy = accuracy_score(y_test, y_pred)
+    test_score = pipe.score(x_test, y_test)
     r2 = r2_score(y_test, y_pred)
     mae = mean_absolute_error(y_test, y_pred)
     mse = mean_squared_error(y_test, y_pred)
@@ -21,7 +21,7 @@ def evaluate_models(name, pipe, x_train, y_train, x_test, y_test):
     print('='*100)
 
     print(f'\n ==== TRAIN SCORE ==== \n {train_score:.2f}')
-    print(f'\n ==== ACCURACY ==== \n {accuracy:.3f}')
+    print(f'\n ==== TEST SCORE ==== \n {test_score:.3f}')
     print(f'\n ==== COEFFICIENT OF DETERMINATION (R2) ==== \n {r2:.3f}')
     print(f'\n ==== MEAN ABSOLUTE ERROR ==== \n {mae:.3f}')
     print(f'\n ==== MEAN SQUARED ERROR ==== \n {mse:.3f}')
@@ -31,7 +31,7 @@ def evaluate_models(name, pipe, x_train, y_train, x_test, y_test):
 
     return {
         'TRAIN SCORE': train_score,
-        'ACCURACY': accuracy,
+        'TEST SCORE': test_score,
         'R2': r2,
         'MAE': mae,
         'MSE': mse,
