@@ -36,7 +36,7 @@ def train_models(x_train, y_train, preprocessor):
         'EXTRA TREE REGRESSOR': ExtraTreeRegressor(random_state = RANDOM_STATE),
         'KNEIGHORS REGRESSOR': KNeighborsRegressor(n_neighbors=5),
         'SUPPORT VECTOR REGRESSOR': SVR(),
-        'MULTILAYER PERCEPTRON': MLPRegressor(random_state = RANDOM_STATE),
+        'MULTILAYER PERCEPTRON': MLPRegressor(hidden_layer_sizes=5 ,random_state = RANDOM_STATE),
         'XGBOOST REGRESSOR': XGBRegressor(random_state = RANDOM_STATE)
 
     }
