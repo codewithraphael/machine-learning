@@ -26,7 +26,8 @@ def eda(data: pd.DataFrame) -> None:
     print(data.head(10))
 
     print(f'\n ==== SHAPE OF DATASET ==== \n {data.shape}')
-    print(f'\n ==== DATASET INFORMATION ====  \n {data.info()}')
+    print(f'\n ==== DATASET INFORMATION ====  \n')
+    print(data.info())
     print(f'\n ==== MISSING VALUES ==== \n {data.isnull().sum().sort_values(ascending=False)}')
     print(f'\n ==== DUPLICATE VALUES ==== \n {data.duplicated().sum()}')
     print(f'\n ==== SUMMARY STATISTICS ==== \n {data.describe()}')
