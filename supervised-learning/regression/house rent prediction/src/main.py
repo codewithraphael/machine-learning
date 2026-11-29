@@ -22,7 +22,7 @@ from train import (
     train_models
 )
 
-
+from evaluation import evaluate_models
 
 import warnings; warnings.filterwarnings('ignore')
 
@@ -38,6 +38,15 @@ def main():
     preprocessor = preprocess_data()
     x_train, x_test, y_train, y_test = split_features(data)
     trained_models = train_models(x_train, y_train, preprocessor)
+
+    result = {}
+
+    for name, pipe in trained_models.items():
+        metrics = evaluate_models(name, pipe, x_train, y_train, x_test, y_test)
+        result[name] = metrics
+
+
+
 
 if __name__ == '__main__':
     main()
