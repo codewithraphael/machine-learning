@@ -1,7 +1,9 @@
+import pandas as pd
+
 import joblib
 from pathlib import Path
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI
 from pydantic import BaseModel
 
 
@@ -15,7 +17,20 @@ app = FastAPI()
 
 class BikeDemand(BaseModel):
 
-    
+    season: int
+    year: int
+    month: int
+    hour: int
+    is_holiday: int
+    weekday: int
+    is_workingday: int
+    weather_condition: int
+    temp: float
+    atemp: float
+    humidity: float
+    windspeed: float
+    casual: int
+    registered: int
 
 
 
@@ -36,5 +51,13 @@ def about():
 
 @app.post('/predict')
 async def predict(data: BikeDemand):
-    pass
-    
+
+    features = pd.DataFrame([
+        data.model_dump()
+    ])
+
+    prediction = model.predict(features)
+
+    return {
+        'predicted rent': int(prediction[0])
+    }
