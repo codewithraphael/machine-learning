@@ -184,7 +184,7 @@ def select_features(hourly_data):
     splitting the dataset chronoligically should be used
     '''
 
-    X = hourly_data.drop(columns=['total_count', 'casual', 'registered', 'date', 'rec_id'])
+    X = hourly_data.drop(columns=['total_count', 'date', 'rec_id'])
     y = hourly_data['total_count']
 
 
