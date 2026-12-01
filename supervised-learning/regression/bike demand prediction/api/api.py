@@ -34,9 +34,9 @@ class BikeDemand(BaseModel):
 
 
 
-@app.get('/') # retrieve information from server
+@app.get('/home') # retrieve information from server
 def root():
-    return { 'message': 'api is live'}
+    return { 'message': 'hour bike demand api is live'}
 
 
 
