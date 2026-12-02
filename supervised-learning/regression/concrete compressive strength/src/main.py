@@ -2,6 +2,8 @@ import os
 
 import pandas as pd
 import numpy as np
+import openpyxl
+import csv
 
 import matplotlib.pyplot as plt
 import seaborn as sns; sns.set_theme()
@@ -16,7 +18,7 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.metrics import mean_squared_error, mean_absolute_error, root_mean_squared_error, silhouette_score
 from sklearn.decomposition import PCA
 
-from xgboost import XGBRegressor
+from xgboost import XGBRegressor, data
 
 import warnings
 warnings.filterwarnings("ignore")
@@ -30,8 +32,19 @@ PLOTS_DIR.mkdir(exist_ok=True)
 #  LOADING DATASET
 # =========================
 
-def load_data(filepath):
-    data = pd.read_excel(filepath)
+def load_data(filepath, csv_file):
+
+    workbook = openpyxl.load_workbook(filepath)
+
+    worksheet = workbook.active
+
+    with open(csv_file, 'w', newline='') as f:
+        csvwriter = csv.writer(f)
+
+        for row in worksheet.iter_rows(values_only=True):
+            csvwriter.writerow(row)
+
+            data = csv_file
 
     return data
 
@@ -204,7 +217,7 @@ def evaluate(X, y, X_train, X_test, y_train, y_test, trained_models):
         mse = mean_squared_error(y_test, y_pred)
         rmse = root_mean_squared_error(y_test, y_pred)    
         skf = KFold(n_splits=5, shuffle=True, random_state=42)
-        cv = cross_val_score(model, X, y, cv=skf, scoring='r2')
+        cv = cross_val_score(model, X_train, y_train, cv=skf, scoring='r2')
             
 
 
@@ -238,7 +251,7 @@ def save_model(trained_models):
 def main():
 
     filepath = '../data/concrete_data.xls'
-    data = load_data(filepath)
+    data = load_data(filepath, csv_file='concrete_data.csv')
 
     eda(data)
 
