@@ -30,3 +30,25 @@ NUM_COLUMNS = [
     'previous_defaults',
     'marital_status_change'
 ]
+
+REQUIRED_COLUMNS = [
+    'Gender',
+    'Education Level',
+    'marital Status',
+    'Loan Purpose',
+    'Employment Status',
+    'Payment History',
+    'City',
+    'State',
+    'Country',
+    'Age',
+    'Income',
+    'Credit Score',
+    'Loan Amount',
+    'Year At Current Job',
+    'Debt-to-Income Ratio',
+    'Assets Value',
+    'Number of Dependents',
+    'Previous Defaults',
+    'Marital Status Change'
+]
