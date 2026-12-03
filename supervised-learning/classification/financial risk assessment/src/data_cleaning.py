@@ -23,7 +23,7 @@ def clean_data(data: pd.DataFrame) -> pd.DataFrame:
 
     data = data.rename(
         columns={
-            col: col.lower().replace({' ', '_'}, {'-', '_'}).strip()
+            col: col.lower().replace(' ', '_').replace('-', '_').strip()
             for col in REQUIRED_COLUMNS
             if col in data
         }
