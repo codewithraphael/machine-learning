@@ -53,3 +53,5 @@ REQUIRED_COLUMNS = [
     'Marital Status Change',
     'Risk Rating'
 ]
+
+RANDOM_STATE = 42
