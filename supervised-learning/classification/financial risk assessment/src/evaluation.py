@@ -114,7 +114,7 @@ def plot_pipe_comparison(trained_pipes, X_test, y_test):
         return
 
     comparison = []
-    for name, pipe in trained_pipes.items():
+    for name, pipe in trained_models.items():
         y_pred = pipe.predict(X_test)
         precision, recall, f1, _ = precision_recall_fscore_support(
             y_test,
