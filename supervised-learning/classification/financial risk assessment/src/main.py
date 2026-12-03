@@ -19,7 +19,7 @@ def main():
     validate_data(data)
     eda(data)
     data = clean_data(data)
-    X_train, X_test, y_train, y_test, label_encoder = feature_selection(data)
+    X_train, X_test, y_train, y_test = feature_selection(data)
     transformer = preprocess_data()
     trained_models = train_model(transformer, X_train, y_train)
 
