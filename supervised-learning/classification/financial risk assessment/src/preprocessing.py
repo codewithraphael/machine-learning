@@ -6,13 +6,13 @@ from sklearn.pipeline import Pipeline
 
 import pandas as pd
 
-from config import CAT_COLUMNS, NUM_COLUMNS, RANDOM_STATE
+from config import CAT_COLUMNS, NUM_COLUMNS, RANDOM_STATE, TARGET_COLUMN
 
 
 def feature_selection(data):
 
-    X = data.drop(columns=['risk_rating'], axis=1)
-    y = data['risk_rating']
+    X = data.drop(columns=[TARGET_COLUMN])
+    y = data[TARGET_COLUMN]
 
     X_train, X_test, y_train, y_test = train_test_split(
         X, y, test_size=0.2, random_state=RANDOM_STATE, stratify=y
