@@ -3,42 +3,107 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Concrete Compressive Strength Prediction</title>
+    <meta name="theme-color" content="#f3f5f2">
+    <title>Concrete Strength | MixLab</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-    <div class="container">
-        <h1>Concrete Compressive Strength Prediction</h1>
-        <form id="prediction-form">
-            <label for="cement">Cement (kg/m³):</label>
-            <input type="number" id="cement" name="cement" min="0" step="any" required>
+    <main class="app-shell">
+        <header class="site-header">
+            <a class="brand" href="#" aria-label="MixLab home">
+                <span class="brand-mark" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                </span>
+                <span>mix<span class="brand-accent">lab</span></span>
+            </a>
+            <span class="header-note"><span class="status-dot"></span> Concrete strength estimator</span>
+        </header>
 
-            <label for="slag">Blast Furnace Slag (kg/m³):</label>
-            <input type="number" id="slag" name="slag" min="0" step="any" required>
+        <div class="workspace">
+            <section class="intro-panel" aria-labelledby="page-title">
+                <div class="eyebrow"><span class="eyebrow-line"></span> MATERIALS INTELLIGENCE</div>
+                <h1 id="page-title">Build a stronger mix.</h1>
+                <p class="intro-copy">Estimate concrete compressive strength from your mix proportions and curing age.</p>
 
-            <label for="flyash">Fly Ash (kg/m³):</label>
-            <input type="number" id="flyash" name="flyash" min="0" step="any" required>
+                <div class="intro-divider"></div>
+                <p class="panel-caption">A clear view of your mix</p>
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <span class="feature-icon" aria-hidden="true">01</span>
+                        <span><strong>8 mix inputs</strong><small>Seven ingredients and curing age</small></span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon" aria-hidden="true">02</span>
+                        <span><strong>Consistent units</strong><small>Ingredient quantities in kg/m³</small></span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon" aria-hidden="true">03</span>
+                        <span><strong>Instant estimate</strong><small>Strength reported in MPa</small></span>
+                    </div>
+                </div>
+                <p class="panel-footnote">For learning and estimation. Validate mix designs with appropriate testing.</p>
+            </section>
 
-            <label for="water">Water (kg/m³):</label>
-            <input type="number" id="water" name="water" min="0" step="any" required>
+            <section class="calculator-card" aria-labelledby="form-title">
+                <div class="card-heading">
+                    <div>
+                        <p class="section-kicker">MIX PROPORTIONS</p>
+                        <h2 id="form-title">Enter your ingredients</h2>
+                    </div>
+                    <span class="required-note"><span aria-hidden="true">*</span> Required</span>
+                </div>
 
-            <label for="superplasticizer">Superplasticizer (kg/m³):</label>
-            <input type="number" id="superplasticizer" name="superplasticizer" min="0" step="any" required>
+                <form id="prediction-form">
+                    <div class="fields-grid">
+                        <div class="field">
+                            <label for="cement">Cement <span class="field-unit">kg/m³</span></label>
+                            <input type="number" id="cement" name="cement" min="0" step="any" placeholder="e.g. 350" inputmode="decimal" required>
+                        </div>
+                        <div class="field">
+                            <label for="blast_furnace_slag">Blast furnace slag <span class="field-unit">kg/m³</span></label>
+                            <input type="number" id="blast_furnace_slag" name="blast_furnace_slag" min="0" step="any" placeholder="e.g. 0" inputmode="decimal" required>
+                        </div>
+                        <div class="field">
+                            <label for="fly_ash">Fly ash <span class="field-unit">kg/m³</span></label>
+                            <input type="number" id="fly_ash" name="fly_ash" min="0" step="any" placeholder="e.g. 0" inputmode="decimal" required>
+                        </div>
+                        <div class="field">
+                            <label for="water">Water <span class="field-unit">kg/m³</span></label>
+                            <input type="number" id="water" name="water" min="0" step="any" placeholder="e.g. 180" inputmode="decimal" required>
+                        </div>
+                        <div class="field">
+                            <label for="superplasticizer">Superplasticizer <span class="field-unit">kg/m³</span></label>
+                            <input type="number" id="superplasticizer" name="superplasticizer" min="0" step="any" placeholder="e.g. 10" inputmode="decimal" required>
+                        </div>
+                        <div class="field">
+                            <label for="coarse_aggregate">Coarse aggregate <span class="field-unit">kg/m³</span></label>
+                            <input type="number" id="coarse_aggregate" name="coarse_aggregate" min="0" step="any" placeholder="e.g. 1000" inputmode="decimal" required>
+                        </div>
+                        <div class="field">
+                            <label for="fine_aggregate">Fine aggregate <span class="field-unit">kg/m³</span></label>
+                            <input type="number" id="fine_aggregate" name="fine_aggregate" min="0" step="any" placeholder="e.g. 700" inputmode="decimal" required>
+                        </div>
+                        <div class="field">
+                            <label for="age">Curing age <span class="field-unit">days</span></label>
+                            <input type="number" id="age" name="age" min="1" max="365" step="1" placeholder="e.g. 28" inputmode="numeric" required>
+                        </div>
+                    </div>
 
-            <label for="coarseaggregate">Coarse Aggregate (kg/m³):</label>
-            <input type="number" id="coarseaggregate" name="coarseaggregate" min="0" step="any" required>
+                    <div class="form-footer">
+                        <p class="form-hint"><span class="hint-icon" aria-hidden="true">i</span> Use non-negative ingredient amounts. Age must be 1–365 whole days.</p>
+                        <button type="submit" id="predict-button">
+                            <span class="button-label">Estimate strength</span>
+                            <span class="button-arrow" aria-hidden="true">↗</span>
+                        </button>
+                    </div>
+                </form>
 
-            <label for="fineaggregate">Fine Aggregate (kg/m³):</label>
-            <input type="number" id="fineaggregate" name="fineaggregate" min="0" step="any" required>
-
-            <label for="age">Age (days):</label>
-            <input type="number" id="age" name="age" min="1" max="365" step="1" required>
-
-            <button type="submit" id="predict-button" class="button">Predict Strength</button>
-        </form>
-        <div id="result" class="result" role="status" aria-live="polite" aria-atomic="true"></div>
-    </div>
+                <div id="result" class="result" role="status" aria-live="polite" aria-atomic="true"></div>
+                <p class="card-footnote">Your values are sent as numeric JSON to the prediction service.</p>
+            </section>
+        </div>
+    </main>
 
     <script src="script.js"></script>
 </body>
