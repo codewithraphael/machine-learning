@@ -2,6 +2,17 @@
 
 ---
 
+## Run the web app
+
+Start the API from this project directory so it serves both the frontend and prediction endpoint from the same origin:
+
+```powershell
+cd api
+python -m uvicorn api:app --reload --host 127.0.0.1 --port 8000
+```
+
+Then open `http://127.0.0.1:8000/` in your browser. Do not open `frontend/index.html` directly or serve the frontend from a separate static server; `/predict` must reach the FastAPI app.
+
 ## Data Type
 
 - Multivariate
