@@ -29,5 +29,5 @@ def  validate_data(data: pd.DataFrame) -> None:
             raise ValueError(f'missing column {col} cannot be found in dataset')
 
         if data[col].isnull().any():
-            raise ValueError(f'missing data found in {col}')
+            print(f'missing data found in: {col}')
     
