@@ -109,8 +109,8 @@ def evaluate_model(name, pipe, X_train, X_test, y_train, y_test):
     }
 
 
-def plot_pipe_comparison(trained_pipes, X_test, y_test):
-    if not trained_pipes:
+def plot_model_comparison(trained_models, X_test, y_test):
+    if not trained_models:
         return
 
     comparison = []
