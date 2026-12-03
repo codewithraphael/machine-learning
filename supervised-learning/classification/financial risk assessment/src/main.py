@@ -20,8 +20,8 @@ def main():
     eda(data)
     data = clean_data(data)
     X_train, X_test, y_train, y_test, label_encoder = feature_selection(data)
-    transformer, X_train, X_test = preprocess_data(X_train, X_test)
-    trained_models = train_model(X_train, y_train)
+    transformer = preprocess_data()
+    trained_models = train_model(transformer, X_train, y_train)
 
     evaluation_results = []
     for name, model in trained_models.items():
