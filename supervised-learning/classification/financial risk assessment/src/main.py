@@ -6,7 +6,7 @@ from data_cleaning import clean_data
 from preprocessing import feature_selection, preprocess_data
 from train import train_model
 from evaluation import evaluate_model, plot_model_comparison
-from utils import save_best_model
+from utils import save_model
 
 import warnings
 warnings.filterwarnings("ignore")
@@ -30,7 +30,7 @@ def main():
         )
 
     plot_model_comparison(trained_models, X_test, y_test)
-    save_best_model(trained_models, evaluation_results)
+    save_model(trained_models)
 
 
 
