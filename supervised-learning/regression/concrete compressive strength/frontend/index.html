@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concrete Compressive Strength Prediction</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Concrete Compressive Strength Prediction</h1>
+        <form id="prediction-form">
+            <label for="cement">Cement (kg/m³):</label>
+            <input type="number" id="cement" name="cement" required>
+
+            <label for="slag">Blast Furnace Slag (kg/m³):</label>
+            <input type="number" id="slag" name="slag" required>
+
+            <label for="flyash">Fly Ash (kg/m³):</label>
+            <input type="number" id="flyash" name="flyash" required>
+
+            <label for="water">Water (kg/m³):</label>
+            <input type="number" id="water" name="water" required>
+
+            <label for="superplasticizer">Superplasticizer (kg/m³):</label>
+            <input type="number" id="superplasticizer" name="superplasticizer" required>
+
+            <label for="coarseaggregate">Coarse Aggregate (kg/m³):</label>
+            <input type="number" id="coarseaggregate" name="coarseaggregate" required>
+
+            <label for="fineaggregate">Fine Aggregate (kg/m³):</label>
+            <input type="number" id="fineaggregate" name="fineaggregate" required>
+
+            <label for="age">Age (days):</label>
+            <input type="number" id="age" name="age" required>
+
+            <button type="submit", id="predict-button">Predict Strength</button>
+        </form>
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+
+</html>
