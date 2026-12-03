@@ -1,0 +1,355 @@
+====================================================================================================
+                                        HOUSE RENT PREDICTION
+====================================================================================================
+    posted_on  bhk   rent  size    area_type                    area_locality     city furnishing_status  tenant_preferred  bathroom point_of_contact
+0  2022-05-18    2  10000  1100   Super Area                           Bandel  Kolkata       Unfurnished  Bachelors/Family         2    Contact Owner
+1  2022-05-13    2  20000   800   Super Area         Phool Bagan, Kankurgachi  Kolkata    Semi-Furnished  Bachelors/Family         1    Contact Owner
+2  2022-05-16    2  17000  1000   Super Area          Salt Lake City Sector 2  Kolkata    Semi-Furnished  Bachelors/Family         1    Contact Owner
+3  2022-07-04    2  10000   800   Super Area                      Dumdum Park  Kolkata       Unfurnished  Bachelors/Family         1    Contact Owner
+4  2022-05-09    2   7500   850  Carpet Area                    South Dum Dum  Kolkata       Unfurnished         Bachelors         1    Contact Owner
+5  2022-04-29    2   7000   600   Super Area                      Thakurpukur  Kolkata       Unfurnished  Bachelors/Family         2    Contact Owner
+6  2022-06-21    2  10000   700   Super Area                         Malancha  Kolkata       Unfurnished         Bachelors         2    Contact Agent
+7  2022-06-21    1   5000   250   Super Area                         Malancha  Kolkata       Unfurnished         Bachelors         1    Contact Agent
+8  2022-06-07    2  26000   800  Carpet Area  Palm Avenue Kolkata, Ballygunge  Kolkata       Unfurnished         Bachelors         2    Contact Agent
+9  2022-06-20    2  10000  1000  Carpet Area                         Natunhat  Kolkata    Semi-Furnished  Bachelors/Family         2    Contact Owner
+
+ ==== SHAPE OF DATASET ==== 
+ (4746, 11)
+
+ ==== DATASET INFORMATION ====  
+
+<class 'pandas.DataFrame'>
+RangeIndex: 4746 entries, 0 to 4745
+Data columns (total 11 columns):
+ #   Column             Non-Null Count  Dtype
+---  ------             --------------  -----
+ 0   posted_on          4746 non-null   str  
+ 1   bhk                4746 non-null   int64
+ 2   rent               4746 non-null   int64
+ 3   size               4746 non-null   int64
+ 4   area_type          4746 non-null   str  
+ 5   area_locality      4746 non-null   str  
+ 6   city               4746 non-null   str  
+ 7   furnishing_status  4746 non-null   str  
+ 8   tenant_preferred   4746 non-null   str  
+ 9   bathroom           4746 non-null   int64
+ 10  point_of_contact   4746 non-null   str  
+dtypes: int64(4), str(7)
+memory usage: 798.2 KB
+None
+
+ ==== MISSING VALUES ==== 
+ posted_on            0
+bhk                  0
+rent                 0
+size                 0
+area_type            0
+area_locality        0
+city                 0
+furnishing_status    0
+tenant_preferred     0
+bathroom             0
+point_of_contact     0
+dtype: int64
+
+ ==== DUPLICATE VALUES ==== 
+ 8
+
+ ==== SUMMARY STATISTICS ==== 
+                bhk          rent         size     bathroom
+count  4746.000000  4.746000e+03  4746.000000  4746.000000
+mean      2.083860  3.499345e+04   967.490729     1.965866
+std       0.832256  7.810641e+04   634.202328     0.884532
+min       1.000000  1.200000e+03    10.000000     1.000000
+25%       2.000000  1.000000e+04   550.000000     1.000000
+50%       2.000000  1.600000e+04   850.000000     2.000000
+75%       3.000000  3.300000e+04  1200.000000     2.000000
+max       6.000000  3.500000e+06  8000.000000    10.000000
+====================================================================================================
+{'LINEAR REGRESSION'}
+====================================================================================================
+
+ ==== TRAIN SCORE ==== 
+ 0.63
+
+ ==== TEST SCORE ==== 
+ -0.071
+
+ ==== COEFFICIENT OF DETERMINATION (R2) ==== 
+ -0.071
+
+ ==== MEAN ABSOLUTE ERROR ==== 
+ 21779.268
+
+ ==== MEAN SQUARED ERROR ==== 
+ 4268658383.649
+
+ ==== ROOT MEAN SQUARED ERROR ==== 
+ 65334.971
+
+ ==== CROSS VALIDATION SCORE ==== 
+ 0.052081 (+/-) 0.417575
+====================================================================================================
+{'RIDGE REGRESSION'}
+====================================================================================================
+
+ ==== TRAIN SCORE ==== 
+ 0.59
+
+ ==== TEST SCORE ==== 
+ 0.240
+
+ ==== COEFFICIENT OF DETERMINATION (R2) ==== 
+ 0.240
+
+ ==== MEAN ABSOLUTE ERROR ==== 
+ 21195.289
+
+ ==== MEAN SQUARED ERROR ==== 
+ 3028304906.009
+
+ ==== ROOT MEAN SQUARED ERROR ==== 
+ 55030.036
+
+ ==== CROSS VALIDATION SCORE ==== 
+ 0.302523 (+/-) 0.233771
+====================================================================================================
+{'LASSO REGRESSION'}
+====================================================================================================
+
+ ==== TRAIN SCORE ==== 
+ 0.63
+
+ ==== TEST SCORE ==== 
+ -0.044
+
+ ==== COEFFICIENT OF DETERMINATION (R2) ==== 
+ -0.044
+
+ ==== MEAN ABSOLUTE ERROR ==== 
+ 19512.867
+
+ ==== MEAN SQUARED ERROR ==== 
+ 4160445265.067
+
+ ==== ROOT MEAN SQUARED ERROR ==== 
+ 64501.514
+
+ ==== CROSS VALIDATION SCORE ==== 
+ 0.070815 (+/-) 0.428420
+====================================================================================================
+{'ELSATIC NET REGRESSION'}
+====================================================================================================
+
+ ==== TRAIN SCORE ==== 
+ 0.24
+
+ ==== TEST SCORE ==== 
+ 0.436
+
+ ==== COEFFICIENT OF DETERMINATION (R2) ==== 
+ 0.436
+
+ ==== MEAN ABSOLUTE ERROR ==== 
+ 20797.220
+
+ ==== MEAN SQUARED ERROR ==== 
+ 2249734365.495
+
+ ==== ROOT MEAN SQUARED ERROR ==== 
+ 47431.365
+
+ ==== CROSS VALIDATION SCORE ==== 
+ 0.359544 (+/-) 0.140517
+====================================================================================================
+{'RANDOM FOREST REGRESSOR'}
+====================================================================================================
+
+ ==== TRAIN SCORE ==== 
+ 0.90
+
+ ==== TEST SCORE ==== 
+ 0.661
+
+ ==== COEFFICIENT OF DETERMINATION (R2) ==== 
+ 0.661
+
+ ==== MEAN ABSOLUTE ERROR ==== 
+ 11198.674
+
+ ==== MEAN SQUARED ERROR ==== 
+ 1350675718.105
+
+ ==== ROOT MEAN SQUARED ERROR ==== 
+ 36751.540
+
+ ==== CROSS VALIDATION SCORE ==== 
+ 0.452462 (+/-) 0.240592
+====================================================================================================
+{'GRADIENT BOOSTING REGRESSOR'}
+====================================================================================================
+
+ ==== TRAIN SCORE ==== 
+ 0.94
+
+ ==== TEST SCORE ==== 
+ 0.696
+
+ ==== COEFFICIENT OF DETERMINATION (R2) ==== 
+ 0.696
+
+ ==== MEAN ABSOLUTE ERROR ==== 
+ 11891.874
+
+ ==== MEAN SQUARED ERROR ==== 
+ 1210656588.303
+
+ ==== ROOT MEAN SQUARED ERROR ==== 
+ 34794.491
+
+ ==== CROSS VALIDATION SCORE ==== 
+ 0.527572 (+/-) 0.220510
+====================================================================================================
+{'DECISION TREE REGRESSOR'}
+====================================================================================================
+
+ ==== TRAIN SCORE ==== 
+ 1.00
+
+ ==== TEST SCORE ==== 
+ 0.664
+
+ ==== COEFFICIENT OF DETERMINATION (R2) ==== 
+ 0.664
+
+ ==== MEAN ABSOLUTE ERROR ==== 
+ 12503.344
+
+ ==== MEAN SQUARED ERROR ==== 
+ 1339401616.043
+
+ ==== ROOT MEAN SQUARED ERROR ==== 
+ 36597.836
+
+ ==== CROSS VALIDATION SCORE ==== 
+ -0.876025 (+/-) 1.632213
+====================================================================================================
+{'EXTRA TREE REGRESSOR'}
+====================================================================================================
+
+ ==== TRAIN SCORE ==== 
+ 1.00
+
+ ==== TEST SCORE ==== 
+ 0.622
+
+ ==== COEFFICIENT OF DETERMINATION (R2) ==== 
+ 0.622
+
+ ==== MEAN ABSOLUTE ERROR ==== 
+ 11893.985
+
+ ==== MEAN SQUARED ERROR ==== 
+ 1505814811.904
+
+ ==== ROOT MEAN SQUARED ERROR ==== 
+ 38804.830
+
+ ==== CROSS VALIDATION SCORE ==== 
+ 0.525244 (+/-) 0.216856
+====================================================================================================
+{'KNEIGHORS REGRESSOR'}
+====================================================================================================
+
+ ==== TRAIN SCORE ==== 
+ 0.51
+
+ ==== TEST SCORE ==== 
+ 0.275
+
+ ==== COEFFICIENT OF DETERMINATION (R2) ==== 
+ 0.275
+
+ ==== MEAN ABSOLUTE ERROR ==== 
+ 14410.539
+
+ ==== MEAN SQUARED ERROR ==== 
+ 2889450018.355
+
+ ==== ROOT MEAN SQUARED ERROR ==== 
+ 53753.605
+
+ ==== CROSS VALIDATION SCORE ==== 
+ 0.294758 (+/-) 0.136670
+====================================================================================================
+{'SUPPORT VECTOR REGRESSOR'}
+====================================================================================================
+
+ ==== TRAIN SCORE ==== 
+ -0.05
+
+ ==== TEST SCORE ==== 
+ -0.082
+
+ ==== COEFFICIENT OF DETERMINATION (R2) ==== 
+ -0.082
+
+ ==== MEAN ABSOLUTE ERROR ==== 
+ 24133.090
+
+ ==== MEAN SQUARED ERROR ==== 
+ 4310550123.543
+
+ ==== ROOT MEAN SQUARED ERROR ==== 
+ 65654.780
+
+ ==== CROSS VALIDATION SCORE ==== 
+ -0.080690 (+/-) 0.033749
+====================================================================================================
+{'MULTILAYER PERCEPTRON'}
+====================================================================================================
+
+ ==== TRAIN SCORE ==== 
+ -0.18
+
+ ==== TEST SCORE ==== 
+ -0.283
+
+ ==== COEFFICIENT OF DETERMINATION (R2) ==== 
+ -0.283
+
+ ==== MEAN ABSOLUTE ERROR ==== 
+ 33835.020
+
+ ==== MEAN SQUARED ERROR ==== 
+ 5114399142.117
+
+ ==== ROOT MEAN SQUARED ERROR ==== 
+ 71515.027
+
+ ==== CROSS VALIDATION SCORE ==== 
+ -0.275702 (+/-) 0.114091
+====================================================================================================
+{'XGBOOST REGRESSOR'}
+====================================================================================================
+
+ ==== TRAIN SCORE ==== 
+ 0.98
+
+ ==== TEST SCORE ==== 
+ 0.767
+
+ ==== COEFFICIENT OF DETERMINATION (R2) ==== 
+ 0.767
+
+ ==== MEAN ABSOLUTE ERROR ==== 
+ 10740.532
+
+ ==== MEAN SQUARED ERROR ==== 
+ 930585280.000
+
+ ==== ROOT MEAN SQUARED ERROR ==== 
+ 30505.496
+
+ ==== CROSS VALIDATION SCORE ==== 
+ -0.082759 (+/-) 1.345191
