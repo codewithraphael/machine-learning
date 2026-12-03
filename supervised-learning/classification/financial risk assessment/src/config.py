@@ -54,4 +54,6 @@ REQUIRED_COLUMNS = [
     'Risk Rating'
 ]
 
+TARGET_COLUMN = 'risk_rating'
+
 RANDOM_STATE = 42
