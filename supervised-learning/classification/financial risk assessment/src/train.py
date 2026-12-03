@@ -6,6 +6,8 @@ from xgboost import XGBClassifier
 
 from sklearn.pipeline import Pipeline
 
+from config import RANDOM_STATE
+
 import warnings
 warnings.filterwarnings("ignore")
 
@@ -13,10 +15,10 @@ def train_model(transformer, X_train, y_train):
 
     models = {
 
-        'LOGISTIC REGRESSION': LogisticRegression(max_iter=500, class_weight='balanced', random_state=42),
-        'DECISION TREE CLASSIFIER': DecisionTreeClassifier(random_state=42),
-        'RANDOM FOREST CLASSIFIER': RandomForestClassifier(random_state=42, class_weight='balanced'),
-        'XGBOOST CLASSIFIER': XGBClassifier(random_state=42)
+        'LOGISTIC REGRESSION': LogisticRegression(max_iter=500, class_weight='balanced', random_state=RANDOM_STATE),
+        'DECISION TREE CLASSIFIER': DecisionTreeClassifier(random_state=RANDOM_STATE),
+        'RANDOM FOREST CLASSIFIER': RandomForestClassifier(random_state=RANDOM_STATE, class_weight='balanced'),
+        'XGBOOST CLASSIFIER': XGBClassifier(random_state=RANDOM_STATE, eval_metric='mlogloss', use_label_encoder=False)
     }
 
     trained_models = {}
