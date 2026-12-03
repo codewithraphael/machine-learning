@@ -4,22 +4,31 @@ from sklearn.tree import DecisionTreeClassifier
 
 from xgboost import XGBClassifier
 
+from sklearn.pipeline import Pipeline
+
 import warnings
 warnings.filterwarnings("ignore")
 
-def train_model(X_train, y_train):
+def train_model(transformer, X_train, y_train):
 
     models = {
+
         'LOGISTIC REGRESSION': LogisticRegression(max_iter=500, class_weight='balanced', random_state=42),
-        'DECISION TREE': DecisionTreeClassifier(random_state=42),
-        'RANDOM FOREST': RandomForestClassifier(random_state=42, class_weight='balanced'),
-        'XGBOOST': XGBClassifier(random_state=42)
+        'DECISION TREE CLASSIFIER': DecisionTreeClassifier(random_state=42),
+        'RANDOM FOREST CLASSIFIER': RandomForestClassifier(random_state=42, class_weight='balanced'),
+        'XGBOOST CLASSIFIER': XGBClassifier(random_state=42)
     }
 
     trained_models = {}
 
-    for model_name, model in models.items():
-        model.fit(X_train, y_train)
-        trained_models[model_name] = model
+    for name, model in models.items():
+
+        pipe = Pipeline([
+            ('transformer', transformer),
+            ('model', model)
+        ])
+
+        pipe.fit(X_train, y_train)
+        trained_models[name] = pipe
 
     return trained_models
