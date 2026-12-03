@@ -1,10 +1,33 @@
 import pandas as pd
 
-def clean_data(data):
+from config import REQUIRED_COLUMNS
 
-    data = data.copy()
+def clean_data(data: pd.DataFrame) -> pd.DataFrame:
 
-    data.columns = data.columns.str.replace('-', '_').str.replace(' ', '_').str.lower()
+
+    '''
+    data cleaning
+
+    checks:
+        - rename column names
+        - strip columns names for spaces and replace with underscore
+        - change column names to lowercase
+
+
+    args:
+        data (pd.DataFrame)
+
+    returns:
+        data (pd.DataFrame)
+    '''
+
+    data = data.rename(
+        columns={
+            col: col.lower().replace({' ', '_'}, {'-', '_'}).strip()
+            for col in REQUIRED_COLUMNS
+            if col in data
+        }
+    )
 
     print(f'\n ===== CLEANED COLUMN NAMES ===== \n')
     print(data.columns)
