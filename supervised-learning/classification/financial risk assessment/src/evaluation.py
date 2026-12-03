@@ -13,7 +13,7 @@ from sklearn.metrics import (
 
 from config import PLOTS_PATH
 
-def evaluate_pipe(name, pipe, X_train, X_test, y_train, y_test):
+def evaluate_model(name, pipe, X_train, X_test, y_train, y_test):
 
     y_pred = pipe.predict(X_test)
     train_score = pipe.score(X_train, y_train)
