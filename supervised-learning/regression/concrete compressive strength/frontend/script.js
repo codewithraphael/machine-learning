@@ -5,30 +5,29 @@ const result = document.getElementById('result');
 const predictButton = document.getElementById('predict-button');
 
 form.addEventListener('submit', async (event) => {
-    
-    //prevent page reload
     event.preventDefault();
 
-    // collect user input
-    const inputData = {
-        cement: Number(document.getElementById('cement').value),
-        slag: Number(document.getElementById('slag').value),
-        flyash: Number(document.getElementById('flyash').value),
-        water: Number(document.getElementById('water').value),
-        superplasticizer: Number(document.getElementById('superplasticizer').value),
-        coarseaggregate: Number(document.getElementById('coarseaggregate').value),
-        fineaggregate: Number(document.getElementById('fineaggregate').value),
-        age: Number(document.getElementById('age').value)
-    };
+    if (!form.reportValidity()) {
+        return;
+    }
+
+    const formData = new FormData(form);
+    const inputData = Object.fromEntries(
+        Array.from(formData.entries(), ([name, value]) => [name, Number(value)])
+    );
+
+    if (!Object.values(inputData).every(Number.isFinite)) {
+        result.textContent = 'Prediction failed: enter a valid number for every mix component.';
+        result.classList.add('error');
+        return;
+    }
 
     try {
-
-        // loading state
         predictButton.disabled = true;
-        predictButton.textContent = 'Predicting...';
-        result.innerHTML = '';
+        predictButton.querySelector('.button-label').textContent = 'Estimating...';
+        result.textContent = '';
+        result.classList.remove('error');
 
-        // send request to FastAPI backend
         const response = await fetch('/predict', {
             method: 'POST',
             headers: {
@@ -37,15 +36,31 @@ form.addEventListener('submit', async (event) => {
             body: JSON.stringify(inputData)
         });
 
-        // convert response to JSON
-        const data = await response.json();
-        result.innerHTML = `<p>Predicted Compressive Strength: ${data.strength.toFixed(2)} MPa</p>`;
+        let data;
+        try {
+            data = await response.json();
+        } catch {
+            throw new Error(`The server returned an invalid response (HTTP ${response.status}).`);
+        }
+
+        if (!response.ok) {
+            const detail = typeof data.detail === 'string'
+                ? data.detail
+                : `Request failed (HTTP ${response.status}).`;
+            throw new Error(detail);
+        }
+
+        if (typeof data.predicted_strength !== 'number' || !Number.isFinite(data.predicted_strength)) {
+            throw new Error('The server response did not contain a valid predicted strength.');
+        }
+
+        result.textContent = `Estimated compressive strength: ${data.predicted_strength.toFixed(2)} MPa`;
     } catch (error) {
         console.error('Error:', error);
-        result.innerHTML = '<p>Error occurred while making prediction.</p>';
+        result.textContent = `Prediction failed: ${error instanceof Error ? error.message : 'An unexpected error occurred.'}`;
+        result.classList.add('error');
     } finally {
-        // reset loading state
         predictButton.disabled = false;
-        predictButton.textContent = 'Predict Strength';
+        predictButton.querySelector('.button-label').textContent = 'Estimate strength';
     }
 });
