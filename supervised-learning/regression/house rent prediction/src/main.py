@@ -23,6 +23,7 @@ from train import (
 )
 
 from evaluation import evaluate_models
+from tune import tune_models
 
 import warnings; warnings.filterwarnings('ignore')
 
@@ -44,6 +45,26 @@ def main():
     for name, pipe in trained_models.items():
         metrics = evaluate_models(name, pipe, x_train, y_train, x_test, y_test)
         result[name] = metrics
+
+    tuned_models = tune_models(
+        trained_models['RANDOM FOREST REGRESSOR'],
+        x_train,
+        y_train,
+        x_test,
+        y_test,
+    )
+
+    for name, search in tuned_models.items():
+        tuned_name = f'TUNED {name}'
+        metrics = evaluate_models(
+            tuned_name,
+            search.best_estimator_,
+            x_train,
+            y_train,
+            x_test,
+            y_test,
+        )
+        result[tuned_name] = metrics
 
 
 
