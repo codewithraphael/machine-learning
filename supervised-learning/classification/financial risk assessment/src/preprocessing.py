@@ -11,7 +11,7 @@ from config import CAT_COLUMNS, NUM_COLUMNS
 
 def feature_selection(data):
 
-    X = data.drop(columns=['risk_rating'])
+    X = data.drop(columns=['risk_rating'], axis=1)
     y = data['risk_rating']
 
     X_train, X_test, y_train, y_test = train_test_split(
@@ -22,7 +22,7 @@ def feature_selection(data):
     y_train = label_encoder.fit_transform(y_train)
     y_test = label_encoder.transform(y_test)
 
-    return X_train, X_test, y_train, y_test, label_encoder
+    return X_train, X_test, y_train, y_test
 
 
 def preprocess_data(X_train, X_test):
@@ -45,8 +45,5 @@ def preprocess_data(X_train, X_test):
             ]), CAT_COLUMNS
         )
     ])
-
-    X_train = transformer.fit_transform(X_train)
-    X_test = transformer.transform(X_test)
 
     return transformer, X_train, X_test
