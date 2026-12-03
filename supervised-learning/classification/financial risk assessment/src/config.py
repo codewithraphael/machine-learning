@@ -1,3 +1,4 @@
+import os
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
@@ -6,8 +7,8 @@ MODELS_PATH = PROJECT_ROOT / 'models'
 PLOTS_PATH = PROJECT_ROOT / 'plots'
 RESULTS_PATH = PROJECT_ROOT / 'evaluation_result'
 
-DATA_PATH.mkdir(parents=True, exist_ok=True)
-MODELS_PATH.mkdir(parents=True, exist_ok=True)
+
+MODELS_PATH.parent.mkdir(parents=True, exist_ok=True)
 PLOTS_PATH.mkdir(parents=True, exist_ok=True)
 RESULTS_PATH.mkdir(parents=True, exist_ok=True)
 
