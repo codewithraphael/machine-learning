@@ -1,17 +1,33 @@
 import pandas as pd
 
-
-def validate_data(data):
-
-    print('='*150)
-    print(' '*60 + 'FINANCIAL RISK ASSESSMENT')
-    print('='*150)
+from config import REQUIRED_COLUMNS
 
 
-    print(f'\n {data.head(5)}')
-    print(f'\n ===== SHAPE OF THE DATASET ===== \n {data.shape}')
-    print(f'\n ===== DATASET INFORMATION ===== \n')
-    print(data.info())
-    print(f'\n ===== MISSING VALUES ===== \n {data.isnull().sum().sort_values(ascending=False)}')
-    print(f'\n ===== DUPLICATE COLUMNS ===== \n {data.duplicated().sum()}')
-    print(f'\n ===== SUMMARY STATISTICS ==== \n {data.describe()}')
+def  validate_data(data: pd.DataFrame) -> None:
+
+    '''
+    data validation
+
+    checks:
+        - missing values in data columns
+        - dataset is not empty
+        - missing values in dataset
+
+    args:
+        data (pd.DataFrame)
+
+    return:
+        None
+    '''
+
+
+    if data.empty:
+        raise ValueError(f'dataset cannot be empty')
+
+    for col in REQUIRED_COLUMNS:
+        if col not in data.columns:
+            raise ValueError(f'missing column {col} cannot be found in dataset')
+
+        if data[col].isnull().any():
+            raise ValueError(f'missing data found in {col}')
+    
