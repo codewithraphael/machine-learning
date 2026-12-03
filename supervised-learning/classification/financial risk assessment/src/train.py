@@ -1,6 +1,7 @@
 from sklearn.linear_model import LogisticRegression
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.tree import DecisionTreeClassifier
+from sklearn.neighbors import KNeighborsClassifier
 
 from xgboost import XGBClassifier
 
@@ -20,10 +21,15 @@ def train_model(transformer, X_train, y_train):
             class_weight='balanced', 
             random_state=RANDOM_STATE
         ),
-        'DECISION TREE CLASSIFIER': DecisionTreeClassifier(random_state=RANDOM_STATE),
+        'DECISION TREE CLASSIFIER': DecisionTreeClassifier(
+            random_state=RANDOM_STATE,
+        ),
+        'K-NEIGHBORS CLASSIFIER': KNeighborsClassifier(
+            n_neighbors=5
+        ),
         'RANDOM FOREST CLASSIFIER': RandomForestClassifier(random_state=RANDOM_STATE, 
                                                            class_weight='balanced'
-                                                        ),
+        ),
         'XGBOOST CLASSIFIER': XGBClassifier(
             random_state=RANDOM_STATE, 
             eval_metric='mlogloss', 
