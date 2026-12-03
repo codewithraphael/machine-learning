@@ -2,8 +2,8 @@ import os
 
 import pandas as pd
 import numpy as np
-import openpyxl
-import csv
+import xlrd
+
 
 import matplotlib.pyplot as plt
 import seaborn as sns; sns.set_theme()
@@ -32,19 +32,9 @@ PLOTS_DIR.mkdir(exist_ok=True)
 #  LOADING DATASET
 # =========================
 
-def load_data(filepath, csv_file):
+def load_data(filepath):
 
-    workbook = openpyxl.load_workbook(filepath)
-
-    worksheet = workbook.active
-
-    with open(csv_file, 'w', newline='') as f:
-        csvwriter = csv.writer(f)
-
-        for row in worksheet.iter_rows(values_only=True):
-            csvwriter.writerow(row)
-
-            data = csv_file
+    data = pd.read_excel(filepath, engine='xlrd')
 
     return data
 
@@ -168,7 +158,7 @@ def plot_regression_diagnostics(name, y_test, y_pred):
 def preprocess(data):
 
     scaler = StandardScaler()
-    features_column = data.drop(columns=['concrete_compressive_strength'], axis=1)
+    features_column = data.drop(columns=['concrete_compressive_strength'])
     target_column = data['concrete_compressive_strength']
     
     X = features_column
@@ -251,7 +241,7 @@ def save_model(trained_models):
 def main():
 
     filepath = '../data/concrete_data.xls'
-    data = load_data(filepath, csv_file='concrete_data.csv')
+    data = load_data(filepath)
 
     eda(data)
 
