@@ -6,7 +6,7 @@ from sklearn.pipeline import Pipeline
 
 import pandas as pd
 
-from config import CAT_COLUMNS, NUM_COLUMNS
+from config import CAT_COLUMNS, NUM_COLUMNS, RANDOM_STATE
 
 
 def feature_selection(data):
@@ -15,7 +15,7 @@ def feature_selection(data):
     y = data['risk_rating']
 
     X_train, X_test, y_train, y_test = train_test_split(
-        X, y, test_size=0.2, random_state=42, stratify=y
+        X, y, test_size=0.2, random_state=RANDOM_STATE, stratify=y
     )
 
     label_encoder = LabelEncoder()
