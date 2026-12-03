@@ -13,11 +13,11 @@ from sklearn.metrics import (
 
 from config import PLOTS_PATH
 
-def evaluate_model(name, model, X_train, X_test, y_train, y_test):
+def evaluate_pipe(name, pipe, X_train, X_test, y_train, y_test):
 
-    y_pred = model.predict(X_test)
-    train_score = model.score(X_train, y_train)
-    test_score = model.score(X_test, y_test)
+    y_pred = pipe.predict(X_test)
+    train_score = pipe.score(X_train, y_train)
+    test_score = pipe.score(X_test, y_test)
     accuracy = accuracy_score(y_test, y_pred)
     balanced_accuracy = balanced_accuracy_score(y_test, y_pred)
     precision, recall, f1, _ = precision_recall_fscore_support(
@@ -29,7 +29,7 @@ def evaluate_model(name, model, X_train, X_test, y_train, y_test):
     report = classification_report(y_test, y_pred)
     cm = confusion_matrix(y_test, y_pred)
     skf = StratifiedKFold(n_splits=5, shuffle=True, random_state=42)
-    cv = cross_val_score(model, X_train, y_train, cv=skf, scoring='roc_auc_ovr')
+    cv = cross_val_score(pipe, X_train, y_train, cv=skf, scoring='roc_auc_ovr')
 
 
     y_proba = None
@@ -38,8 +38,8 @@ def evaluate_model(name, model, X_train, X_test, y_train, y_test):
     feature_importance_df = None
 
     try:
-        if hasattr(model, 'predict_proba'):
-            y_proba = model.predict_proba(X_test)
+        if hasattr(pipe, 'predict_proba'):
+            y_proba = pipe.predict_proba(X_test)
             roc_score = roc_auc_score(
                 y_test,
                 y_proba,
@@ -52,14 +52,14 @@ def evaluate_model(name, model, X_train, X_test, y_train, y_test):
         roc_score = None
 
     try:
-        if hasattr(model, 'decision_function'):
-            decision_scores = model.decision_function(X_test)
+        if hasattr(pipe, 'decision_function'):
+            decision_scores = pipe.decision_function(X_test)
     except Exception as e:
         print(f'Error occurred while calculating decision scores: {e}')
         decision_scores = None
 
     try:
-        if hasattr(model, 'feature_importances_'):
+        if hasattr(pipe, 'feature_importances_'):
             feature_names = getattr(
                 X_train,
                 'columns',
@@ -67,10 +67,10 @@ def evaluate_model(name, model, X_train, X_test, y_train, y_test):
             )
             feature_importance_df = pd.DataFrame({
                 'feature': feature_names,
-                'importance': model.feature_importances_
+                'importance': pipe.feature_importances_
             }).sort_values('importance', ascending=False)
     except Exception as e:
-        print(f'Error occurred while evaluating model: {e}')
+        print(f'Error occurred while evaluating pipe: {e}')
         feature_importance_df = None
 
 
@@ -99,7 +99,7 @@ def evaluate_model(name, model, X_train, X_test, y_train, y_test):
         print(f'\n ===== Feature Importances ===== \n {feature_importance_df.head(10).to_string(index=False)}')
 
     return {
-        'Model': name,
+        'pipe': name,
         'Accuracy': accuracy,
         'Balanced Accuracy': balanced_accuracy,
         'Macro Precision': precision,
@@ -109,13 +109,13 @@ def evaluate_model(name, model, X_train, X_test, y_train, y_test):
     }
 
 
-def plot_model_comparison(trained_models, X_test, y_test):
-    if not trained_models:
+def plot_pipe_comparison(trained_pipes, X_test, y_test):
+    if not trained_pipes:
         return
 
     comparison = []
-    for name, model in trained_models.items():
-        y_pred = model.predict(X_test)
+    for name, pipe in trained_pipes.items():
+        y_pred = pipe.predict(X_test)
         precision, recall, f1, _ = precision_recall_fscore_support(
             y_test,
             y_pred,
@@ -123,7 +123,7 @@ def plot_model_comparison(trained_models, X_test, y_test):
             zero_division=0
         )
         comparison.append({
-            'Model': name,
+            'pipe': name,
             'Accuracy': accuracy_score(y_test, y_pred),
             'Balanced Accuracy': balanced_accuracy_score(y_test, y_pred),
             'Macro Precision': precision,
@@ -131,7 +131,7 @@ def plot_model_comparison(trained_models, X_test, y_test):
             'Macro F1': f1
         })
 
-    comparison_df = pd.DataFrame(comparison).set_index('Model')
+    comparison_df = pd.DataFrame(comparison).set_index('pipe')
     ax = comparison_df.plot(
         kind='bar',
         figsize=(13, 7),
@@ -140,12 +140,12 @@ def plot_model_comparison(trained_models, X_test, y_test):
         rot=0,
         color=['#4472C4', '#70AD47', '#ED7D31', '#A5A5A5', '#FFC000']
     )
-    ax.set_title('Multiclass Model Performance Comparison', fontsize=15, fontweight='bold')
-    ax.set_xlabel('Model')
+    ax.set_title('Multiclass pipe Performance Comparison', fontsize=15, fontweight='bold')
+    ax.set_xlabel('pipe')
     ax.set_ylabel('Score')
     ax.grid(axis='y', alpha=0.3)
     ax.legend(loc='upper right')
     fig = ax.get_figure()
     fig.tight_layout()
-    fig.savefig(PLOTS_PATH / 'model_comparison_plot.png', dpi=300, bbox_inches='tight')
+    fig.savefig(PLOTS_PATH / 'pipe_comparison_plot.png', dpi=300, bbox_inches='tight')
     plt.close(fig)
