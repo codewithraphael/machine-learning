@@ -36,11 +36,27 @@ form.addEventListener('submit', async (event) => {
             body: JSON.stringify(inputData)
         });
 
+        const contentType = response.headers.get('content-type') || '';
+        if (!contentType.toLowerCase().includes('application/json')) {
+            const responseBody = (await response.text())
+                .replace(/<[^>]*>/g, ' ')
+                .replace(/\s+/g, ' ')
+                .trim()
+                .slice(0, 120);
+            const guidance = response.status === 403
+                ? ' Open the page from the FastAPI server, not a separate static server.'
+                : '';
+            throw new Error(
+                `The request to ${response.url} returned HTTP ${response.status} instead of JSON.` +
+                `${responseBody ? ` Response: ${responseBody}` : ''}${guidance}`
+            );
+        }
+
         let data;
         try {
             data = await response.json();
         } catch {
-            throw new Error(`The server returned an invalid response (HTTP ${response.status}).`);
+            throw new Error(`The API returned malformed JSON (HTTP ${response.status}) from ${response.url}.`);
         }
 
         if (!response.ok) {
@@ -57,7 +73,10 @@ form.addEventListener('submit', async (event) => {
         result.textContent = `Estimated compressive strength: ${data.predicted_strength.toFixed(2)} MPa`;
     } catch (error) {
         console.error('Error:', error);
-        result.textContent = `Prediction failed: ${error instanceof Error ? error.message : 'An unexpected error occurred.'}`;
+        const detail = error instanceof TypeError
+            ? 'Cannot reach the prediction API. Start FastAPI and open the page from its server.'
+            : error instanceof Error ? error.message : 'An unexpected error occurred.';
+        result.textContent = `Prediction failed: ${detail}`;
         result.classList.add('error');
     } finally {
         predictButton.disabled = false;
