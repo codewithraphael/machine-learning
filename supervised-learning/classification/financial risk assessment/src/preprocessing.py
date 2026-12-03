@@ -25,7 +25,7 @@ def feature_selection(data):
     return X_train, X_test, y_train, y_test
 
 
-def preprocess_data(X_train, X_test):
+def preprocess_data():
 
     transformer = ColumnTransformer([
 
@@ -46,4 +46,4 @@ def preprocess_data(X_train, X_test):
         )
     ])
 
-    return transformer, X_train, X_test
+    return transformer
