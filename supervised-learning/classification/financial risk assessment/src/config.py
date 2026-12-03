@@ -34,7 +34,7 @@ NUM_COLUMNS = [
 REQUIRED_COLUMNS = [
     'Gender',
     'Education Level',
-    'marital Status',
+    'Marital Status',
     'Loan Purpose',
     'Employment Status',
     'Payment History',
@@ -45,10 +45,11 @@ REQUIRED_COLUMNS = [
     'Income',
     'Credit Score',
     'Loan Amount',
-    'Year At Current Job',
+    'Years at Current Job',
     'Debt-to-Income Ratio',
     'Assets Value',
     'Number of Dependents',
     'Previous Defaults',
-    'Marital Status Change'
+    'Marital Status Change',
+    'Risk Rating'
 ]
