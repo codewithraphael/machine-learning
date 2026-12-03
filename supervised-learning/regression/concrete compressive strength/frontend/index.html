@@ -12,34 +12,34 @@
         <h1>Concrete Compressive Strength Prediction</h1>
         <form id="prediction-form">
             <label for="cement">Cement (kg/m³):</label>
-            <input type="number" id="cement" name="cement" required>
+            <input type="number" id="cement" name="cement" min="0" step="any" required>
 
             <label for="slag">Blast Furnace Slag (kg/m³):</label>
-            <input type="number" id="slag" name="slag" required>
+            <input type="number" id="slag" name="slag" min="0" step="any" required>
 
             <label for="flyash">Fly Ash (kg/m³):</label>
-            <input type="number" id="flyash" name="flyash" required>
+            <input type="number" id="flyash" name="flyash" min="0" step="any" required>
 
             <label for="water">Water (kg/m³):</label>
-            <input type="number" id="water" name="water" required>
+            <input type="number" id="water" name="water" min="0" step="any" required>
 
             <label for="superplasticizer">Superplasticizer (kg/m³):</label>
-            <input type="number" id="superplasticizer" name="superplasticizer" required>
+            <input type="number" id="superplasticizer" name="superplasticizer" min="0" step="any" required>
 
             <label for="coarseaggregate">Coarse Aggregate (kg/m³):</label>
-            <input type="number" id="coarseaggregate" name="coarseaggregate" required>
+            <input type="number" id="coarseaggregate" name="coarseaggregate" min="0" step="any" required>
 
             <label for="fineaggregate">Fine Aggregate (kg/m³):</label>
-            <input type="number" id="fineaggregate" name="fineaggregate" required>
+            <input type="number" id="fineaggregate" name="fineaggregate" min="0" step="any" required>
 
             <label for="age">Age (days):</label>
-            <input type="number" id="age" name="age" required>
+            <input type="number" id="age" name="age" min="1" max="365" step="1" required>
 
             <button type="submit" id="predict-button" class="button">Predict Strength</button>
         </form>
-        <div id="result"></div>
+        <div id="result" class="result" role="status" aria-live="polite" aria-atomic="true"></div>
     </div>
 
     <script src="script.js"></script>
-
+</body>
 </html>
