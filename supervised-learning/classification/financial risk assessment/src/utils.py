@@ -12,6 +12,6 @@ def save_model(trained_models):
 	"""
 
 	for name, model in trained_models.items():
-		model = trained_models['XGBOOST CLASSIFIER']
-		model_path = MODELS_PATH / f"{name.replace(' ', '_').lower()}.joblib"
-		joblib.dump(model, model_path)
+		if name == 'XGBOOST CLASSIFIER':
+			model_path = MODELS_PATH / f"{name.replace(' ', '_').lower()}.joblib"
+			joblib.dump(model, model_path)
