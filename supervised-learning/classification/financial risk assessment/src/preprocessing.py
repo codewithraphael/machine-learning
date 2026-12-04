@@ -1,10 +1,12 @@
-from sklearn.model_selection import train_test_split
+import pandas as pd
+
+from sklearn.model_selection import train_test_split, cross_val_score
 from sklearn.impute import SimpleImputer
 from sklearn.preprocessing import StandardScaler, OneHotEncoder, LabelEncoder
 from sklearn.compose import ColumnTransformer
 from sklearn.pipeline import Pipeline
 
-import pandas as pd
+from imblearn.over_sampling import SMOTE
 
 from config import CAT_COLUMNS, NUM_COLUMNS, RANDOM_STATE, TARGET_COLUMN
 
@@ -32,7 +34,7 @@ def preprocess_data():
         (
             'num', 
             Pipeline([
-                ('imputer', SimpleImputer(strategy='median')),
+                ('imputer', SimpleImputer(strategy='mean')),
                 ('scaler', StandardScaler())
             ]), NUM_COLUMNS
         ),
