@@ -2,7 +2,7 @@ import joblib
 
 from config import MODELS_PATH
 
-def save_model(trained_models):
+def save_model(trained_models, name='XGBOOST CLASSIFIER'):
 
 	"""
 	Save the trained models to disk.
@@ -11,7 +11,6 @@ def save_model(trained_models):
 	- trained_models: A dictionary containing the trained models.
 	"""
 
-	for name, model in trained_models.items():
-		if name == 'XGBOOST CLASSIFIER':
-			model_path = MODELS_PATH / f"{name.replace(' ', '_').lower()}.joblib"
-			joblib.dump(model, model_path)
+	model = trained_models[name]  # Save the specified model
+	model_path = MODELS_PATH / f"{name.replace(' ', '_').lower()}.joblib"
+	joblib.dump(model, model_path)
