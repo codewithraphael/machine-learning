@@ -1,8 +1,6 @@
 import joblib
-from pathlib import Path
 
 from config import MODELS_PATH
-
 
 def save_model(trained_models):
 
@@ -17,4 +15,3 @@ def save_model(trained_models):
 		model = trained_models['XGBOOST CLASSIFIER']
 		model_path = MODELS_PATH / f"{name.replace(' ', '_').lower()}.joblib"
 		joblib.dump(model, model_path)
-
