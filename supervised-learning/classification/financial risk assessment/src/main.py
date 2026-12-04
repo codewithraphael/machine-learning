@@ -7,6 +7,7 @@ from preprocessing import feature_selection, preprocess_data
 from train import train_model
 from evaluation import evaluate_model, plot_model_comparison
 from utils import save_model
+from model_tuning import tune_model, evaluate_tuned_model
 
 import warnings
 warnings.filterwarnings("ignore")
@@ -30,10 +31,9 @@ def main():
         )
 
     plot_model_comparison(trained_models, X_test, y_test)
-    save_model(trained_models, name='XGBOOST CLASSIFIER')  # Save the XGBoost model as an example
+    save_model(trained_models, name='XGBOOST CLASSIFIER')
 
-
-
-
+    best_model, best_params = tune_model(trained_models, X_train, y_train, name='XGBOOST CLASSIFIER')
+    evaluate_tuned_model(best_model, X_test, y_test, name='XGBOOST CLASSIFIER')
 if __name__ == '__main__':
     main()
