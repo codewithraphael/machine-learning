@@ -30,7 +30,7 @@ def main():
         )
 
     plot_model_comparison(trained_models, X_test, y_test)
-    save_model(trained_models)
+    save_model(trained_models, name='XGBOOST CLASSIFIER')  # Save the XGBoost model as an example
 
 
 
