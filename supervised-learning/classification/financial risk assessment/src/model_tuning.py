@@ -5,6 +5,7 @@ from sklearn.metrics import (
     confusion_matrix,
     roc_auc_score
 )
+import numpy as np
 
 from config import RANDOM_STATE, N_ITER
 
@@ -28,28 +29,36 @@ def tune_model(trained_models, X_train, y_train, name='XGBOOST CLASSIFIER'):
     - best_params: The optimal hyperparameter values.
     '''
 
-    model = trained_models[name]  # Get the specified model from the trained models
+    if name not in trained_models:
+        raise KeyError(
+            f'Model "{name}" was not trained. '
+            f'Available models: {", ".join(trained_models)}'
+        )
+
+    model = trained_models[name]
 
     param_dist = {
-        'model__n_estimators': [50, 100, 200],
-        'model__max_depth': [None, 10, 20, 30],
-        'model__learning_rate': [0.01, 0.1, 0.2],
-        'model__subsample': [0.6, 0.8, 1.0],
-        'model__colsample_bytree': [0.6, 0.8, 1.0],
-        'model__gamma': [0, 0.1, 0.2],
-        'model__reg_alpha': [0, 0.1, 0.5],
-        'model__reg_lambda': [1, 1.5, 2],
-        'model__min_child_weight': [1, 5, 10]
+        'model__n_estimators': [50, 75],
+        'model__max_depth': [3, 4, 5],
+        'model__learning_rate': [0.05, 0.1],
+        'model__subsample': [0.8, 1.0],
+        'model__colsample_bytree': [0.8, 1.0],
+        'model__gamma': [0, 0.1],
+        'model__reg_alpha': [0, 0.1],
+        'model__reg_lambda': [1, 1.5],
+        'model__min_child_weight': [1, 3],
+        'model__n_jobs': [1]
     }
 
+    n_iter = min(N_ITER, 8)
     random_search = RandomizedSearchCV(
         estimator=model,
         param_distributions=param_dist,
-        n_iter=N_ITER,
-        scoring='roc_auc',
+        n_iter=n_iter,
+        scoring='roc_auc_ovr',
         cv=3,
         random_state=RANDOM_STATE,
-        n_jobs=2
+        n_jobs=1
     )
 
     random_search.fit(X_train, y_train)
@@ -78,24 +87,26 @@ def evaluate_tuned_model(best_model, X_test, y_test, name='XGBOOST CLASSIFIER'):
 
     y_pred = best_model.predict(X_test)
     accuracy = accuracy_score(y_test, y_pred)
-    report = classification_report(y_test, y_pred)
+    report = classification_report(y_test, y_pred, zero_division=0)
     cm = confusion_matrix(y_test, y_pred)
 
-    try:
-        if hasattr(best_model, 'predict_proba'):
-            y_proba = best_model.predict_proba(X_test)
+    roc_score = None
+    if hasattr(best_model, 'predict_proba'):
+        y_proba = best_model.predict_proba(X_test)
+        class_count = len(np.unique(y_test))
+
+        if class_count == 2:
+            roc_score = roc_auc_score(
+                y_test,
+                y_proba[:, 1]
+            )
+        elif class_count > 2:
             roc_score = roc_auc_score(
                 y_test,
                 y_proba,
                 multi_class='ovr',
                 average='weighted'
             )
-        else:
-            roc_score = None
-    except Exception as e:
-        print(f'Error occurred while calculating ROC-AUC: {e}')
-        roc_score = None
-
 
     print(f'Evaluation Metrics for {name}:')
     print(f'Accuracy: {accuracy:.4f}')
