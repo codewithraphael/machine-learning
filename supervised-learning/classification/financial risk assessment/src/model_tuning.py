@@ -47,7 +47,7 @@ def tune_model(trained_models, X_train, y_train, name='XGBOOST CLASSIFIER'):
         param_distributions=param_dist,
         n_iter=N_ITER,
         scoring='roc_auc',
-        cv=5,
+        cv=3,
         random_state=RANDOM_STATE,
         n_jobs=1
     )
