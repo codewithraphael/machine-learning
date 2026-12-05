@@ -17,7 +17,7 @@ def train_model(transformer, X_train, y_train):
     models = {
 
         'LOGISTIC REGRESSION': LogisticRegression(
-            max_iter=500, 
+            max_iter=1000, 
             class_weight='balanced', 
             random_state=RANDOM_STATE
         ),
