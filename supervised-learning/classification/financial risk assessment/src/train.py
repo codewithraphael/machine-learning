@@ -33,7 +33,7 @@ def train_model(transformer, X_train, y_train):
         'XGBOOST CLASSIFIER': XGBClassifier(
             random_state=RANDOM_STATE, 
             eval_metric='mlogloss', 
-            use_label_encoder=False
+            n_jobs=1
         )
     }
 
