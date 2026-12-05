@@ -49,7 +49,7 @@ def tune_model(trained_models, X_train, y_train, name='XGBOOST CLASSIFIER'):
         scoring='roc_auc',
         cv=3,
         random_state=RANDOM_STATE,
-        n_jobs=1
+        n_jobs=2
     )
 
     random_search.fit(X_train, y_train)
