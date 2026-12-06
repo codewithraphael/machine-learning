@@ -34,7 +34,7 @@ def tune_model(trained_models, X_train, y_train, name='XGBOOST CLASSIFIER'):
 
     param_dist = {
         'model__n_estimators': [25, 50],
-        'model__max_depth': [2, 3],
+        'model__max_depth': [5, 10],
         'model__learning_rate': [0.1],
         'model__subsample': [0.8],
         'model__colsample_bytree': [0.8],
