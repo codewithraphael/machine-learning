@@ -11,23 +11,18 @@ from config import RANDOM_STATE, N_ITER
 
 def tune_model(trained_models, X_train, y_train, name='XGBOOST CLASSIFIER'):
 
-    '''
-    hyperparameter tuning for a given model using RandomizedSearchCV.
+    """Tune a model pipeline with a resource-limited randomized search.
 
     Parameters:
-    - model: The machine learning model to be tuned.
-    - param_distributions: A dictionary containing the hyperparameter distributions to sample from.
-    - X_train: The training features.
-    - y_train: The training labels.
-    - cv: The number of cross-validation folds (default is 5).
-    - n_iter: The number of parameter settings that are sampled (default is 50).
-    - scoring: The scoring metric to evaluate the models (default is 'roc_auc').
-    - random_state: The random state for reproducibility (default is 42).
+    - trained_models: Fitted model pipelines keyed by model name.
+    - X_train: Training features.
+    - y_train: Training labels.
+    - name: The pipeline key to tune.
 
     Returns:
-    - best_model: The best model with the optimal hyperparameters.
-    - best_params: The optimal hyperparameter values.
-    '''
+    - best_model: The pipeline with the best sampled parameters.
+    - best_params: The best sampled parameter values.
+    """
 
     if name not in trained_models:
         raise KeyError(
@@ -38,19 +33,20 @@ def tune_model(trained_models, X_train, y_train, name='XGBOOST CLASSIFIER'):
     model = trained_models[name]
 
     param_dist = {
-        'model__n_estimators': [50, 75],
-        'model__max_depth': [3, 4, 5],
-        'model__learning_rate': [0.05, 0.1],
-        'model__subsample': [0.8, 1.0],
-        'model__colsample_bytree': [0.8, 1.0],
-        'model__gamma': [0, 0.1],
+        'model__n_estimators': [25, 50],
+        'model__max_depth': [2, 3],
+        'model__learning_rate': [0.1],
+        'model__subsample': [0.8],
+        'model__colsample_bytree': [0.8],
+        'model__gamma': [0],
         'model__reg_alpha': [0, 0.1],
-        'model__reg_lambda': [1, 1.5],
-        'model__min_child_weight': [1, 3],
+        'model__reg_lambda': [1],
+        'model__min_child_weight': [3, 5],
+        'model__tree_method': ['hist'],
         'model__n_jobs': [1]
     }
 
-    n_iter = min(N_ITER, 8)
+    n_iter = max(1, min(N_ITER, 4))
     random_search = RandomizedSearchCV(
         estimator=model,
         param_distributions=param_dist,
@@ -58,7 +54,8 @@ def tune_model(trained_models, X_train, y_train, name='XGBOOST CLASSIFIER'):
         scoring='roc_auc_ovr',
         cv=3,
         random_state=RANDOM_STATE,
-        n_jobs=1
+        n_jobs=1,
+        pre_dispatch=1
     )
 
     random_search.fit(X_train, y_train)
