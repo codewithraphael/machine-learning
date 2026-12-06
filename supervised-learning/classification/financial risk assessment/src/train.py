@@ -22,17 +22,27 @@ def train_model(transformer, X_train, y_train):
             random_state=RANDOM_STATE
         ),
         'DECISION TREE CLASSIFIER': DecisionTreeClassifier(
+            max_depth=8,
             random_state=RANDOM_STATE,
         ),
         'K-NEIGHBORS CLASSIFIER': KNeighborsClassifier(
             n_neighbors=5
         ),
-        'RANDOM FOREST CLASSIFIER': RandomForestClassifier(random_state=RANDOM_STATE, 
-                                                           class_weight='balanced'
+        'RANDOM FOREST CLASSIFIER': RandomForestClassifier(
+            n_estimators=50,
+            max_depth=12,
+            min_samples_leaf=2,
+            n_jobs=1,
+            random_state=RANDOM_STATE,
+            class_weight='balanced'
         ),
         'XGBOOST CLASSIFIER': XGBClassifier(
-            random_state=RANDOM_STATE, 
-            eval_metric='mlogloss', 
+            n_estimators=50,
+            max_depth=3,
+            learning_rate=0.1,
+            tree_method='hist',
+            random_state=RANDOM_STATE,
+            eval_metric='mlogloss',
             n_jobs=1
         )
     }
