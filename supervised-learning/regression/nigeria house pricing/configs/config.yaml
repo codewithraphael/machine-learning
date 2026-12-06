@@ -1,0 +1,34 @@
+project:
+  name: house-rent-prediction
+  random_state: 42
+
+data:
+  path: data/raw/house_rent.csv
+  target: monthly_rent_ngn
+  test_size: 0.20
+  validation_size: 0.15
+
+features:
+  numeric:
+    - bedrooms
+    - bathrooms
+    - area_sqm
+    - property_age
+    - has_parking
+  categorical:
+    - city
+    - neighborhood
+    - property_type
+    - furnishing
+
+training:
+  estimator: random_forest
+  n_estimators: 350
+  max_depth: 18
+  min_samples_leaf: 2
+  min_samples_split: 4
+  n_jobs: -1
+
+evaluation:
+  max_test_mae_ngn: 100000000
+  min_test_r2: -1.0
