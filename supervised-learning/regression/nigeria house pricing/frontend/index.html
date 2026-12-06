@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>House Rent Estimator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>House Rent Estimator</h1>
+    <p class="muted">Educational estimate only — not a professional market valuation.</p>
+    <form id="rent-form">
+      <label>City <select name="city"><option>Lagos</option><option>Abuja</option><option>Ibadan</option><option>Port Harcourt</option></select></label>
+      <label>Neighborhood <input name="neighborhood" required value="Lekki"></label>
+      <label>Property type <select name="property_type"><option>Apartment</option><option>Duplex</option><option>Detached house</option><option>Bungalow</option></select></label>
+      <label>Bedrooms <input name="bedrooms" type="number" min="0" max="20" value="2" required></label>
+      <label>Bathrooms <input name="bathrooms" type="number" min="1" max="20" value="2" required></label>
+      <label>Area (m²) <input name="area_sqm" type="number" min="10" step="0.1" value="100" required></label>
+      <label>Furnishing <select name="furnishing"><option>Unfurnished</option><option>Semi-furnished</option><option>Furnished</option></select></label>
+      <label>Parking <select name="has_parking"><option value="1">Yes</option><option value="0">No</option></select></label>
+      <label>Property age (years) <input name="property_age" type="number" min="0" max="150" value="5" required></label>
+      <button type="submit">Estimate rent</button>
+    </form>
+    <section id="result" aria-live="polite"></section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
