@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Financial Risk Assessment</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    </body>
+        <div class="container">
+            <h1>Financial Risk Assessment</h1>
+
+            <p class="muted">Bank Loan Financial Risk Rating Assessment</p>
+
+            <form id="riskForm">
+
+                <label for="age">Age</label>
+                <input type="number" id="age" name="age" required>
+
+                <label> Gender
+                    <select name="gender">
+                        <option>Male</option>
+                        <option>Female</option>
+                        <option>Non-Binary</option>
+                    </select>
+                </label>
+
+                <label> Education Level
+                    <select name="education level">
+                        <option>Bachelor's</option>
+                        <option>High School</option>
+                        <option>PhD</option>
+                        <option>Master's</option>
+                    </select>
+                </label>
+
+                <label> Marital Status
+                    <select name="marital status">
+                        <option>Single</option>
+                        <option>Married</option>
+                        <option>Divorced</option>
+                        <option>Widowed</option>
+                    </select>
+                </label>
+                
+                <label>Income</label>
+                <input type="number" id="income" name="income" required>
+
+                <label>Credit Score</label>
+                <input type="number" id="creditscore" name="creditscore" required>
+
+                <label>Loan Amount</label>
+                <input type="number" id="loanamount" name="loanamount" required>
+
+                <label> Loan Purpose
+                    <select name="loanpurpose">
+                        <option>Personal</option>
+                        <option>Home</option>
+                        <option>Business</option>
+                        <option>Auto</option>
+                    </select>
+                </label>
+
+                <label> Employment Status
+                    <select name="employmentstatus">
+                        <option>Employed</option>
+                        <option>Self-Employed</option>
+                        <option>Unemployed</option>
+                    </select>
+                </label>
+
+                <label>Years at Current Job</label>
+                <input type="number" id="job-year" name="job-year", min="0", max="20" required>
+
+                <label>Payment History
+                    <select name="payment-history">
+                        <option>Good</option>
+                        <option>Excellent</option>
+                        <option>Poor</option>
+                        <option>Fair</option>
+                    </select>
+                </label>
+
+                <label>Death to Income Ratio</label>
+                <input type="number" id="dtir" name="dtir" required>
+
+                <label>Assets Value</label>
+                <input type="number" id="assets-value" name="assets-value" required>
+
+                <label>Number of Dependents</label>
+                <input type="number" id="nods" name="nods" required>
+
+                <label>City</label>
+                <input type="text" id="city" name="city" required>
+
+                <label>Country</label>
+                <input type="text" id="country" name="country" required>
+
+                <label> Previous Defaults
+                    <select name="previous-defaults">
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5</option>
+                    </select>
+
+                </label>
+
+                <label> Marital Status Change
+                    <select name="marital-status-change">
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                    </select>
+                </label>
+
+                <button type="submit">Assess Risk</button>
+            </form>
+
+            <div id="result", aria-live="polite"></div>
+        </div>
+
+        <script src="script.js"></script>
+</html
