@@ -1,0 +1,1201 @@
+city,neighborhood,property_type,bedrooms,bathrooms,area_sqm,furnishing,has_parking,property_age,monthly_rent_ngn
+Lagos,Surulere,Apartment,3,5,190.7,Furnished,1,7,3504088.77
+Lagos,Yaba,Apartment,1,2,117.1,Semi-furnished,1,12,2279334.96
+Abuja,Wuse,Duplex,5,5,259.3,Semi-furnished,1,9,6394943.34
+Ibadan,UI,Detached house,5,7,251.7,Unfurnished,0,6,5229588.79
+Port Harcourt,Peter Odili,Bungalow,3,3,152.1,Unfurnished,0,2,2188955.06
+Abuja,Gwarinpa,Detached house,2,4,146.9,Furnished,1,15,4657866.75
+Port Harcourt,GRA,Detached house,4,4,219.9,Semi-furnished,1,28,3894184.34
+Lagos,Ikeja,Apartment,4,5,198.9,Unfurnished,1,19,3031268.35
+Port Harcourt,Rumuola,Detached house,3,4,182.9,Unfurnished,0,3,3937474.16
+Ibadan,Ring Road,Apartment,2,4,110.1,Unfurnished,0,29,1313899.83
+Abuja,Maitama,Duplex,3,5,183.8,Furnished,0,14,4354568.04
+Abuja,Wuse,Detached house,1,3,89.7,Unfurnished,0,16,2168225.47
+Abuja,Gwarinpa,Apartment,2,2,133.2,Unfurnished,0,21,1605470.08
+Abuja,Gwarinpa,Detached house,5,6,268.6,Semi-furnished,1,9,6233342.57
+Ibadan,UI,Apartment,3,5,188.5,Unfurnished,1,24,1902922.66
+Lagos,Yaba,Detached house,5,6,245.1,Semi-furnished,1,25,6650928.43
+Ibadan,Bodija,Apartment,4,4,234.9,Unfurnished,0,6,2348035.69
+Abuja,Kubwa,Bungalow,1,3,69.7,Semi-furnished,0,20,1337723.64
+Abuja,Gwarinpa,Detached house,1,1,143.9,Furnished,1,23,2856089.75
+Abuja,Kubwa,Apartment,2,3,121.5,Unfurnished,1,18,2118404.32
+Ibadan,Bodija,Duplex,2,2,124.3,Semi-furnished,1,4,2955008.77
+Abuja,Gwarinpa,Bungalow,1,3,78.8,Semi-furnished,1,8,1580281.6
+Abuja,Kubwa,Apartment,2,4,143.5,Unfurnished,1,21,2352551.18
+Ibadan,Akobo,Apartment,1,3,103.8,Semi-furnished,1,34,1246734.02
+Lagos,Yaba,Apartment,1,3,91.0,Unfurnished,1,14,1736995.78
+Abuja,Wuse,Apartment,5,5,277.9,Unfurnished,0,4,3783899.81
+Ibadan,Ring Road,Apartment,2,2,149.2,Unfurnished,0,11,1740266.92
+Port Harcourt,GRA,Apartment,2,2,89.9,Unfurnished,1,23,1116938.15
+Abuja,Wuse,Detached house,1,3,70.8,Unfurnished,1,28,1747356.78
+Lagos,Ajah,Duplex,2,3,164.4,Unfurnished,1,23,3339783.96
+Ibadan,Akobo,Duplex,5,5,242.0,Furnished,1,26,5066967.82
+Abuja,Maitama,Apartment,5,6,246.9,Unfurnished,1,27,2831121.57
+Abuja,Wuse,Duplex,4,5,193.4,Unfurnished,1,4,3120447.15
+Abuja,Gwarinpa,Apartment,3,3,145.9,Furnished,0,8,2431653.52
+Abuja,Maitama,Apartment,1,3,78.3,Furnished,0,32,1404487.9
+Lagos,Yaba,Apartment,1,2,94.1,Unfurnished,0,0,1825974.06
+Ibadan,Akobo,Apartment,5,5,241.2,Furnished,0,25,3433348.74
+Port Harcourt,GRA,Duplex,2,4,118.2,Unfurnished,1,14,2093201.76
+Lagos,Ajah,Apartment,3,5,131.6,Furnished,1,29,2554178.23
+Port Harcourt,Rumuola,Duplex,4,5,202.7,Unfurnished,1,27,5007165.39
+Port Harcourt,Rumuola,Apartment,4,5,211.5,Unfurnished,1,2,3781897.05
+Lagos,Ikeja,Apartment,2,4,133.7,Semi-furnished,0,11,2419593.29
+Ibadan,Ring Road,Duplex,4,4,214.7,Semi-furnished,1,33,4085209.43
+Port Harcourt,Peter Odili,Apartment,4,4,179.1,Semi-furnished,1,25,2891854.62
+Port Harcourt,Rumuola,Apartment,4,6,221.1,Unfurnished,1,18,2763489.95
+Port Harcourt,Rumuola,Detached house,3,5,147.7,Unfurnished,1,27,3253200.12
+Ibadan,Akobo,Apartment,1,2,113.4,Unfurnished,1,16,1340281.93
+Abuja,Maitama,Duplex,3,3,183.0,Unfurnished,0,32,3480186.17
+Ibadan,UI,Detached house,2,4,158.5,Semi-furnished,0,25,2657992.89
+Port Harcourt,Rumuola,Apartment,2,4,157.0,Unfurnished,1,5,2567788.1
+Lagos,Yaba,Bungalow,2,4,153.6,Furnished,1,4,3919781.29
+Abuja,Gwarinpa,Detached house,1,3,55.9,Semi-furnished,1,22,2293437.69
+Lagos,Yaba,Detached house,3,3,134.8,Unfurnished,1,11,4418061.25
+Abuja,Maitama,Bungalow,1,1,89.6,Furnished,0,30,1753896.83
+Ibadan,Bodija,Bungalow,5,5,224.5,Semi-furnished,0,15,3268652.21
+Lagos,Ikeja,Apartment,4,4,223.2,Semi-furnished,1,0,2792110.72
+Abuja,Kubwa,Apartment,4,6,198.7,Semi-furnished,1,4,3700395.35
+Port Harcourt,GRA,Duplex,1,2,102.0,Furnished,0,26,1822716.77
+Lagos,Lekki,Apartment,1,3,137.9,Unfurnished,1,26,1995606.43
+Ibadan,Bodija,Detached house,5,6,226.7,Unfurnished,1,6,4813205.42
+Ibadan,Ring Road,Duplex,5,6,248.0,Unfurnished,1,8,5556323.72
+Port Harcourt,GRA,Bungalow,4,4,202.1,Unfurnished,1,5,3708640.99
+Port Harcourt,GRA,Apartment,1,1,81.4,Semi-furnished,1,27,1062188.13
+Ibadan,Ring Road,Duplex,2,3,124.9,Unfurnished,1,11,2815791.2
+Lagos,Yaba,Duplex,3,5,163.7,Unfurnished,1,20,4651748.66
+Ibadan,Bodija,Duplex,3,4,174.9,Semi-furnished,1,12,4126287.34
+Port Harcourt,Rumuola,Duplex,2,4,144.5,Unfurnished,0,18,3085326.2
+Port Harcourt,Peter Odili,Apartment,5,5,250.0,Unfurnished,1,9,2691842.76
+Port Harcourt,GRA,Detached house,4,6,235.0,Semi-furnished,0,24,2947710.16
+Lagos,Yaba,Bungalow,5,6,227.7,Semi-furnished,1,27,4078600.67
+Port Harcourt,Rumuola,Apartment,4,4,212.6,Unfurnished,1,16,3541242.24
+Lagos,Ajah,Detached house,3,5,165.8,Unfurnished,1,34,4747015.12
+Port Harcourt,Peter Odili,Apartment,3,4,162.0,Furnished,0,10,2280497.02
+Lagos,Lekki,Duplex,2,4,82.3,Unfurnished,0,20,2251820.93
+Port Harcourt,Rumuola,Duplex,3,5,166.5,Unfurnished,1,21,3866295.83
+Lagos,Ajah,Duplex,5,6,284.8,Unfurnished,1,26,5028485.85
+Lagos,Ajah,Apartment,3,4,158.7,Unfurnished,1,18,2441599.66
+Lagos,Ikeja,Apartment,1,1,96.5,Furnished,1,6,2027646.75
+Lagos,Yaba,Apartment,3,3,150.2,Furnished,1,18,3800509.54
+Ibadan,Ring Road,Bungalow,4,5,179.6,Semi-furnished,1,25,3042167.59
+Ibadan,Akobo,Apartment,4,5,210.2,Furnished,0,14,3872485.27
+Port Harcourt,Peter Odili,Apartment,4,4,176.8,Semi-furnished,1,4,3441094.88
+Port Harcourt,Rumuola,Bungalow,2,3,122.3,Semi-furnished,1,22,2294313.1
+Lagos,Yaba,Apartment,5,5,251.8,Unfurnished,1,13,3137988.29
+Ibadan,Ring Road,Bungalow,4,6,220.7,Unfurnished,1,13,2780104.22
+Lagos,Yaba,Duplex,1,1,110.4,Unfurnished,1,23,3245511.64
+Abuja,Wuse,Detached house,3,4,226.1,Semi-furnished,1,31,4334001.34
+Abuja,Maitama,Apartment,5,7,251.5,Semi-furnished,1,2,4930673.64
+Ibadan,UI,Apartment,3,3,183.5,Semi-furnished,1,6,2505784.35
+Port Harcourt,Rumuola,Duplex,5,6,276.7,Unfurnished,0,4,5825962.72
+Abuja,Gwarinpa,Duplex,5,6,232.9,Semi-furnished,1,31,5229013.36
+Port Harcourt,Rumuola,Apartment,5,6,250.6,Unfurnished,1,11,3866574.71
+Ibadan,Akobo,Apartment,5,5,258.4,Furnished,0,6,4142106.51
+Lagos,Ikeja,Detached house,4,5,218.8,Furnished,1,15,5896523.09
+Abuja,Wuse,Duplex,2,2,124.9,Unfurnished,1,11,2995189.73
+Port Harcourt,Peter Odili,Apartment,5,5,189.0,Unfurnished,1,1,3061274.25
+Port Harcourt,GRA,Apartment,5,5,238.7,Semi-furnished,0,27,3222357.43
+Lagos,Yaba,Apartment,2,2,150.4,Furnished,0,0,2964309.36
+Abuja,Gwarinpa,Apartment,3,4,162.3,Unfurnished,1,16,1701546.77
+Port Harcourt,Peter Odili,Detached house,3,4,176.2,Furnished,0,7,4412698.08
+Port Harcourt,Peter Odili,Apartment,4,4,200.9,Unfurnished,0,0,3152728.17
+Port Harcourt,GRA,Duplex,1,2,126.1,Semi-furnished,1,8,2596133.03
+Abuja,Kubwa,Duplex,3,3,161.8,Unfurnished,1,34,3347495.98
+Port Harcourt,Peter Odili,Bungalow,4,4,184.7,Unfurnished,1,12,3200637.65
+Abuja,Wuse,Apartment,4,4,219.0,Unfurnished,0,30,2178551.07
+Lagos,Surulere,Detached house,4,4,234.9,Furnished,1,25,6878679.79
+Port Harcourt,GRA,Detached house,1,1,101.3,Unfurnished,0,4,2610227.55
+Port Harcourt,Rumuola,Apartment,3,4,171.0,Unfurnished,1,31,2195147.55
+Ibadan,Bodija,Duplex,1,1,108.6,Unfurnished,1,34,2106282.09
+Port Harcourt,Peter Odili,Apartment,5,6,216.2,Unfurnished,1,21,3617316.53
+Port Harcourt,Rumuola,Detached house,4,6,198.0,Unfurnished,1,32,4636274.12
+Ibadan,UI,Apartment,3,5,161.2,Semi-furnished,0,31,1645811.77
+Abuja,Wuse,Apartment,5,7,247.0,Unfurnished,1,8,3121303.96
+Lagos,Surulere,Duplex,2,2,76.2,Semi-furnished,1,25,2414084.25
+Port Harcourt,Peter Odili,Bungalow,5,7,232.8,Semi-furnished,0,0,5107019.52
+Lagos,Ajah,Detached house,2,4,137.9,Unfurnished,1,31,3720802.7
+Abuja,Gwarinpa,Duplex,3,5,159.2,Unfurnished,1,2,3943194.02
+Lagos,Ikeja,Detached house,1,1,114.7,Unfurnished,0,11,2608852.32
+Ibadan,Ring Road,Apartment,3,3,140.5,Unfurnished,0,16,1825642.5
+Ibadan,Bodija,Bungalow,3,3,128.4,Unfurnished,0,22,1795050.42
+Abuja,Kubwa,Bungalow,4,6,225.8,Furnished,0,21,4574393.95
+Port Harcourt,Peter Odili,Duplex,2,3,97.5,Semi-furnished,1,3,2762852.1
+Lagos,Ikeja,Apartment,1,3,85.1,Unfurnished,1,18,1465379.75
+Ibadan,Bodija,Detached house,4,4,191.3,Unfurnished,1,7,3680661.03
+Abuja,Gwarinpa,Detached house,4,4,213.7,Unfurnished,1,2,6230215.97
+Abuja,Maitama,Apartment,5,6,270.0,Unfurnished,0,18,2827873.96
+Lagos,Ajah,Detached house,2,3,176.4,Unfurnished,1,15,4093435.93
+Ibadan,UI,Bungalow,1,1,136.2,Unfurnished,1,16,1296103.2
+Lagos,Ikeja,Apartment,2,2,139.7,Semi-furnished,1,0,2431282.97
+Abuja,Maitama,Apartment,3,5,178.4,Semi-furnished,1,34,2657646.64
+Port Harcourt,Peter Odili,Apartment,3,3,200.2,Semi-furnished,1,1,3274707.57
+Port Harcourt,Peter Odili,Bungalow,2,3,132.6,Unfurnished,1,15,1992781.3
+Port Harcourt,GRA,Apartment,4,4,198.8,Unfurnished,1,27,2083021.69
+Ibadan,UI,Apartment,4,4,173.8,Unfurnished,1,23,1729697.5
+Ibadan,Bodija,Detached house,5,7,253.9,Furnished,1,34,6993623.79
+Abuja,Gwarinpa,Duplex,3,3,202.5,Unfurnished,1,10,4258178.04
+Port Harcourt,Rumuola,Detached house,3,4,172.9,Semi-furnished,1,11,4409257.9
+Abuja,Gwarinpa,Apartment,3,5,184.7,Semi-furnished,1,3,3206883.04
+Port Harcourt,GRA,Apartment,1,3,63.6,Semi-furnished,0,26,967684.83
+Lagos,Surulere,Apartment,1,1,107.0,Unfurnished,1,23,1209479.74
+Port Harcourt,Peter Odili,Duplex,4,4,204.9,Furnished,1,2,5627326.44
+Abuja,Maitama,Apartment,1,3,121.7,Unfurnished,1,30,1639844.54
+Abuja,Gwarinpa,Duplex,4,5,207.2,Unfurnished,1,28,4655837.31
+Abuja,Gwarinpa,Bungalow,5,5,235.5,Semi-furnished,1,26,3265248.96
+Ibadan,Bodija,Duplex,4,4,207.6,Unfurnished,0,16,3604824.0
+Ibadan,UI,Apartment,5,6,216.4,Semi-furnished,1,0,3216626.44
+Ibadan,Ring Road,Apartment,1,2,65.0,Unfurnished,1,10,1291004.01
+Lagos,Ajah,Bungalow,5,6,236.7,Semi-furnished,0,2,4260266.89
+Lagos,Surulere,Apartment,4,6,219.4,Semi-furnished,1,5,4097921.61
+Abuja,Kubwa,Bungalow,4,4,203.5,Unfurnished,1,34,3740173.82
+Abuja,Gwarinpa,Apartment,1,2,113.2,Unfurnished,1,12,1377099.94
+Ibadan,Ring Road,Apartment,5,6,272.7,Furnished,1,11,4081577.46
+Abuja,Wuse,Bungalow,5,5,232.1,Unfurnished,0,10,3098857.05
+Ibadan,Bodija,Detached house,3,3,164.1,Furnished,0,1,4425793.21
+Lagos,Ajah,Detached house,3,4,154.9,Unfurnished,1,1,4411081.36
+Lagos,Ikeja,Duplex,4,5,242.8,Unfurnished,0,26,3930825.38
+Ibadan,Ring Road,Apartment,4,4,196.5,Furnished,1,5,3728283.62
+Lagos,Ajah,Duplex,1,1,102.4,Furnished,1,15,2226484.73
+Abuja,Wuse,Apartment,3,4,164.4,Semi-furnished,1,8,3235253.68
+Ibadan,UI,Apartment,4,5,179.7,Unfurnished,0,1,1980561.72
+Abuja,Kubwa,Detached house,2,3,138.3,Unfurnished,1,26,4032041.04
+Abuja,Maitama,Apartment,4,5,174.7,Furnished,1,0,3766493.83
+Port Harcourt,Peter Odili,Apartment,5,6,234.4,Unfurnished,1,16,2780224.83
+Lagos,Ikeja,Apartment,4,6,175.9,Unfurnished,0,3,2527890.17
+Ibadan,Ring Road,Apartment,2,3,115.7,Unfurnished,1,18,1381648.98
+Abuja,Kubwa,Bungalow,5,7,209.7,Unfurnished,1,3,3417928.57
+Lagos,Ajah,Detached house,1,3,109.0,Unfurnished,1,5,3288510.18
+Port Harcourt,Rumuola,Duplex,5,7,227.9,Furnished,1,28,6201527.06
+Port Harcourt,Rumuola,Duplex,3,3,182.6,Unfurnished,1,7,3460981.6
+Lagos,Yaba,Apartment,2,3,136.5,Furnished,1,15,2832362.43
+Port Harcourt,GRA,Apartment,5,6,222.5,Semi-furnished,1,10,3628942.35
+Ibadan,Bodija,Apartment,2,2,157.0,Unfurnished,0,5,1706770.25
+Port Harcourt,Peter Odili,Apartment,3,5,184.6,Semi-furnished,0,6,3257228.74
+Ibadan,Ring Road,Bungalow,2,4,135.5,Unfurnished,1,20,1847541.06
+Lagos,Lekki,Detached house,1,3,55.7,Unfurnished,1,7,1970627.0
+Abuja,Kubwa,Apartment,5,7,243.7,Unfurnished,1,19,2685778.78
+Lagos,Yaba,Bungalow,1,3,85.4,Semi-furnished,1,29,1390476.58
+Lagos,Ikeja,Duplex,5,5,185.4,Semi-furnished,1,19,3090049.98
+Lagos,Yaba,Apartment,5,7,225.1,Unfurnished,1,2,3708212.14
+Abuja,Kubwa,Apartment,3,4,153.3,Semi-furnished,1,24,2221037.65
+Lagos,Lekki,Apartment,5,6,205.0,Unfurnished,1,15,2846563.53
+Lagos,Yaba,Apartment,5,5,280.9,Unfurnished,1,28,5169141.12
+Port Harcourt,Rumuola,Apartment,1,2,109.7,Furnished,1,7,2038323.21
+Ibadan,Bodija,Apartment,4,5,199.4,Furnished,1,31,3222209.13
+Lagos,Ajah,Apartment,4,5,193.8,Unfurnished,1,30,3051555.28
+Ibadan,Bodija,Apartment,5,7,248.3,Furnished,0,6,4576268.65
+Lagos,Surulere,Detached house,1,3,108.9,Unfurnished,1,12,3211021.9
+Port Harcourt,Rumuola,Bungalow,3,3,197.0,Unfurnished,1,34,2615640.43
+Abuja,Gwarinpa,Apartment,1,1,76.1,Unfurnished,1,19,1610713.15
+Port Harcourt,GRA,Apartment,1,3,141.0,Unfurnished,1,7,1708861.86
+Port Harcourt,Peter Odili,Apartment,3,3,165.5,Unfurnished,1,32,2272200.74
+Lagos,Ikeja,Duplex,3,5,160.8,Semi-furnished,1,7,4795934.65
+Lagos,Ikeja,Apartment,3,3,191.9,Unfurnished,1,21,2374588.49
+Port Harcourt,Rumuola,Apartment,1,1,79.9,Unfurnished,0,22,1235949.69
+Port Harcourt,GRA,Bungalow,4,4,185.9,Unfurnished,1,20,2469459.31
+Abuja,Gwarinpa,Duplex,5,6,225.4,Unfurnished,1,16,6066876.83
+Ibadan,Akobo,Apartment,3,5,203.4,Unfurnished,0,17,2325516.09
+Port Harcourt,Peter Odili,Detached house,4,6,202.5,Furnished,1,14,7688988.91
+Abuja,Maitama,Detached house,5,7,221.2,Furnished,1,20,5463977.27
+Abuja,Gwarinpa,Apartment,3,4,172.4,Unfurnished,1,26,1685730.56
+Lagos,Ajah,Apartment,3,3,137.9,Unfurnished,0,28,2205904.23
+Lagos,Lekki,Detached house,5,5,222.2,Unfurnished,1,24,5860194.47
+Abuja,Gwarinpa,Apartment,2,2,121.3,Unfurnished,1,29,1879006.28
+Ibadan,Akobo,Detached house,4,4,192.5,Unfurnished,1,15,4350990.87
+Lagos,Yaba,Apartment,4,4,204.1,Unfurnished,0,6,3385857.72
+Abuja,Maitama,Apartment,2,4,139.6,Furnished,1,8,2438498.29
+Lagos,Ajah,Bungalow,3,4,164.8,Semi-furnished,1,29,3349770.29
+Port Harcourt,Peter Odili,Apartment,1,2,112.2,Semi-furnished,1,17,1410933.18
+Port Harcourt,GRA,Apartment,1,3,62.9,Furnished,1,26,1341565.33
+Port Harcourt,GRA,Apartment,3,5,164.8,Unfurnished,1,21,2184237.51
+Lagos,Lekki,Apartment,4,4,192.2,Furnished,1,26,3318362.18
+Abuja,Maitama,Detached house,1,3,91.4,Unfurnished,1,9,2073617.56
+Abuja,Wuse,Apartment,2,4,138.6,Unfurnished,0,0,1734619.13
+Abuja,Maitama,Apartment,4,6,177.2,Unfurnished,1,29,1727511.36
+Port Harcourt,GRA,Apartment,5,6,252.1,Unfurnished,1,26,2047527.54
+Lagos,Ikeja,Apartment,1,2,69.5,Furnished,1,14,1521295.39
+Lagos,Ajah,Apartment,4,5,210.2,Semi-furnished,1,2,4110933.07
+Lagos,Yaba,Apartment,3,3,199.9,Unfurnished,1,6,3003529.88
+Ibadan,Ring Road,Apartment,4,4,204.1,Furnished,1,9,4593058.69
+Lagos,Yaba,Apartment,5,5,252.7,Semi-furnished,1,1,5232865.29
+Abuja,Kubwa,Detached house,2,4,170.0,Furnished,1,18,4787258.86
+Lagos,Yaba,Apartment,4,4,228.9,Semi-furnished,1,27,3639908.16
+Lagos,Yaba,Detached house,1,3,46.9,Unfurnished,1,14,2259027.91
+Lagos,Yaba,Apartment,3,5,158.9,Unfurnished,1,27,2393571.01
+Abuja,Maitama,Apartment,2,4,96.3,Furnished,1,0,1897281.55
+Ibadan,UI,Apartment,4,4,189.7,Unfurnished,1,34,2277145.1
+Ibadan,Ring Road,Apartment,4,6,208.0,Semi-furnished,1,27,3077597.11
+Abuja,Gwarinpa,Detached house,4,6,172.0,Semi-furnished,1,0,6360048.86
+Abuja,Wuse,Apartment,5,7,245.5,Furnished,0,29,2719029.65
+Abuja,Maitama,Detached house,5,7,212.5,Unfurnished,1,30,6289963.09
+Port Harcourt,GRA,Apartment,2,4,124.1,Semi-furnished,1,3,2369369.51
+Ibadan,Bodija,Duplex,3,3,166.4,Furnished,1,7,4708923.9
+Lagos,Lekki,Bungalow,1,3,87.2,Unfurnished,0,28,1772093.13
+Abuja,Wuse,Apartment,1,1,124.8,Unfurnished,1,34,1317009.29
+Lagos,Surulere,Duplex,3,5,169.3,Semi-furnished,1,15,5053728.35
+Ibadan,Bodija,Apartment,3,4,172.4,Unfurnished,0,27,2064716.64
+Ibadan,UI,Detached house,4,6,192.3,Unfurnished,0,30,3192959.18
+Port Harcourt,Rumuola,Apartment,5,7,264.2,Semi-furnished,1,19,5069409.48
+Lagos,Surulere,Apartment,2,4,117.9,Unfurnished,1,19,1941116.25
+Ibadan,UI,Apartment,1,1,161.8,Unfurnished,1,15,1478188.9
+Lagos,Surulere,Apartment,3,4,194.6,Unfurnished,1,25,2282063.1
+Port Harcourt,Peter Odili,Apartment,4,5,151.4,Furnished,1,18,3592040.0
+Port Harcourt,Peter Odili,Apartment,3,3,192.3,Unfurnished,1,5,2563824.06
+Lagos,Yaba,Apartment,4,4,201.7,Furnished,0,19,3788940.42
+Lagos,Ikeja,Duplex,2,3,137.0,Furnished,1,5,4051942.46
+Lagos,Yaba,Bungalow,5,7,246.0,Unfurnished,0,7,3805079.63
+Port Harcourt,Peter Odili,Bungalow,1,2,94.3,Furnished,0,25,1869851.11
+Port Harcourt,Peter Odili,Apartment,5,7,274.3,Furnished,1,15,5105516.77
+Port Harcourt,GRA,Apartment,4,5,217.7,Semi-furnished,1,6,3681619.04
+Ibadan,Ring Road,Apartment,2,3,154.3,Furnished,1,4,1748470.32
+Lagos,Surulere,Duplex,1,1,114.6,Semi-furnished,0,3,3334233.84
+Lagos,Lekki,Duplex,1,3,123.0,Unfurnished,1,0,3328453.03
+Ibadan,UI,Apartment,3,5,176.4,Unfurnished,1,4,2052113.13
+Lagos,Surulere,Apartment,1,3,86.4,Semi-furnished,1,23,1296450.48
+Ibadan,UI,Apartment,4,5,169.2,Unfurnished,1,25,2137370.29
+Lagos,Ikeja,Duplex,3,3,174.4,Furnished,1,21,5229678.91
+Port Harcourt,Rumuola,Duplex,4,4,199.1,Unfurnished,1,30,3865652.59
+Lagos,Lekki,Bungalow,5,6,253.3,Unfurnished,1,7,3545542.77
+Ibadan,Bodija,Detached house,4,6,214.6,Semi-furnished,0,8,3081820.71
+Port Harcourt,GRA,Duplex,4,5,227.6,Unfurnished,1,14,3637691.55
+Ibadan,Akobo,Detached house,3,4,168.8,Furnished,1,19,4952082.35
+Abuja,Kubwa,Apartment,1,3,81.0,Semi-furnished,0,16,1966011.73
+Ibadan,UI,Detached house,4,4,187.4,Unfurnished,1,16,2826403.47
+Port Harcourt,Rumuola,Apartment,1,3,80.0,Unfurnished,1,23,1211266.49
+Lagos,Ikeja,Apartment,1,3,104.7,Unfurnished,1,11,1512643.89
+Port Harcourt,GRA,Bungalow,1,3,94.0,Unfurnished,1,17,1402075.24
+Ibadan,UI,Apartment,2,3,152.5,Unfurnished,0,18,1931460.17
+Ibadan,UI,Duplex,2,4,139.8,Unfurnished,1,3,2681008.0
+Port Harcourt,Peter Odili,Apartment,5,6,222.7,Unfurnished,1,5,3015651.69
+Lagos,Surulere,Detached house,1,3,105.1,Semi-furnished,1,32,3205065.98
+Port Harcourt,Peter Odili,Duplex,2,4,183.7,Unfurnished,1,25,3486119.0
+Lagos,Surulere,Bungalow,2,2,110.6,Furnished,1,0,2450527.16
+Lagos,Ajah,Apartment,1,1,103.5,Unfurnished,1,27,1667526.86
+Ibadan,Akobo,Bungalow,3,5,168.5,Furnished,1,9,3221766.96
+Abuja,Kubwa,Apartment,2,3,163.8,Unfurnished,0,7,2422996.09
+Lagos,Yaba,Detached house,2,3,113.1,Unfurnished,1,6,3986868.01
+Abuja,Maitama,Apartment,4,5,183.1,Unfurnished,1,1,2371422.96
+Ibadan,Akobo,Duplex,1,2,162.9,Semi-furnished,0,4,3017613.89
+Port Harcourt,Peter Odili,Duplex,1,3,76.0,Unfurnished,0,23,1798118.79
+Port Harcourt,Peter Odili,Apartment,3,4,169.3,Furnished,0,21,2674424.83
+Port Harcourt,GRA,Apartment,2,2,136.2,Unfurnished,1,9,1253424.98
+Lagos,Ikeja,Apartment,2,3,109.6,Semi-furnished,1,0,2314438.25
+Lagos,Yaba,Duplex,5,5,250.3,Furnished,1,2,8817241.9
+Port Harcourt,GRA,Detached house,4,6,187.3,Unfurnished,1,10,4382486.59
+Lagos,Lekki,Duplex,1,1,93.8,Semi-furnished,1,25,2444953.95
+Port Harcourt,Peter Odili,Apartment,2,4,155.0,Unfurnished,1,1,2098897.18
+Lagos,Ajah,Apartment,5,7,257.0,Unfurnished,1,26,3434392.97
+Abuja,Gwarinpa,Apartment,3,5,158.5,Unfurnished,1,12,2462314.84
+Ibadan,Ring Road,Detached house,3,5,152.4,Unfurnished,0,5,3416887.53
+Lagos,Ikeja,Apartment,3,3,229.5,Semi-furnished,1,32,2630959.15
+Abuja,Maitama,Detached house,1,1,102.8,Semi-furnished,0,10,2331776.42
+Abuja,Gwarinpa,Apartment,5,5,222.2,Semi-furnished,1,11,3491055.98
+Ibadan,Bodija,Bungalow,4,5,233.6,Furnished,0,9,5256779.87
+Abuja,Maitama,Bungalow,5,6,221.3,Unfurnished,1,11,2901899.49
+Ibadan,Ring Road,Apartment,3,5,181.2,Semi-furnished,1,20,2451945.01
+Lagos,Yaba,Bungalow,1,3,100.4,Unfurnished,1,26,2332068.88
+Port Harcourt,Rumuola,Apartment,5,5,218.0,Unfurnished,0,19,2892945.68
+Abuja,Gwarinpa,Apartment,4,4,193.1,Semi-furnished,1,12,3505326.76
+Abuja,Kubwa,Duplex,1,3,109.6,Unfurnished,1,12,3149570.67
+Lagos,Ajah,Apartment,3,4,170.3,Semi-furnished,1,19,2561405.39
+Port Harcourt,Peter Odili,Duplex,5,6,241.9,Furnished,0,20,6316181.05
+Port Harcourt,Peter Odili,Bungalow,2,4,145.7,Unfurnished,1,22,2543422.79
+Abuja,Wuse,Apartment,3,5,168.0,Unfurnished,1,2,2030572.48
+Lagos,Yaba,Apartment,4,5,191.3,Semi-furnished,0,10,3350470.81
+Port Harcourt,Peter Odili,Bungalow,2,4,149.9,Unfurnished,1,8,2374254.03
+Abuja,Maitama,Duplex,3,4,117.7,Unfurnished,1,31,2785198.78
+Port Harcourt,Rumuola,Apartment,2,2,130.3,Furnished,0,28,1817012.12
+Abuja,Wuse,Apartment,3,3,102.6,Unfurnished,0,9,1550911.73
+Abuja,Gwarinpa,Duplex,1,2,124.3,Unfurnished,1,10,2993244.42
+Lagos,Ajah,Duplex,2,3,144.8,Unfurnished,1,2,3330077.18
+Lagos,Surulere,Apartment,5,7,223.5,Unfurnished,0,2,3009016.93
+Lagos,Surulere,Duplex,2,4,124.1,Unfurnished,1,14,3743079.76
+Abuja,Wuse,Detached house,5,5,270.1,Semi-furnished,1,3,6104758.28
+Port Harcourt,Peter Odili,Apartment,3,4,179.2,Unfurnished,1,18,2428814.2
+Port Harcourt,Rumuola,Apartment,5,7,272.3,Semi-furnished,1,20,3167428.13
+Lagos,Yaba,Apartment,1,1,101.9,Furnished,0,1,2580705.57
+Lagos,Lekki,Duplex,2,4,89.8,Semi-furnished,1,19,3032674.02
+Lagos,Ikeja,Apartment,1,2,114.3,Semi-furnished,1,19,1817444.45
+Abuja,Kubwa,Apartment,3,4,177.1,Furnished,1,30,2901690.5
+Abuja,Gwarinpa,Duplex,3,5,202.6,Unfurnished,1,17,3712475.51
+Port Harcourt,Peter Odili,Apartment,1,1,97.5,Furnished,1,29,1772377.09
+Lagos,Lekki,Duplex,4,4,199.0,Semi-furnished,1,26,4715860.76
+Port Harcourt,Peter Odili,Bungalow,1,2,114.7,Semi-furnished,1,14,2048914.56
+Abuja,Wuse,Duplex,2,3,109.5,Unfurnished,1,16,2249762.14
+Port Harcourt,Rumuola,Duplex,4,6,211.2,Semi-furnished,1,9,4619553.24
+Port Harcourt,Peter Odili,Apartment,1,3,47.8,Semi-furnished,0,18,1247456.85
+Lagos,Ikeja,Detached house,5,7,269.8,Unfurnished,1,33,3777514.32
+Ibadan,Bodija,Duplex,4,4,195.4,Unfurnished,0,12,4794033.67
+Port Harcourt,Peter Odili,Duplex,5,5,206.5,Furnished,1,7,6167773.9
+Abuja,Kubwa,Apartment,5,7,218.4,Unfurnished,0,21,3227543.04
+Port Harcourt,Peter Odili,Duplex,5,6,256.3,Unfurnished,0,26,4580366.62
+Port Harcourt,Peter Odili,Detached house,5,7,231.1,Furnished,1,9,6965316.3
+Port Harcourt,Rumuola,Apartment,4,5,164.5,Unfurnished,1,8,2581069.16
+Lagos,Lekki,Duplex,2,4,125.3,Semi-furnished,1,7,3751873.5
+Abuja,Kubwa,Apartment,5,7,252.9,Semi-furnished,1,33,4150494.25
+Port Harcourt,Rumuola,Apartment,4,4,185.6,Semi-furnished,1,33,2818415.38
+Port Harcourt,Rumuola,Duplex,1,2,130.3,Unfurnished,1,29,2642477.15
+Lagos,Yaba,Apartment,1,3,124.0,Unfurnished,1,10,1422596.29
+Abuja,Gwarinpa,Detached house,5,5,245.5,Unfurnished,1,8,6783506.71
+Abuja,Wuse,Duplex,4,6,198.2,Unfurnished,0,21,3698282.53
+Lagos,Ajah,Apartment,4,5,205.2,Unfurnished,1,16,2899132.54
+Port Harcourt,Peter Odili,Apartment,5,5,235.3,Furnished,0,32,4098291.42
+Abuja,Wuse,Apartment,5,6,228.1,Unfurnished,1,7,3052320.18
+Abuja,Kubwa,Apartment,4,6,186.0,Unfurnished,1,10,3404322.94
+Ibadan,Ring Road,Apartment,5,7,257.3,Unfurnished,0,24,3579776.71
+Port Harcourt,Peter Odili,Detached house,2,2,132.6,Furnished,1,12,4339214.7
+Lagos,Ikeja,Duplex,2,2,166.6,Furnished,1,19,4912049.89
+Port Harcourt,Rumuola,Bungalow,2,4,139.4,Semi-furnished,1,19,2476784.73
+Ibadan,Bodija,Apartment,3,4,174.0,Unfurnished,1,19,1870621.21
+Ibadan,Akobo,Detached house,2,3,156.3,Semi-furnished,1,6,3749078.6
+Abuja,Gwarinpa,Bungalow,2,4,141.8,Furnished,1,0,3290413.44
+Ibadan,Bodija,Detached house,5,5,267.2,Unfurnished,1,15,6333142.58
+Port Harcourt,GRA,Detached house,4,5,209.5,Unfurnished,1,19,4230568.98
+Lagos,Surulere,Duplex,1,2,118.1,Unfurnished,1,16,2116811.82
+Abuja,Maitama,Duplex,1,2,83.0,Unfurnished,1,24,2395679.16
+Ibadan,UI,Duplex,1,2,129.8,Unfurnished,1,9,2128088.34
+Abuja,Maitama,Bungalow,2,3,135.1,Furnished,0,8,3002885.19
+Port Harcourt,Rumuola,Apartment,1,3,87.1,Unfurnished,1,30,1064198.65
+Ibadan,Akobo,Apartment,3,5,206.1,Semi-furnished,1,12,2300578.51
+Lagos,Ikeja,Apartment,2,2,116.8,Unfurnished,1,30,1756143.07
+Abuja,Maitama,Duplex,5,7,217.8,Unfurnished,1,23,4325658.87
+Abuja,Gwarinpa,Apartment,1,2,99.6,Unfurnished,1,31,1721254.69
+Ibadan,UI,Apartment,4,4,213.0,Semi-furnished,0,8,2892004.08
+Ibadan,Akobo,Detached house,1,3,84.8,Unfurnished,0,12,1341105.37
+Port Harcourt,GRA,Apartment,1,3,71.9,Furnished,1,3,1676066.97
+Lagos,Yaba,Detached house,4,5,213.7,Furnished,0,18,5724379.06
+Lagos,Lekki,Bungalow,3,4,166.1,Furnished,0,1,3605925.89
+Port Harcourt,GRA,Apartment,5,5,214.9,Semi-furnished,1,26,3065925.59
+Ibadan,Bodija,Apartment,4,4,208.9,Unfurnished,1,7,2523421.64
+Abuja,Maitama,Bungalow,3,4,210.5,Unfurnished,1,13,2413213.73
+Port Harcourt,Peter Odili,Duplex,3,4,161.1,Semi-furnished,1,18,4684967.48
+Ibadan,Akobo,Duplex,1,2,60.9,Unfurnished,1,4,1652717.89
+Port Harcourt,GRA,Apartment,2,4,111.9,Unfurnished,1,14,1556820.83
+Lagos,Surulere,Apartment,3,3,177.3,Semi-furnished,0,32,2394666.44
+Port Harcourt,Peter Odili,Detached house,1,2,88.1,Semi-furnished,0,29,2446886.18
+Port Harcourt,Rumuola,Detached house,3,5,164.6,Semi-furnished,0,23,5455472.73
+Ibadan,Bodija,Detached house,2,3,112.8,Unfurnished,1,26,2791538.61
+Lagos,Yaba,Detached house,1,3,98.8,Unfurnished,1,13,3578462.11
+Ibadan,Ring Road,Bungalow,3,4,194.2,Unfurnished,1,6,2500591.98
+Ibadan,Bodija,Apartment,2,3,156.3,Unfurnished,1,14,1640170.52
+Lagos,Lekki,Duplex,5,6,246.1,Unfurnished,0,15,5039135.18
+Lagos,Lekki,Duplex,3,4,158.2,Unfurnished,1,0,4600087.27
+Abuja,Maitama,Apartment,3,3,184.9,Unfurnished,0,13,2876463.09
+Lagos,Yaba,Duplex,4,5,184.9,Furnished,0,34,4692724.03
+Ibadan,UI,Apartment,3,5,175.1,Unfurnished,1,14,2352660.11
+Port Harcourt,Rumuola,Bungalow,1,2,77.0,Unfurnished,1,19,1455592.56
+Lagos,Yaba,Apartment,5,5,270.1,Semi-furnished,1,30,4120595.6
+Lagos,Ajah,Detached house,1,2,67.7,Semi-furnished,1,2,3917718.75
+Abuja,Maitama,Duplex,3,3,203.6,Semi-furnished,1,25,3896192.28
+Port Harcourt,Peter Odili,Apartment,1,2,50.7,Unfurnished,1,0,962985.5
+Ibadan,UI,Apartment,1,1,116.6,Furnished,0,0,1717722.78
+Port Harcourt,GRA,Bungalow,1,3,82.0,Unfurnished,0,18,1053345.04
+Ibadan,Ring Road,Apartment,4,5,206.7,Unfurnished,0,32,1845338.82
+Ibadan,Ring Road,Apartment,1,1,100.9,Furnished,1,22,1244005.37
+Lagos,Surulere,Detached house,2,4,135.0,Unfurnished,0,6,4292991.34
+Ibadan,Bodija,Apartment,1,2,84.1,Unfurnished,1,2,1057255.24
+Port Harcourt,Peter Odili,Apartment,5,6,246.1,Semi-furnished,0,1,4254874.8
+Abuja,Kubwa,Detached house,1,2,39.7,Semi-furnished,0,20,2015099.37
+Ibadan,Akobo,Apartment,2,2,135.5,Furnished,1,9,2598680.29
+Abuja,Maitama,Detached house,2,4,109.3,Unfurnished,0,33,2467451.54
+Abuja,Maitama,Apartment,1,2,111.7,Unfurnished,1,14,1291298.43
+Lagos,Surulere,Detached house,2,3,135.6,Unfurnished,1,2,3506470.68
+Ibadan,Akobo,Apartment,2,2,133.8,Furnished,1,31,2029462.95
+Abuja,Gwarinpa,Bungalow,4,4,202.2,Furnished,0,16,3834032.45
+Abuja,Wuse,Duplex,1,3,70.9,Semi-furnished,0,30,2148621.83
+Abuja,Maitama,Duplex,2,4,170.8,Furnished,1,15,3991003.62
+Port Harcourt,Rumuola,Apartment,1,3,118.0,Furnished,1,11,2521801.75
+Lagos,Lekki,Bungalow,5,6,196.6,Semi-furnished,0,11,4204921.55
+Lagos,Lekki,Duplex,2,4,137.6,Unfurnished,1,18,3791045.16
+Abuja,Kubwa,Bungalow,5,5,195.0,Furnished,1,32,4688710.46
+Abuja,Wuse,Apartment,4,4,193.0,Unfurnished,1,32,2414370.93
+Port Harcourt,GRA,Detached house,4,5,212.9,Unfurnished,1,11,4614343.57
+Ibadan,UI,Detached house,3,4,197.7,Unfurnished,1,16,3836726.93
+Ibadan,Ring Road,Apartment,2,4,154.6,Unfurnished,0,11,1497679.61
+Abuja,Maitama,Apartment,4,6,180.0,Furnished,0,4,3149852.69
+Abuja,Gwarinpa,Detached house,4,5,208.8,Semi-furnished,1,29,5516397.18
+Ibadan,Bodija,Bungalow,1,1,118.9,Semi-furnished,1,14,1949139.32
+Ibadan,UI,Apartment,1,1,72.3,Unfurnished,0,20,746198.89
+Lagos,Lekki,Apartment,4,6,221.3,Furnished,0,27,4158223.06
+Port Harcourt,GRA,Detached house,4,4,187.7,Unfurnished,1,3,5125041.56
+Ibadan,Akobo,Detached house,3,5,147.6,Furnished,1,11,4226440.68
+Lagos,Lekki,Bungalow,3,5,141.5,Unfurnished,0,9,2977099.21
+Port Harcourt,Peter Odili,Bungalow,1,1,116.5,Unfurnished,1,10,1440406.03
+Lagos,Ikeja,Apartment,4,4,217.0,Unfurnished,1,19,2796386.45
+Abuja,Kubwa,Bungalow,4,5,219.7,Unfurnished,0,29,3050957.47
+Abuja,Kubwa,Apartment,1,1,111.8,Semi-furnished,0,24,2546586.55
+Ibadan,Bodija,Apartment,1,1,108.2,Semi-furnished,1,18,1451040.19
+Port Harcourt,Peter Odili,Detached house,5,6,237.1,Unfurnished,1,6,7951808.31
+Lagos,Yaba,Apartment,3,3,168.9,Unfurnished,1,15,2504757.43
+Port Harcourt,Rumuola,Duplex,5,7,219.8,Unfurnished,1,32,5072583.11
+Abuja,Kubwa,Bungalow,2,3,96.3,Unfurnished,1,17,2170636.2
+Ibadan,UI,Apartment,5,7,252.4,Unfurnished,0,10,2504087.92
+Abuja,Wuse,Apartment,5,6,208.7,Semi-furnished,1,17,3031474.87
+Lagos,Ajah,Duplex,5,5,262.5,Semi-furnished,1,22,7003591.04
+Abuja,Maitama,Apartment,5,5,232.5,Unfurnished,0,16,2756348.91
+Lagos,Ajah,Duplex,4,4,182.4,Unfurnished,1,14,3650977.89
+Ibadan,Akobo,Duplex,2,3,166.4,Unfurnished,1,12,3020870.03
+Port Harcourt,GRA,Apartment,5,6,253.5,Unfurnished,0,8,3602511.02
+Abuja,Wuse,Bungalow,5,7,252.0,Unfurnished,0,27,2555523.84
+Ibadan,Ring Road,Apartment,1,3,105.7,Unfurnished,1,10,1110507.41
+Ibadan,Akobo,Detached house,5,6,265.3,Unfurnished,1,31,4821177.97
+Ibadan,Akobo,Apartment,1,2,80.7,Unfurnished,1,12,903946.55
+Port Harcourt,Rumuola,Apartment,4,6,213.7,Unfurnished,1,6,2731112.74
+Lagos,Lekki,Detached house,3,3,161.7,Unfurnished,0,13,4670958.48
+Lagos,Yaba,Apartment,3,4,208.4,Semi-furnished,1,19,3028090.39
+Ibadan,UI,Duplex,3,3,161.1,Semi-furnished,1,11,3571564.13
+Abuja,Gwarinpa,Bungalow,3,3,183.6,Unfurnished,1,0,3088375.08
+Lagos,Surulere,Apartment,5,5,261.5,Furnished,1,33,4713845.52
+Ibadan,Bodija,Detached house,5,6,228.9,Unfurnished,0,18,5415170.12
+Abuja,Wuse,Apartment,5,5,265.0,Unfurnished,0,25,2717294.28
+Abuja,Maitama,Apartment,3,5,176.2,Furnished,1,17,2916476.82
+Port Harcourt,Rumuola,Duplex,2,4,126.3,Unfurnished,1,3,2876742.42
+Abuja,Gwarinpa,Apartment,3,4,162.3,Furnished,1,25,2409081.08
+Lagos,Ikeja,Apartment,4,5,216.9,Unfurnished,1,5,3144269.05
+Abuja,Kubwa,Duplex,1,2,40.5,Unfurnished,1,15,1634619.24
+Lagos,Yaba,Apartment,2,3,139.7,Unfurnished,0,20,1761060.95
+Lagos,Ajah,Apartment,1,3,102.7,Furnished,1,9,2000563.55
+Abuja,Maitama,Apartment,1,1,93.9,Furnished,1,34,1745579.51
+Lagos,Surulere,Apartment,3,5,168.4,Semi-furnished,1,13,2340606.47
+Abuja,Gwarinpa,Apartment,2,4,117.5,Unfurnished,1,33,1906815.52
+Abuja,Maitama,Apartment,5,7,229.1,Semi-furnished,1,6,4145669.64
+Port Harcourt,GRA,Duplex,5,6,276.8,Unfurnished,1,24,3885640.41
+Port Harcourt,GRA,Detached house,3,4,172.8,Semi-furnished,1,20,4062544.16
+Port Harcourt,Rumuola,Apartment,5,7,240.2,Semi-furnished,1,19,3236445.01
+Ibadan,UI,Detached house,4,6,216.6,Semi-furnished,1,18,5632938.66
+Port Harcourt,Rumuola,Detached house,5,7,251.6,Unfurnished,1,21,5516111.14
+Ibadan,Ring Road,Apartment,3,4,171.4,Unfurnished,0,34,1752972.07
+Abuja,Kubwa,Apartment,3,5,135.2,Unfurnished,1,0,2839657.47
+Ibadan,Bodija,Duplex,5,5,219.3,Unfurnished,1,11,3764096.86
+Port Harcourt,GRA,Apartment,2,3,180.4,Unfurnished,1,16,2367768.25
+Ibadan,Akobo,Apartment,1,2,124.1,Unfurnished,1,1,1036743.63
+Port Harcourt,Rumuola,Detached house,3,4,159.0,Unfurnished,1,17,4533281.65
+Port Harcourt,Peter Odili,Duplex,3,5,175.8,Unfurnished,1,6,3424986.56
+Port Harcourt,GRA,Apartment,2,2,134.1,Semi-furnished,0,28,1629409.23
+Ibadan,Ring Road,Apartment,3,5,184.0,Unfurnished,1,31,2002933.62
+Port Harcourt,Rumuola,Detached house,2,2,146.2,Unfurnished,0,11,3682844.79
+Ibadan,Ring Road,Bungalow,2,4,128.3,Unfurnished,1,23,1829453.37
+Abuja,Gwarinpa,Apartment,5,6,205.1,Unfurnished,0,5,3264029.07
+Abuja,Gwarinpa,Duplex,1,3,134.3,Unfurnished,0,20,2746729.66
+Ibadan,UI,Duplex,5,5,259.0,Furnished,1,9,6436197.12
+Port Harcourt,Peter Odili,Detached house,5,6,225.7,Furnished,1,7,7864884.22
+Lagos,Yaba,Apartment,3,4,132.5,Furnished,1,28,2879919.29
+Ibadan,Bodija,Detached house,4,4,220.8,Unfurnished,1,23,5288326.92
+Port Harcourt,Rumuola,Apartment,5,7,250.8,Unfurnished,1,7,3933016.24
+Ibadan,Bodija,Apartment,4,6,191.6,Furnished,1,7,3567060.08
+Lagos,Ikeja,Apartment,2,3,136.7,Unfurnished,1,7,2544979.26
+Port Harcourt,Rumuola,Apartment,1,2,88.0,Unfurnished,1,27,1312769.94
+Port Harcourt,Peter Odili,Detached house,1,1,87.4,Unfurnished,0,5,2453046.44
+Ibadan,UI,Bungalow,4,5,206.5,Semi-furnished,0,24,3036148.04
+Lagos,Ikeja,Apartment,4,4,192.3,Unfurnished,1,10,2798705.3
+Lagos,Ikeja,Duplex,5,7,224.6,Unfurnished,1,2,4654255.99
+Lagos,Ajah,Bungalow,4,4,249.5,Semi-furnished,1,26,4515580.35
+Abuja,Maitama,Detached house,5,7,225.6,Unfurnished,1,5,5326078.47
+Ibadan,Akobo,Detached house,5,7,205.8,Semi-furnished,1,33,4490669.51
+Lagos,Ajah,Duplex,4,5,196.4,Unfurnished,1,25,4494664.83
+Port Harcourt,Peter Odili,Apartment,3,4,177.7,Unfurnished,0,6,2111837.13
+Lagos,Ikeja,Bungalow,4,4,195.6,Unfurnished,1,30,2800494.38
+Lagos,Surulere,Apartment,3,4,180.7,Furnished,0,9,2491318.31
+Abuja,Gwarinpa,Apartment,2,2,148.4,Unfurnished,1,14,2284084.36
+Port Harcourt,GRA,Bungalow,4,5,210.9,Furnished,1,33,4610976.2
+Abuja,Maitama,Apartment,5,7,197.3,Furnished,1,23,3275259.23
+Lagos,Ikeja,Bungalow,3,3,168.9,Unfurnished,1,33,2174240.0
+Ibadan,UI,Apartment,5,5,253.1,Semi-furnished,1,4,3802306.19
+Ibadan,Bodija,Apartment,2,2,116.1,Unfurnished,0,7,1588784.02
+Abuja,Maitama,Duplex,4,6,225.6,Unfurnished,1,32,4359327.58
+Ibadan,Akobo,Apartment,3,5,153.8,Semi-furnished,1,14,2110220.97
+Abuja,Maitama,Duplex,3,3,204.0,Unfurnished,1,12,3641015.39
+Ibadan,Akobo,Apartment,4,5,196.9,Unfurnished,0,21,2069341.68
+Ibadan,Akobo,Apartment,4,6,201.1,Semi-furnished,1,12,2780134.5
+Ibadan,UI,Detached house,4,5,195.2,Unfurnished,0,8,4241558.46
+Port Harcourt,Rumuola,Duplex,2,2,144.8,Semi-furnished,0,5,2775669.84
+Abuja,Kubwa,Detached house,1,1,79.4,Unfurnished,1,12,2615043.98
+Lagos,Surulere,Apartment,1,2,79.2,Unfurnished,1,5,1514895.2
+Lagos,Ikeja,Bungalow,1,1,89.5,Semi-furnished,1,0,2067762.43
+Port Harcourt,Rumuola,Bungalow,2,2,98.5,Furnished,0,3,2150154.0
+Port Harcourt,Peter Odili,Duplex,4,6,226.6,Semi-furnished,1,18,5326436.87
+Port Harcourt,GRA,Apartment,3,3,163.3,Unfurnished,1,26,1874382.17
+Ibadan,Bodija,Bungalow,5,6,274.3,Unfurnished,1,19,4183813.11
+Abuja,Gwarinpa,Apartment,1,1,94.4,Semi-furnished,1,32,1352300.56
+Ibadan,Ring Road,Apartment,5,5,223.0,Semi-furnished,1,32,3241625.77
+Lagos,Lekki,Bungalow,4,5,174.6,Unfurnished,1,8,3289623.83
+Ibadan,UI,Duplex,2,3,154.1,Unfurnished,0,17,2239813.43
+Abuja,Maitama,Apartment,2,4,93.8,Furnished,0,26,1946510.32
+Lagos,Ikeja,Bungalow,5,7,276.1,Semi-furnished,1,25,4284690.3
+Ibadan,Bodija,Apartment,2,2,135.4,Unfurnished,1,4,1467656.03
+Ibadan,UI,Apartment,3,3,177.0,Furnished,0,15,2334259.13
+Ibadan,Bodija,Apartment,4,4,188.4,Unfurnished,1,22,2332335.0
+Lagos,Yaba,Duplex,3,3,118.5,Unfurnished,0,8,2790740.65
+Lagos,Ajah,Bungalow,5,7,247.1,Unfurnished,0,25,3372652.36
+Lagos,Surulere,Apartment,1,3,76.9,Semi-furnished,1,11,2010716.19
+Abuja,Wuse,Duplex,3,3,120.8,Unfurnished,1,27,2789486.3
+Lagos,Ajah,Bungalow,1,2,75.8,Unfurnished,0,1,1782795.15
+Port Harcourt,GRA,Detached house,5,5,223.4,Furnished,1,14,7214778.28
+Abuja,Gwarinpa,Detached house,4,5,215.3,Unfurnished,1,16,5206607.5
+Lagos,Yaba,Apartment,1,2,115.5,Unfurnished,1,28,1322179.67
+Port Harcourt,Rumuola,Apartment,4,6,257.4,Unfurnished,0,32,2912326.19
+Lagos,Surulere,Bungalow,1,3,86.2,Furnished,1,17,2338899.17
+Abuja,Gwarinpa,Apartment,5,6,218.1,Semi-furnished,0,28,2814020.71
+Lagos,Lekki,Detached house,4,4,242.4,Unfurnished,1,28,5251513.58
+Port Harcourt,Rumuola,Apartment,3,3,164.4,Semi-furnished,1,1,2486087.77
+Port Harcourt,Rumuola,Apartment,2,2,161.3,Unfurnished,1,3,2118899.94
+Abuja,Wuse,Apartment,4,6,227.3,Semi-furnished,1,6,2640283.01
+Lagos,Ikeja,Apartment,2,3,184.3,Furnished,0,11,2954063.33
+Ibadan,UI,Apartment,3,3,175.6,Semi-furnished,1,31,2202023.24
+Abuja,Maitama,Apartment,4,6,197.9,Semi-furnished,0,21,2310312.96
+Ibadan,UI,Apartment,5,6,225.8,Semi-furnished,1,16,3194348.25
+Abuja,Kubwa,Apartment,1,2,113.1,Furnished,1,19,2269602.18
+Port Harcourt,GRA,Duplex,3,3,166.7,Unfurnished,1,17,2829812.58
+Lagos,Surulere,Apartment,1,2,96.1,Unfurnished,0,1,1728550.08
+Abuja,Wuse,Apartment,4,4,224.0,Unfurnished,1,14,2668457.26
+Abuja,Kubwa,Apartment,4,5,191.2,Unfurnished,1,23,2987499.04
+Ibadan,Bodija,Apartment,4,6,201.5,Unfurnished,1,0,2316949.13
+Lagos,Surulere,Bungalow,2,2,126.3,Semi-furnished,1,4,2703230.32
+Ibadan,Akobo,Detached house,5,7,222.0,Unfurnished,1,4,5605659.67
+Ibadan,Bodija,Apartment,1,1,73.9,Semi-furnished,1,8,1298399.65
+Lagos,Ajah,Duplex,2,4,138.8,Unfurnished,0,4,3084109.06
+Lagos,Ajah,Apartment,1,2,132.3,Unfurnished,0,32,1508443.18
+Port Harcourt,Peter Odili,Detached house,2,2,159.8,Unfurnished,1,12,3250767.79
+Lagos,Surulere,Apartment,1,3,107.8,Unfurnished,1,16,1655834.62
+Lagos,Ajah,Bungalow,2,4,118.1,Semi-furnished,0,21,1917766.11
+Ibadan,Bodija,Detached house,2,4,112.8,Unfurnished,1,19,2459463.81
+Lagos,Surulere,Detached house,4,6,164.5,Unfurnished,1,28,4384626.59
+Abuja,Kubwa,Apartment,5,5,248.3,Unfurnished,0,9,3864335.83
+Abuja,Wuse,Apartment,5,7,210.7,Furnished,0,1,2939582.92
+Ibadan,Ring Road,Apartment,3,5,147.5,Unfurnished,1,24,1998613.4
+Ibadan,Bodija,Bungalow,4,5,188.6,Furnished,0,16,3469313.02
+Ibadan,UI,Detached house,5,5,266.5,Unfurnished,1,33,4879230.98
+Lagos,Lekki,Apartment,5,7,224.0,Furnished,1,31,4577512.41
+Abuja,Wuse,Apartment,4,5,186.5,Unfurnished,1,14,2560232.11
+Abuja,Gwarinpa,Apartment,4,4,251.6,Unfurnished,0,24,2998189.77
+Abuja,Maitama,Apartment,4,6,205.8,Semi-furnished,0,0,3074892.17
+Ibadan,UI,Bungalow,4,6,242.8,Unfurnished,1,27,3037311.62
+Lagos,Surulere,Apartment,5,5,249.2,Semi-furnished,1,11,4594904.1
+Lagos,Ajah,Bungalow,1,1,131.0,Furnished,0,2,2667899.33
+Port Harcourt,GRA,Duplex,3,5,170.7,Semi-furnished,0,0,3209379.58
+Lagos,Ikeja,Detached house,5,6,244.7,Furnished,0,30,7399161.3
+Ibadan,Akobo,Apartment,3,5,129.6,Unfurnished,1,30,1926252.63
+Port Harcourt,Peter Odili,Duplex,2,4,159.6,Semi-furnished,0,23,3671941.68
+Port Harcourt,Rumuola,Apartment,4,5,212.5,Unfurnished,0,30,2226931.94
+Lagos,Ikeja,Detached house,1,3,91.5,Unfurnished,1,6,2442941.5
+Abuja,Wuse,Apartment,1,3,117.6,Unfurnished,1,17,1316608.43
+Abuja,Maitama,Detached house,2,2,125.3,Unfurnished,1,18,3580242.0
+Abuja,Kubwa,Apartment,5,7,225.5,Unfurnished,0,27,3711870.67
+Ibadan,Ring Road,Bungalow,3,4,170.0,Unfurnished,1,13,2419560.5
+Ibadan,Akobo,Apartment,4,4,206.0,Unfurnished,1,32,2578841.84
+Lagos,Surulere,Duplex,1,1,84.3,Unfurnished,0,7,2387835.01
+Lagos,Ikeja,Apartment,5,5,250.4,Unfurnished,1,28,2612043.25
+Port Harcourt,Peter Odili,Apartment,5,5,221.2,Unfurnished,1,10,3300264.47
+Ibadan,Ring Road,Apartment,5,6,238.2,Semi-furnished,0,17,2764915.38
+Abuja,Maitama,Duplex,5,7,235.6,Unfurnished,0,23,3638216.33
+Abuja,Wuse,Detached house,4,5,197.0,Furnished,0,12,5462579.21
+Abuja,Maitama,Duplex,1,3,121.3,Furnished,0,34,2765951.07
+Lagos,Lekki,Duplex,1,2,75.0,Furnished,1,31,2237320.03
+Lagos,Ajah,Detached house,4,6,247.8,Unfurnished,1,8,5263657.26
+Port Harcourt,GRA,Duplex,5,6,253.4,Unfurnished,0,7,5466235.13
+Port Harcourt,Peter Odili,Duplex,3,3,175.5,Unfurnished,1,29,3071760.6
+Port Harcourt,Rumuola,Apartment,3,4,154.9,Semi-furnished,1,30,2211177.89
+Lagos,Surulere,Bungalow,3,5,201.4,Unfurnished,1,4,2951430.14
+Ibadan,Ring Road,Apartment,4,4,211.9,Furnished,1,33,3417787.41
+Port Harcourt,GRA,Detached house,4,6,221.0,Semi-furnished,1,8,5122880.71
+Port Harcourt,Rumuola,Duplex,1,1,111.6,Unfurnished,1,14,2579698.26
+Port Harcourt,GRA,Bungalow,1,3,78.8,Unfurnished,1,17,1197022.63
+Lagos,Surulere,Apartment,2,2,144.3,Semi-furnished,0,8,2163791.28
+Lagos,Ajah,Detached house,4,5,218.0,Furnished,0,0,6508391.03
+Port Harcourt,Peter Odili,Apartment,3,4,168.8,Semi-furnished,1,7,2943053.86
+Lagos,Lekki,Apartment,5,7,222.0,Unfurnished,1,12,4288219.39
+Port Harcourt,Rumuola,Apartment,4,6,210.7,Furnished,1,33,3597009.38
+Port Harcourt,GRA,Bungalow,3,3,171.3,Unfurnished,1,22,1969338.69
+Lagos,Ikeja,Apartment,1,3,80.1,Unfurnished,1,7,1171462.22
+Lagos,Ikeja,Bungalow,5,6,229.0,Unfurnished,1,22,2770724.27
+Ibadan,Bodija,Bungalow,1,3,116.5,Unfurnished,1,2,1496390.23
+Ibadan,Akobo,Duplex,1,2,102.0,Unfurnished,1,15,1813368.91
+Port Harcourt,Peter Odili,Apartment,4,5,222.3,Unfurnished,0,30,2685030.68
+Abuja,Wuse,Apartment,3,4,174.2,Unfurnished,1,9,2510135.09
+Lagos,Lekki,Apartment,3,3,169.8,Unfurnished,0,0,2258267.48
+Abuja,Maitama,Apartment,5,7,199.2,Furnished,1,10,3836921.28
+Ibadan,Bodija,Apartment,4,6,208.0,Semi-furnished,0,3,2664370.8
+Lagos,Ajah,Apartment,5,5,247.9,Unfurnished,1,2,3095123.1
+Abuja,Kubwa,Apartment,4,4,188.9,Unfurnished,1,34,2950648.39
+Lagos,Lekki,Apartment,1,3,109.8,Semi-furnished,1,2,2165935.11
+Abuja,Gwarinpa,Detached house,4,6,185.2,Semi-furnished,1,25,4881007.69
+Lagos,Ikeja,Apartment,4,4,198.5,Semi-furnished,1,16,3646928.94
+Port Harcourt,Rumuola,Apartment,2,2,153.7,Unfurnished,0,28,1996177.95
+Lagos,Ikeja,Bungalow,4,5,231.0,Unfurnished,1,19,3213172.23
+Abuja,Wuse,Apartment,1,2,104.2,Unfurnished,1,33,1216817.76
+Ibadan,UI,Duplex,2,4,120.3,Furnished,1,14,1863148.01
+Port Harcourt,Peter Odili,Detached house,4,6,180.7,Semi-furnished,0,12,6051984.42
+Lagos,Yaba,Apartment,4,5,189.6,Unfurnished,1,2,2617413.76
+Port Harcourt,GRA,Apartment,2,3,108.6,Furnished,1,6,1842656.92
+Abuja,Maitama,Apartment,5,7,239.6,Unfurnished,1,32,2981466.92
+Lagos,Yaba,Apartment,3,4,149.2,Semi-furnished,1,25,2818944.41
+Lagos,Surulere,Apartment,1,3,86.3,Unfurnished,0,0,1503362.37
+Port Harcourt,Rumuola,Apartment,4,6,224.5,Furnished,1,7,3597935.55
+Ibadan,Akobo,Apartment,4,4,217.3,Unfurnished,0,23,2811945.69
+Ibadan,UI,Apartment,5,5,215.9,Semi-furnished,1,23,2708446.43
+Port Harcourt,Rumuola,Apartment,1,2,67.0,Unfurnished,1,28,1235050.5
+Abuja,Maitama,Duplex,2,4,132.3,Unfurnished,0,13,3158065.0
+Port Harcourt,Peter Odili,Duplex,3,5,130.1,Unfurnished,1,19,3392497.68
+Port Harcourt,Rumuola,Apartment,5,5,252.1,Furnished,1,29,3688940.27
+Port Harcourt,GRA,Detached house,4,4,197.1,Unfurnished,0,11,2634228.58
+Port Harcourt,GRA,Bungalow,3,4,175.4,Unfurnished,1,24,2388157.27
+Abuja,Wuse,Apartment,4,6,254.3,Semi-furnished,1,27,3067546.87
+Port Harcourt,GRA,Bungalow,3,4,168.9,Unfurnished,1,21,2250009.87
+Lagos,Ikeja,Detached house,2,4,107.9,Unfurnished,0,23,3021413.86
+Port Harcourt,Rumuola,Apartment,3,3,209.3,Unfurnished,1,8,2416404.28
+Ibadan,Akobo,Apartment,4,6,211.6,Semi-furnished,1,12,3081306.9
+Ibadan,Ring Road,Detached house,5,5,275.2,Furnished,0,29,6005057.12
+Abuja,Gwarinpa,Apartment,3,5,151.3,Unfurnished,1,24,2266602.0
+Ibadan,Ring Road,Duplex,4,4,211.9,Semi-furnished,1,30,4222898.06
+Port Harcourt,Rumuola,Detached house,1,2,31.6,Unfurnished,1,7,1746744.08
+Port Harcourt,GRA,Detached house,2,4,144.9,Unfurnished,1,20,3082038.68
+Port Harcourt,Peter Odili,Bungalow,2,3,124.8,Unfurnished,1,16,1829946.14
+Abuja,Gwarinpa,Detached house,5,6,231.5,Semi-furnished,0,9,4288730.34
+Abuja,Kubwa,Duplex,4,5,174.7,Unfurnished,1,6,5728603.28
+Port Harcourt,Rumuola,Detached house,1,2,90.0,Semi-furnished,0,28,1861719.91
+Ibadan,Akobo,Bungalow,2,3,99.5,Furnished,0,7,1641337.43
+Ibadan,Akobo,Apartment,4,4,182.9,Unfurnished,0,19,2460681.79
+Lagos,Lekki,Apartment,2,3,135.5,Unfurnished,1,21,2665425.71
+Port Harcourt,Rumuola,Apartment,1,2,67.8,Furnished,1,26,1110860.64
+Port Harcourt,Rumuola,Apartment,2,2,115.9,Semi-furnished,0,10,1799317.58
+Abuja,Wuse,Apartment,2,4,139.0,Semi-furnished,0,17,1758866.26
+Abuja,Kubwa,Apartment,3,4,145.8,Semi-furnished,1,21,2532768.07
+Port Harcourt,GRA,Apartment,4,6,210.0,Unfurnished,0,29,2475693.92
+Ibadan,Bodija,Detached house,2,4,116.2,Unfurnished,1,6,3158957.65
+Port Harcourt,Rumuola,Bungalow,2,4,136.6,Semi-furnished,1,16,2713918.69
+Ibadan,UI,Duplex,2,3,132.9,Furnished,0,0,3254322.9
+Abuja,Maitama,Apartment,2,4,97.0,Semi-furnished,0,19,1619243.09
+Port Harcourt,GRA,Apartment,2,3,103.9,Unfurnished,1,8,1579183.49
+Ibadan,Ring Road,Apartment,5,6,220.0,Furnished,0,26,2999355.22
+Lagos,Surulere,Duplex,3,4,149.0,Unfurnished,1,1,3886342.36
+Lagos,Ajah,Duplex,5,6,270.5,Unfurnished,0,13,6206151.22
+Abuja,Wuse,Duplex,3,4,194.7,Unfurnished,0,34,2300756.04
+Port Harcourt,Peter Odili,Apartment,3,4,183.8,Furnished,1,12,3283573.43
+Lagos,Ajah,Bungalow,3,5,177.5,Semi-furnished,1,10,3682067.8
+Lagos,Ajah,Duplex,1,3,103.3,Furnished,1,21,3439435.29
+Port Harcourt,Peter Odili,Duplex,1,3,68.3,Unfurnished,0,28,1650518.88
+Ibadan,Ring Road,Apartment,3,4,168.6,Unfurnished,1,11,2410722.13
+Port Harcourt,Peter Odili,Apartment,4,5,185.4,Unfurnished,1,17,2454004.06
+Port Harcourt,Rumuola,Apartment,4,5,168.7,Furnished,0,27,3270057.85
+Port Harcourt,Rumuola,Apartment,2,3,135.0,Unfurnished,0,30,1468682.78
+Abuja,Kubwa,Duplex,1,2,82.9,Unfurnished,1,26,2179461.89
+Port Harcourt,Peter Odili,Bungalow,3,5,188.1,Unfurnished,1,9,3153966.34
+Lagos,Lekki,Apartment,3,3,137.6,Unfurnished,1,10,2080947.42
+Abuja,Maitama,Apartment,1,2,60.2,Unfurnished,1,22,1279226.41
+Ibadan,Akobo,Duplex,4,6,214.2,Unfurnished,0,26,3654434.91
+Lagos,Lekki,Duplex,3,4,171.6,Unfurnished,1,23,4367253.09
+Lagos,Ajah,Apartment,4,5,212.9,Semi-furnished,1,10,4042938.48
+Ibadan,Bodija,Bungalow,4,4,198.9,Unfurnished,1,34,2786349.32
+Port Harcourt,GRA,Apartment,5,5,218.4,Unfurnished,0,12,2978204.46
+Lagos,Lekki,Apartment,1,3,68.4,Furnished,1,15,1971926.24
+Ibadan,UI,Apartment,4,4,199.4,Unfurnished,1,2,2209630.97
+Lagos,Yaba,Duplex,1,3,97.0,Unfurnished,0,15,2833629.24
+Port Harcourt,Peter Odili,Bungalow,2,3,130.9,Semi-furnished,0,26,2502288.2
+Ibadan,Akobo,Duplex,3,3,154.4,Unfurnished,0,4,2466163.71
+Port Harcourt,Rumuola,Duplex,3,3,202.6,Unfurnished,0,24,3751277.13
+Port Harcourt,GRA,Detached house,5,6,209.9,Unfurnished,1,30,4686754.12
+Port Harcourt,Rumuola,Duplex,3,3,166.0,Unfurnished,1,29,2679720.82
+Abuja,Wuse,Duplex,5,6,240.0,Furnished,1,33,5464982.36
+Port Harcourt,Peter Odili,Duplex,5,7,220.7,Furnished,1,19,4545352.31
+Ibadan,Bodija,Apartment,2,4,138.9,Semi-furnished,1,3,1516477.34
+Ibadan,UI,Apartment,3,5,186.0,Semi-furnished,1,32,2827091.88
+Port Harcourt,GRA,Apartment,2,4,96.7,Semi-furnished,1,19,1548861.62
+Abuja,Maitama,Bungalow,3,3,146.3,Unfurnished,0,33,2313804.02
+Abuja,Gwarinpa,Apartment,4,4,216.3,Furnished,1,13,4640773.87
+Abuja,Wuse,Duplex,5,7,226.8,Unfurnished,1,12,3983111.8
+Lagos,Surulere,Apartment,3,4,137.7,Unfurnished,0,26,1758108.67
+Abuja,Kubwa,Detached house,4,5,195.4,Unfurnished,0,8,6025880.04
+Abuja,Maitama,Apartment,3,4,126.5,Semi-furnished,1,2,2715847.21
+Abuja,Kubwa,Detached house,3,4,178.1,Furnished,1,27,5355944.78
+Port Harcourt,Rumuola,Detached house,2,3,115.6,Unfurnished,1,22,2801763.85
+Abuja,Kubwa,Apartment,2,4,153.1,Unfurnished,1,0,2435778.1
+Abuja,Maitama,Duplex,3,4,167.9,Semi-furnished,0,23,4375978.79
+Lagos,Ikeja,Detached house,5,7,212.7,Semi-furnished,0,9,6212465.96
+Lagos,Yaba,Bungalow,3,3,167.7,Furnished,1,19,4134233.08
+Ibadan,UI,Apartment,2,2,121.4,Semi-furnished,0,3,1671328.75
+Lagos,Surulere,Duplex,1,2,66.4,Unfurnished,0,25,2227384.04
+Port Harcourt,GRA,Detached house,4,4,188.2,Unfurnished,0,24,3336165.07
+Ibadan,UI,Apartment,1,3,132.2,Semi-furnished,0,13,1569323.16
+Lagos,Surulere,Bungalow,2,4,156.7,Unfurnished,1,5,2685957.54
+Ibadan,UI,Detached house,3,3,148.4,Unfurnished,1,3,3253567.73
+Lagos,Lekki,Detached house,1,3,129.3,Unfurnished,1,9,2665301.05
+Port Harcourt,Peter Odili,Apartment,3,3,205.8,Semi-furnished,0,0,3200416.46
+Ibadan,Akobo,Apartment,1,2,106.7,Semi-furnished,0,4,1499488.32
+Lagos,Surulere,Apartment,4,4,209.1,Unfurnished,1,28,2163348.48
+Abuja,Maitama,Apartment,4,6,236.5,Unfurnished,0,31,2746369.97
+Ibadan,Akobo,Bungalow,3,5,169.9,Unfurnished,1,0,2426139.21
+Abuja,Kubwa,Bungalow,5,5,243.0,Unfurnished,1,22,5069875.38
+Ibadan,Ring Road,Bungalow,2,3,174.2,Unfurnished,0,8,2033506.36
+Port Harcourt,GRA,Duplex,4,4,204.7,Unfurnished,0,11,3689482.78
+Port Harcourt,Peter Odili,Duplex,4,5,190.3,Unfurnished,1,3,5166685.42
+Lagos,Ajah,Apartment,3,3,164.1,Unfurnished,0,21,2104058.17
+Ibadan,UI,Apartment,4,6,214.6,Unfurnished,1,32,2720638.32
+Ibadan,UI,Detached house,5,6,256.1,Semi-furnished,0,14,6234269.68
+Port Harcourt,Rumuola,Apartment,2,2,146.1,Semi-furnished,1,33,1931665.65
+Ibadan,UI,Bungalow,4,5,218.5,Unfurnished,0,4,3106937.05
+Abuja,Maitama,Detached house,1,1,115.7,Unfurnished,1,30,2527933.9
+Abuja,Kubwa,Apartment,4,4,211.9,Unfurnished,1,32,2812067.71
+Port Harcourt,Peter Odili,Bungalow,1,1,110.6,Unfurnished,1,5,1864079.36
+Lagos,Lekki,Bungalow,3,5,134.7,Semi-furnished,1,25,2716903.44
+Port Harcourt,Peter Odili,Detached house,4,5,189.0,Unfurnished,1,33,5102521.64
+Abuja,Gwarinpa,Detached house,2,3,131.5,Semi-furnished,1,31,3777310.17
+Ibadan,Bodija,Apartment,3,5,190.3,Furnished,1,18,3081525.58
+Abuja,Maitama,Apartment,3,4,150.6,Unfurnished,1,10,2442123.85
+Ibadan,Ring Road,Duplex,4,6,222.8,Furnished,1,7,4982479.82
+Ibadan,UI,Apartment,3,4,118.2,Semi-furnished,1,32,1812255.54
+Lagos,Lekki,Apartment,1,1,83.1,Unfurnished,0,14,1268793.54
+Abuja,Maitama,Apartment,1,3,88.7,Unfurnished,1,6,1506838.1
+Ibadan,Bodija,Duplex,2,4,101.1,Unfurnished,1,7,2165971.68
+Port Harcourt,Peter Odili,Apartment,4,5,183.3,Unfurnished,1,12,3042077.81
+Abuja,Wuse,Detached house,1,3,104.8,Unfurnished,0,14,2016364.33
+Port Harcourt,Peter Odili,Apartment,3,5,177.9,Semi-furnished,1,24,2827718.86
+Port Harcourt,Rumuola,Duplex,3,4,183.3,Semi-furnished,1,31,4921484.14
+Port Harcourt,Peter Odili,Apartment,5,5,217.9,Unfurnished,0,29,2600141.27
+Abuja,Kubwa,Bungalow,4,4,215.9,Unfurnished,1,19,4354112.07
+Lagos,Lekki,Bungalow,4,6,188.0,Unfurnished,0,12,3073762.61
+Port Harcourt,Rumuola,Apartment,3,5,135.6,Unfurnished,1,31,1958322.6
+Port Harcourt,Rumuola,Bungalow,5,7,262.6,Furnished,1,14,4323667.59
+Lagos,Ajah,Detached house,1,1,117.2,Furnished,1,2,4062949.21
+Port Harcourt,Rumuola,Apartment,3,5,180.1,Furnished,1,5,3411132.72
+Abuja,Kubwa,Bungalow,1,3,113.9,Furnished,1,21,2081736.31
+Lagos,Surulere,Detached house,2,4,145.3,Unfurnished,1,17,4441292.87
+Lagos,Lekki,Apartment,5,7,237.7,Semi-furnished,0,13,5035909.13
+Lagos,Lekki,Duplex,3,3,159.3,Furnished,1,23,5505087.92
+Lagos,Ajah,Apartment,3,5,126.1,Unfurnished,1,12,2522858.89
+Lagos,Ajah,Apartment,5,6,265.3,Semi-furnished,1,12,3122861.82
+Lagos,Ajah,Bungalow,1,3,56.3,Furnished,0,34,1293713.11
+Port Harcourt,Peter Odili,Detached house,4,6,222.1,Semi-furnished,0,26,3846557.81
+Port Harcourt,Peter Odili,Duplex,4,5,213.3,Semi-furnished,1,18,5227540.68
+Port Harcourt,Rumuola,Detached house,4,5,200.9,Semi-furnished,1,11,5782305.62
+Ibadan,UI,Duplex,4,6,193.8,Semi-furnished,1,2,4482701.67
+Lagos,Ikeja,Apartment,2,3,126.6,Furnished,1,17,2859676.82
+Ibadan,UI,Apartment,2,3,174.8,Unfurnished,1,24,2117540.26
+Port Harcourt,GRA,Apartment,2,3,126.3,Furnished,1,8,2465821.77
+Lagos,Lekki,Apartment,1,3,105.0,Semi-furnished,1,11,2007476.58
+Ibadan,Ring Road,Apartment,4,4,213.4,Furnished,0,23,3036035.07
+Port Harcourt,Rumuola,Detached house,1,3,103.4,Semi-furnished,0,20,3547756.68
+Ibadan,Bodija,Duplex,4,6,193.0,Furnished,1,20,4920709.11
+Abuja,Wuse,Duplex,1,2,59.1,Unfurnished,0,10,1245369.16
+Ibadan,Akobo,Apartment,1,3,112.8,Unfurnished,1,7,1005306.6
+Abuja,Gwarinpa,Apartment,3,4,178.5,Furnished,0,9,3629511.75
+Port Harcourt,Rumuola,Duplex,3,5,165.9,Unfurnished,1,24,3763666.94
+Port Harcourt,Peter Odili,Detached house,1,2,102.9,Semi-furnished,1,0,2845807.7
+Ibadan,Akobo,Duplex,3,3,168.8,Unfurnished,1,25,3135134.56
+Port Harcourt,Rumuola,Duplex,2,3,128.9,Furnished,0,27,3056157.38
+Ibadan,Bodija,Detached house,5,5,219.9,Furnished,1,16,6371884.99
+Lagos,Ikeja,Bungalow,1,2,108.6,Unfurnished,0,8,1723692.7
+Lagos,Ikeja,Apartment,4,5,174.3,Semi-furnished,0,7,2673505.26
+Ibadan,Ring Road,Apartment,1,1,77.8,Unfurnished,1,1,1159812.13
+Lagos,Yaba,Apartment,5,5,246.0,Unfurnished,0,7,3496982.95
+Ibadan,UI,Apartment,2,2,93.4,Unfurnished,1,5,1780855.11
+Lagos,Surulere,Apartment,2,3,139.6,Unfurnished,1,10,1649208.32
+Abuja,Wuse,Apartment,5,7,208.6,Unfurnished,1,26,2637389.39
+Lagos,Yaba,Detached house,4,5,226.2,Unfurnished,1,23,6315712.7
+Abuja,Kubwa,Apartment,3,4,151.5,Furnished,1,24,3158872.9
+Port Harcourt,Rumuola,Detached house,1,3,126.5,Unfurnished,1,17,2882905.41
+Abuja,Maitama,Duplex,1,2,129.1,Semi-furnished,1,22,2863762.95
+Port Harcourt,Peter Odili,Apartment,1,2,71.9,Unfurnished,1,25,1319064.98
+Lagos,Surulere,Bungalow,5,6,238.9,Furnished,1,31,5596454.97
+Port Harcourt,GRA,Apartment,3,5,164.8,Unfurnished,0,14,1917146.44
+Abuja,Kubwa,Bungalow,5,6,252.7,Unfurnished,1,31,4200022.08
+Port Harcourt,GRA,Detached house,5,7,227.8,Unfurnished,0,16,4517597.2
+Abuja,Gwarinpa,Apartment,3,3,200.1,Unfurnished,0,19,2701185.34
+Port Harcourt,GRA,Duplex,2,4,136.3,Unfurnished,0,25,2302951.93
+Ibadan,Ring Road,Bungalow,2,2,107.3,Unfurnished,0,17,1647154.42
+Lagos,Lekki,Apartment,1,1,84.8,Semi-furnished,1,4,1565914.62
+Ibadan,Bodija,Apartment,5,5,253.4,Unfurnished,0,1,3452380.52
+Ibadan,UI,Apartment,5,6,258.6,Unfurnished,1,23,2056367.38
+Lagos,Lekki,Apartment,5,6,249.4,Semi-furnished,0,2,3579750.76
+Ibadan,Bodija,Detached house,2,4,126.0,Furnished,0,30,3865308.29
+Port Harcourt,Peter Odili,Apartment,4,5,207.7,Furnished,1,13,3824539.45
+Abuja,Gwarinpa,Apartment,3,5,170.1,Unfurnished,1,8,2094370.17
+Lagos,Ajah,Apartment,1,2,98.3,Unfurnished,0,8,1687209.25
+Abuja,Maitama,Detached house,2,2,124.1,Furnished,0,29,3370818.1
+Lagos,Lekki,Apartment,3,5,205.5,Semi-furnished,1,5,3480712.3
+Abuja,Kubwa,Apartment,4,6,139.3,Semi-furnished,1,26,2811732.53
+Port Harcourt,Peter Odili,Apartment,3,4,186.8,Unfurnished,1,15,2195460.87
+Lagos,Yaba,Apartment,1,2,96.4,Semi-furnished,1,29,1514930.05
+Ibadan,Bodija,Bungalow,4,5,207.0,Unfurnished,1,14,2071289.42
+Ibadan,Akobo,Apartment,5,6,248.6,Unfurnished,1,0,3487015.02
+Lagos,Surulere,Detached house,1,1,98.6,Semi-furnished,1,25,3337295.47
+Lagos,Lekki,Apartment,3,4,188.3,Semi-furnished,0,3,2594516.8
+Abuja,Kubwa,Duplex,5,6,253.7,Unfurnished,0,17,4829849.91
+Abuja,Gwarinpa,Apartment,5,5,220.8,Semi-furnished,1,18,3859326.86
+Lagos,Ajah,Apartment,2,3,150.8,Unfurnished,1,18,1864906.52
+Port Harcourt,GRA,Duplex,1,1,101.7,Unfurnished,1,22,2406364.4
+Lagos,Yaba,Bungalow,3,5,178.0,Unfurnished,1,17,2513634.43
+Ibadan,UI,Detached house,1,3,84.9,Unfurnished,0,33,1445596.66
+Ibadan,Bodija,Apartment,1,1,81.5,Semi-furnished,1,32,1078225.62
+Lagos,Ikeja,Apartment,2,3,141.8,Semi-furnished,0,20,2395856.35
+Port Harcourt,Peter Odili,Bungalow,2,3,138.2,Semi-furnished,1,4,2940541.34
+Lagos,Lekki,Detached house,3,3,160.4,Unfurnished,1,28,3965777.85
+Abuja,Wuse,Detached house,1,2,110.8,Semi-furnished,0,7,2565347.0
+Ibadan,UI,Apartment,3,3,137.7,Unfurnished,1,6,1353961.92
+Ibadan,UI,Detached house,5,7,247.8,Furnished,0,32,6364853.06
+Abuja,Kubwa,Duplex,4,4,159.7,Unfurnished,1,28,3846550.53
+Lagos,Ikeja,Apartment,4,4,243.8,Unfurnished,1,24,2789851.29
+Abuja,Kubwa,Bungalow,5,5,226.0,Unfurnished,1,0,4554022.25
+Ibadan,Akobo,Apartment,4,4,250.8,Unfurnished,1,13,2783120.82
+Port Harcourt,Peter Odili,Duplex,2,3,118.1,Unfurnished,1,9,2811684.33
+Ibadan,UI,Apartment,3,4,192.2,Furnished,1,5,2921162.65
+Abuja,Gwarinpa,Apartment,5,6,258.8,Unfurnished,1,14,3472961.37
+Ibadan,Akobo,Detached house,5,6,252.2,Unfurnished,1,15,4738047.89
+Lagos,Yaba,Apartment,3,4,173.2,Unfurnished,1,32,3066418.56
+Ibadan,Akobo,Apartment,3,4,156.2,Furnished,1,19,2571544.26
+Ibadan,Bodija,Apartment,4,6,190.4,Semi-furnished,1,28,2540711.37
+Abuja,Gwarinpa,Apartment,4,4,198.4,Unfurnished,1,30,2484918.18
+Abuja,Wuse,Duplex,5,5,237.8,Semi-furnished,1,13,5067115.52
+Ibadan,Bodija,Detached house,3,5,195.0,Unfurnished,1,5,4791579.19
+Lagos,Surulere,Bungalow,1,1,89.1,Unfurnished,1,4,2004116.87
+Lagos,Yaba,Duplex,5,7,260.4,Unfurnished,1,5,5368753.8
+Lagos,Ikeja,Duplex,4,6,197.9,Unfurnished,0,9,4325342.78
+Lagos,Lekki,Apartment,3,5,178.2,Unfurnished,1,14,3792515.45
+Ibadan,UI,Duplex,5,5,276.2,Unfurnished,1,8,6698896.14
+Ibadan,Ring Road,Apartment,5,5,211.8,Unfurnished,1,5,2941836.89
+Lagos,Ikeja,Apartment,5,6,242.3,Semi-furnished,1,9,3094322.53
+Ibadan,Ring Road,Detached house,3,5,204.6,Semi-furnished,0,7,3736732.75
+Abuja,Kubwa,Apartment,5,7,286.1,Unfurnished,1,27,3177387.76
+Port Harcourt,Peter Odili,Apartment,3,3,176.5,Unfurnished,0,1,3050869.37
+Ibadan,Ring Road,Apartment,5,7,261.5,Furnished,0,0,3788049.96
+Port Harcourt,Rumuola,Bungalow,1,2,90.4,Furnished,0,9,2145080.53
+Lagos,Lekki,Apartment,2,3,99.4,Furnished,1,8,2899104.21
+Ibadan,Akobo,Detached house,5,5,253.7,Unfurnished,1,1,6443408.2
+Port Harcourt,Peter Odili,Apartment,4,4,205.2,Unfurnished,1,7,2750777.71
+Lagos,Surulere,Apartment,2,2,151.2,Unfurnished,0,33,2275292.68
+Lagos,Ajah,Apartment,2,2,135.8,Unfurnished,1,8,1870927.03
+Lagos,Surulere,Apartment,1,2,146.6,Semi-furnished,1,6,2147710.4
+Abuja,Kubwa,Apartment,1,3,107.1,Furnished,0,23,2246159.55
+Abuja,Wuse,Apartment,4,4,237.7,Furnished,0,30,3314754.04
+Lagos,Ikeja,Detached house,4,4,204.8,Unfurnished,1,23,3810772.68
+Lagos,Yaba,Apartment,5,7,218.9,Unfurnished,1,24,3343358.61
+Abuja,Maitama,Duplex,5,6,215.1,Semi-furnished,1,12,5392529.87
+Abuja,Gwarinpa,Bungalow,5,6,217.7,Semi-furnished,0,28,4451256.42
+Ibadan,UI,Apartment,1,3,41.2,Unfurnished,1,11,831777.62
+Ibadan,UI,Bungalow,5,7,267.3,Unfurnished,0,12,3323418.39
+Ibadan,Bodija,Apartment,5,5,244.5,Unfurnished,1,28,3483677.6
+Ibadan,Akobo,Apartment,1,2,98.0,Unfurnished,0,25,1274853.09
+Ibadan,Bodija,Apartment,1,3,117.6,Furnished,0,0,1720256.39
+Abuja,Wuse,Apartment,3,3,161.7,Semi-furnished,0,31,2348840.65
+Ibadan,Akobo,Apartment,4,6,177.8,Unfurnished,0,7,2723501.01
+Port Harcourt,GRA,Apartment,4,5,182.9,Unfurnished,1,0,2550119.94
+Lagos,Lekki,Apartment,2,2,130.3,Semi-furnished,1,6,2681204.09
+Abuja,Maitama,Duplex,3,5,153.1,Furnished,1,13,4193858.44
+Abuja,Gwarinpa,Bungalow,2,2,91.6,Semi-furnished,1,32,2523621.41
+Abuja,Wuse,Detached house,1,1,116.7,Unfurnished,1,12,2327981.64
+Lagos,Lekki,Apartment,5,7,225.7,Semi-furnished,1,3,3055764.16
+Abuja,Wuse,Apartment,5,5,249.1,Furnished,1,12,4317014.67
+Ibadan,UI,Apartment,1,3,124.2,Unfurnished,1,12,920137.46
+Abuja,Gwarinpa,Duplex,4,6,239.6,Furnished,0,8,5246429.72
+Port Harcourt,Rumuola,Apartment,3,4,135.7,Unfurnished,1,15,1996273.29
+Lagos,Lekki,Duplex,4,5,142.6,Furnished,1,29,4217838.39
+Port Harcourt,Rumuola,Apartment,2,3,136.4,Unfurnished,0,11,1787411.41
+Abuja,Wuse,Duplex,4,5,195.1,Furnished,1,28,5406890.79
+Ibadan,Ring Road,Apartment,5,6,224.5,Semi-furnished,1,13,3066287.42
+Abuja,Kubwa,Apartment,1,2,64.7,Unfurnished,1,3,1399251.36
+Lagos,Lekki,Apartment,1,3,92.0,Unfurnished,1,16,1628071.18
+Abuja,Gwarinpa,Apartment,3,5,196.7,Furnished,1,1,3530814.61
+Port Harcourt,Rumuola,Detached house,2,3,154.4,Unfurnished,1,9,3899190.12
+Abuja,Kubwa,Duplex,5,6,253.7,Unfurnished,1,13,5184783.31
+Abuja,Gwarinpa,Apartment,3,4,182.8,Unfurnished,1,20,2333205.23
+Ibadan,Akobo,Detached house,4,5,258.0,Semi-furnished,1,13,5540661.85
+Lagos,Yaba,Detached house,5,5,225.6,Unfurnished,1,33,4750860.68
+Lagos,Ajah,Bungalow,2,2,139.4,Furnished,1,27,3030039.48
+Port Harcourt,GRA,Apartment,1,2,87.0,Unfurnished,1,25,970994.03
+Ibadan,Bodija,Bungalow,1,2,81.6,Unfurnished,0,23,1269713.76
+Abuja,Maitama,Apartment,4,6,165.2,Unfurnished,1,3,2589247.23
+Ibadan,Ring Road,Apartment,5,7,257.9,Semi-furnished,1,5,3571490.09
+Ibadan,Akobo,Bungalow,1,3,143.8,Unfurnished,0,8,1518195.68
+Ibadan,Akobo,Bungalow,2,3,101.6,Semi-furnished,1,34,1550149.56
+Lagos,Ikeja,Apartment,1,1,132.9,Unfurnished,1,7,1506059.82
+Lagos,Lekki,Duplex,2,2,128.6,Unfurnished,1,12,3722374.09
+Ibadan,Akobo,Duplex,2,3,170.5,Unfurnished,0,4,2767700.29
+Lagos,Surulere,Apartment,4,6,196.1,Unfurnished,1,2,2764691.42
+Ibadan,Ring Road,Apartment,4,4,162.9,Semi-furnished,1,15,2317234.85
+Ibadan,Ring Road,Apartment,2,2,159.4,Unfurnished,1,4,1471016.05
+Abuja,Gwarinpa,Duplex,4,6,174.9,Furnished,1,2,6462619.68
+Abuja,Kubwa,Apartment,5,6,272.4,Semi-furnished,1,26,4575528.07
+Lagos,Surulere,Apartment,4,5,204.7,Unfurnished,1,5,2869618.19
+Port Harcourt,GRA,Apartment,1,2,90.0,Furnished,0,31,1603704.09
+Port Harcourt,Rumuola,Detached house,4,5,235.4,Semi-furnished,0,0,5913185.87
+Port Harcourt,GRA,Duplex,4,5,250.6,Unfurnished,1,19,3728645.56
+Port Harcourt,Peter Odili,Detached house,5,7,212.8,Unfurnished,1,24,4382677.61
+Port Harcourt,GRA,Apartment,3,5,131.2,Furnished,1,19,2147148.49
+Port Harcourt,Rumuola,Apartment,4,4,189.1,Unfurnished,1,7,2715535.37
+Ibadan,Akobo,Apartment,4,6,194.5,Semi-furnished,0,8,2899172.66
+Port Harcourt,GRA,Detached house,1,3,83.3,Unfurnished,1,1,1920280.58
+Port Harcourt,Peter Odili,Duplex,4,6,206.0,Unfurnished,0,1,4544796.22
+Port Harcourt,Peter Odili,Duplex,4,6,256.6,Unfurnished,1,30,3534732.1
+Ibadan,UI,Bungalow,4,5,199.8,Furnished,1,20,2838013.93
+Lagos,Lekki,Apartment,3,4,158.6,Unfurnished,1,32,2136560.42
+Port Harcourt,Peter Odili,Apartment,5,6,253.9,Semi-furnished,1,0,2492377.29
+Port Harcourt,Rumuola,Duplex,3,3,163.4,Unfurnished,1,9,3504814.12
+Ibadan,Ring Road,Apartment,1,1,149.3,Unfurnished,1,7,1322217.99
+Port Harcourt,Peter Odili,Bungalow,2,4,145.6,Unfurnished,0,0,1772223.18
+Lagos,Ajah,Apartment,5,5,235.6,Unfurnished,1,11,3817552.09
+Ibadan,UI,Apartment,1,1,102.7,Unfurnished,1,11,1118473.87
+Port Harcourt,Rumuola,Apartment,1,1,77.3,Unfurnished,1,9,1083622.64
+Ibadan,Ring Road,Apartment,1,3,98.0,Unfurnished,1,27,932851.61
+Lagos,Ikeja,Apartment,3,4,199.9,Furnished,1,34,2732655.95
+Abuja,Kubwa,Apartment,5,6,241.2,Unfurnished,0,5,4024292.29
+Ibadan,UI,Duplex,3,4,164.8,Semi-furnished,0,29,2530649.34
+Abuja,Gwarinpa,Apartment,4,4,228.0,Semi-furnished,0,28,3025792.08
+Abuja,Gwarinpa,Duplex,1,3,117.9,Unfurnished,1,19,3049812.27
+Ibadan,Akobo,Duplex,4,6,200.8,Semi-furnished,0,20,3735349.02
+Abuja,Kubwa,Apartment,2,2,178.0,Unfurnished,1,33,2639429.26
+Port Harcourt,Rumuola,Detached house,3,3,185.5,Unfurnished,1,15,4604166.0
+Ibadan,UI,Apartment,4,5,242.9,Unfurnished,1,8,3330246.16
+Lagos,Surulere,Apartment,4,6,257.7,Semi-furnished,1,5,3432854.07
+Abuja,Wuse,Detached house,3,3,182.3,Furnished,1,34,3627409.14
+Port Harcourt,Peter Odili,Apartment,1,1,73.1,Semi-furnished,1,12,1480809.42
+Abuja,Wuse,Detached house,3,4,177.4,Unfurnished,1,6,4254257.67
+Lagos,Surulere,Duplex,5,6,241.7,Furnished,1,12,6471992.93
+Lagos,Yaba,Apartment,2,3,99.7,Unfurnished,1,24,1855805.68
+Ibadan,UI,Apartment,3,4,161.3,Semi-furnished,1,16,2318061.65
+Abuja,Gwarinpa,Apartment,5,6,266.7,Semi-furnished,1,30,3054430.48
+Port Harcourt,GRA,Bungalow,5,6,244.3,Unfurnished,0,21,3739969.09
+Ibadan,Akobo,Detached house,3,5,143.3,Furnished,0,23,4296552.02
+Port Harcourt,Peter Odili,Apartment,1,1,52.7,Unfurnished,0,15,1044389.22
+Lagos,Surulere,Apartment,1,1,111.4,Furnished,1,11,2873057.05
+Port Harcourt,GRA,Apartment,4,5,192.4,Semi-furnished,1,33,2365801.94
+Abuja,Kubwa,Apartment,3,4,179.7,Unfurnished,1,24,2665769.54
+Lagos,Lekki,Detached house,5,6,232.0,Furnished,1,17,8155314.58
+Ibadan,Akobo,Apartment,1,2,127.0,Unfurnished,1,31,1434841.43
+Port Harcourt,Rumuola,Apartment,4,5,191.0,Semi-furnished,1,33,2264900.2
+Abuja,Gwarinpa,Bungalow,5,6,267.3,Semi-furnished,1,0,4643750.1
+Abuja,Maitama,Duplex,3,5,182.5,Unfurnished,0,1,3958109.86
+Lagos,Lekki,Detached house,5,7,218.4,Unfurnished,1,4,6213676.14
+Lagos,Ajah,Apartment,3,4,144.8,Unfurnished,1,22,2335302.51
+Ibadan,Bodija,Duplex,3,3,181.4,Unfurnished,1,30,2911921.47
+Port Harcourt,Peter Odili,Apartment,1,2,95.8,Unfurnished,1,19,1210583.35
+Abuja,Maitama,Bungalow,1,1,69.6,Unfurnished,0,33,1353293.88
+Abuja,Gwarinpa,Bungalow,5,7,252.5,Unfurnished,0,5,4102996.25
+Port Harcourt,Rumuola,Bungalow,2,3,153.7,Unfurnished,1,12,2312615.66
+Port Harcourt,Rumuola,Apartment,4,6,195.8,Furnished,0,17,3646189.24
+Abuja,Maitama,Apartment,3,5,166.9,Unfurnished,0,16,2035120.77
+Ibadan,Ring Road,Duplex,1,2,97.6,Unfurnished,0,28,1677122.56
+Ibadan,Akobo,Detached house,3,5,183.3,Unfurnished,0,31,2895202.24
+Port Harcourt,Peter Odili,Bungalow,5,7,262.3,Unfurnished,1,1,3821951.08
+Port Harcourt,Rumuola,Apartment,1,3,118.6,Unfurnished,1,33,1462624.78
+Ibadan,Ring Road,Apartment,3,3,186.8,Unfurnished,0,14,1788063.21
+Ibadan,Ring Road,Apartment,2,2,102.5,Furnished,1,7,1830997.9
+Ibadan,UI,Bungalow,1,3,114.3,Unfurnished,1,12,1238186.05
+Abuja,Kubwa,Bungalow,1,3,79.4,Unfurnished,1,20,1878277.8
+Ibadan,Bodija,Duplex,4,5,230.8,Furnished,1,15,5354328.25
+Lagos,Lekki,Apartment,1,1,48.5,Semi-furnished,0,9,1168729.22
+Ibadan,Bodija,Duplex,5,7,218.7,Semi-furnished,0,20,4743740.27
+Ibadan,UI,Apartment,3,4,200.6,Furnished,1,12,3334173.17
+Port Harcourt,Peter Odili,Apartment,4,4,214.3,Unfurnished,1,26,3035093.12
+Ibadan,Akobo,Apartment,2,2,149.8,Furnished,1,14,1943443.46
+Ibadan,Ring Road,Apartment,2,3,118.7,Unfurnished,1,6,1830583.96
+Ibadan,UI,Apartment,1,1,91.3,Semi-furnished,0,6,1342986.25
+Abuja,Gwarinpa,Apartment,2,3,143.5,Unfurnished,1,1,2137042.55
+Abuja,Maitama,Bungalow,3,3,173.6,Unfurnished,1,19,2512879.36
+Port Harcourt,GRA,Apartment,1,1,60.1,Semi-furnished,0,15,989357.26
+Port Harcourt,Peter Odili,Apartment,4,6,208.9,Unfurnished,1,17,2426024.5
+Ibadan,Bodija,Apartment,5,6,183.7,Furnished,1,12,4039611.92
+Port Harcourt,GRA,Duplex,4,4,182.2,Semi-furnished,1,2,5839217.43
+Abuja,Maitama,Apartment,4,4,234.4,Unfurnished,0,18,2402141.95
+Abuja,Wuse,Detached house,2,4,136.2,Unfurnished,0,26,3147039.8
+Lagos,Ikeja,Apartment,2,3,165.2,Furnished,0,21,2581871.02
+Ibadan,UI,Apartment,5,5,210.5,Semi-furnished,1,22,2763922.8
+Abuja,Wuse,Apartment,4,4,206.7,Unfurnished,0,19,2593525.61
+Ibadan,Ring Road,Apartment,5,6,220.7,Furnished,1,11,3207141.68
+Lagos,Lekki,Apartment,1,1,98.5,Semi-furnished,1,32,2006478.4
+Lagos,Lekki,Bungalow,4,5,174.2,Unfurnished,1,2,3283394.28
+Ibadan,Bodija,Apartment,5,6,240.3,Semi-furnished,1,19,3400813.47
+Lagos,Lekki,Bungalow,1,3,80.0,Unfurnished,1,21,1242451.45
+Lagos,Ajah,Duplex,5,7,257.8,Unfurnished,1,18,4228853.32
+Ibadan,Bodija,Duplex,5,6,233.5,Furnished,1,20,5772034.95
+Abuja,Gwarinpa,Bungalow,3,5,138.2,Unfurnished,1,3,2955263.67
+Ibadan,UI,Detached house,2,2,151.6,Unfurnished,1,25,3140885.84
+Ibadan,Bodija,Apartment,2,2,116.0,Unfurnished,1,18,1496280.49
+Port Harcourt,Rumuola,Bungalow,4,5,229.9,Unfurnished,1,20,2830863.98
+Ibadan,Akobo,Apartment,1,1,107.4,Semi-furnished,1,1,1454611.58
+Abuja,Gwarinpa,Apartment,1,3,82.4,Furnished,0,11,1847037.78
+Port Harcourt,GRA,Apartment,2,4,152.4,Unfurnished,1,34,1556283.09
+Port Harcourt,GRA,Duplex,5,7,244.0,Unfurnished,1,32,4950714.48
+Abuja,Maitama,Duplex,3,5,161.4,Unfurnished,1,27,3254439.15
+Port Harcourt,GRA,Bungalow,2,2,107.2,Furnished,1,31,2357659.87
+Ibadan,Ring Road,Apartment,4,6,165.6,Unfurnished,1,11,2280800.8
+Ibadan,Akobo,Apartment,3,4,152.4,Unfurnished,1,8,2275014.1
+Lagos,Yaba,Apartment,1,2,121.1,Unfurnished,1,32,1904716.07
+Ibadan,Akobo,Apartment,3,4,179.5,Semi-furnished,1,23,2787417.56
+Lagos,Ikeja,Apartment,1,2,137.8,Unfurnished,0,26,1910290.05
+Port Harcourt,GRA,Apartment,1,3,107.2,Unfurnished,0,29,1007971.61
+Abuja,Wuse,Duplex,5,6,209.3,Furnished,1,21,5895003.4
+Lagos,Lekki,Apartment,3,3,172.9,Unfurnished,1,15,2707727.94
+Lagos,Surulere,Duplex,1,2,108.6,Furnished,1,0,3497683.64
+Abuja,Wuse,Detached house,5,7,245.9,Unfurnished,0,14,3211935.32
+Abuja,Maitama,Apartment,4,6,204.7,Semi-furnished,0,23,3323069.37
+Abuja,Wuse,Bungalow,2,4,149.7,Unfurnished,0,24,1737507.89
+Abuja,Maitama,Apartment,3,3,213.5,Semi-furnished,1,23,2699434.67
+Lagos,Yaba,Apartment,3,3,146.2,Semi-furnished,1,13,2982682.66
+Port Harcourt,GRA,Detached house,1,2,88.1,Semi-furnished,1,28,2604493.84
+Abuja,Kubwa,Apartment,5,5,266.0,Furnished,1,9,4738870.39
+Lagos,Ikeja,Detached house,3,5,200.2,Unfurnished,0,10,4374193.18
+Port Harcourt,Peter Odili,Apartment,4,6,167.9,Semi-furnished,1,19,3225794.65
+Ibadan,UI,Duplex,4,5,226.1,Furnished,0,15,4609153.13
+Abuja,Gwarinpa,Detached house,1,2,70.7,Semi-furnished,0,6,2885137.03
+Abuja,Maitama,Apartment,2,2,93.6,Unfurnished,1,11,1620099.18
+Ibadan,Akobo,Duplex,1,3,90.9,Unfurnished,0,3,1536787.86
+Lagos,Surulere,Duplex,4,6,193.1,Unfurnished,1,31,4852731.32
+Abuja,Gwarinpa,Detached house,2,2,157.8,Unfurnished,0,25,2801288.36
+Abuja,Wuse,Apartment,5,6,223.5,Unfurnished,0,30,1918651.13
+Lagos,Yaba,Apartment,3,3,181.1,Furnished,1,22,3626789.82
+Abuja,Wuse,Apartment,4,6,223.0,Unfurnished,0,22,2299685.45
+Abuja,Gwarinpa,Duplex,4,5,151.7,Unfurnished,1,31,3512205.55
+Abuja,Maitama,Apartment,4,6,185.1,Semi-furnished,1,12,2715995.01
+Abuja,Maitama,Apartment,5,6,264.7,Unfurnished,1,21,2738014.87
+Lagos,Lekki,Apartment,3,5,162.9,Furnished,0,27,3201349.15
+Port Harcourt,GRA,Duplex,3,5,149.0,Semi-furnished,1,13,3028279.94
+Abuja,Wuse,Apartment,2,2,147.4,Semi-furnished,0,27,1946314.06
+Abuja,Gwarinpa,Apartment,4,4,218.7,Unfurnished,1,7,2876580.54
+Ibadan,UI,Detached house,2,3,90.3,Furnished,1,4,3075402.23
+Abuja,Gwarinpa,Duplex,5,7,242.9,Unfurnished,1,21,5523108.96
+Abuja,Gwarinpa,Apartment,3,3,138.2,Unfurnished,1,24,2011645.04
+Lagos,Yaba,Detached house,1,3,75.6,Unfurnished,0,17,2474028.0
+Lagos,Lekki,Duplex,4,4,200.9,Furnished,1,23,5715194.69
+Port Harcourt,Rumuola,Apartment,3,3,160.0,Furnished,1,31,2616657.9
+Port Harcourt,Peter Odili,Bungalow,5,6,220.2,Furnished,0,9,4927062.66
+Lagos,Ikeja,Apartment,1,1,118.9,Semi-furnished,1,8,1920026.38
+Abuja,Wuse,Detached house,1,3,78.5,Furnished,1,7,2954952.8
+Port Harcourt,Rumuola,Detached house,4,4,205.4,Unfurnished,1,12,5978342.28
+Abuja,Gwarinpa,Duplex,4,4,200.8,Unfurnished,0,9,5591195.61
+Port Harcourt,Peter Odili,Detached house,2,2,108.9,Semi-furnished,1,33,3116307.25
+Port Harcourt,GRA,Apartment,4,6,200.8,Unfurnished,1,1,2889896.89
+Abuja,Wuse,Detached house,3,5,183.8,Unfurnished,1,16,2973145.18
+Abuja,Maitama,Detached house,5,6,240.3,Semi-furnished,1,33,4953871.92
+Port Harcourt,GRA,Apartment,3,5,168.9,Semi-furnished,0,24,2399516.73
+Ibadan,Ring Road,Bungalow,2,2,134.5,Unfurnished,1,15,1698196.62
+Abuja,Wuse,Apartment,3,4,157.2,Unfurnished,0,15,2349753.67
+Ibadan,Ring Road,Bungalow,4,4,174.5,Semi-furnished,0,10,2585935.15
+Lagos,Ajah,Apartment,5,6,223.8,Unfurnished,0,16,3041285.02
+Port Harcourt,Peter Odili,Apartment,1,3,123.8,Unfurnished,1,29,1605147.23
+Ibadan,Akobo,Detached house,1,1,113.1,Unfurnished,0,25,1527482.02
+Lagos,Surulere,Duplex,3,3,172.6,Semi-furnished,0,31,4610233.33
+Port Harcourt,GRA,Apartment,3,3,134.9,Unfurnished,1,13,1415926.85
+Port Harcourt,GRA,Bungalow,1,2,119.8,Semi-furnished,1,27,1509891.67
+Ibadan,Ring Road,Detached house,5,5,238.0,Unfurnished,1,28,4918516.98
+Abuja,Kubwa,Apartment,1,1,100.9,Unfurnished,1,12,2100397.64
+Abuja,Kubwa,Apartment,2,2,98.3,Unfurnished,1,28,1966518.22
+Ibadan,Ring Road,Duplex,2,4,180.1,Unfurnished,1,22,2881060.66
+Lagos,Yaba,Apartment,3,3,171.7,Semi-furnished,1,7,3464994.76
+Port Harcourt,GRA,Apartment,5,7,226.5,Unfurnished,0,8,2906562.76
+Ibadan,Akobo,Duplex,4,6,208.2,Unfurnished,1,18,3883230.57
+Lagos,Lekki,Apartment,1,3,158.4,Furnished,1,17,3414843.18
+Ibadan,Bodija,Bungalow,1,3,107.3,Semi-furnished,0,31,1595748.17
+Port Harcourt,GRA,Apartment,1,3,102.2,Unfurnished,1,24,1281828.69
+Ibadan,Akobo,Duplex,2,2,116.3,Furnished,1,33,3200782.51
+Lagos,Ikeja,Apartment,4,6,172.8,Furnished,1,4,3707938.32
+Abuja,Gwarinpa,Bungalow,2,2,137.9,Semi-furnished,0,9,2604210.94
+Abuja,Maitama,Apartment,3,3,167.1,Furnished,0,10,2678952.54
+Ibadan,UI,Detached house,3,5,158.5,Furnished,1,13,3706543.55
+Lagos,Ajah,Apartment,3,3,189.4,Unfurnished,1,17,2696806.06
+Abuja,Kubwa,Detached house,4,4,235.4,Semi-furnished,0,24,6169243.4
+Lagos,Yaba,Apartment,1,1,107.2,Semi-furnished,1,14,2212024.74
+Port Harcourt,Peter Odili,Detached house,1,3,69.6,Unfurnished,1,12,1776680.56
+Port Harcourt,GRA,Apartment,5,6,294.6,Unfurnished,1,27,2714136.44
+Port Harcourt,Rumuola,Duplex,2,3,148.5,Unfurnished,1,3,3770618.37
+Ibadan,Bodija,Detached house,5,7,255.2,Semi-furnished,1,26,5633500.77
+Lagos,Lekki,Apartment,2,2,162.4,Unfurnished,0,12,2652058.65
+Port Harcourt,Peter Odili,Apartment,3,5,192.6,Furnished,1,22,3484118.88
+Abuja,Gwarinpa,Apartment,1,3,89.7,Furnished,1,7,1610040.35
+Port Harcourt,Rumuola,Apartment,1,2,88.3,Furnished,0,27,1744976.34
+Port Harcourt,GRA,Detached house,3,5,152.0,Semi-furnished,0,16,3133643.45
+Lagos,Ikeja,Detached house,2,4,149.9,Semi-furnished,0,3,4371547.78
+Abuja,Gwarinpa,Apartment,4,5,202.3,Semi-furnished,0,29,3083103.6
+Lagos,Lekki,Bungalow,3,5,153.8,Unfurnished,1,25,2574788.61
+Lagos,Ajah,Bungalow,1,1,95.6,Furnished,1,5,1992734.85
+Abuja,Maitama,Bungalow,5,5,239.3,Unfurnished,1,19,3158293.32
+Abuja,Gwarinpa,Apartment,2,2,145.7,Semi-furnished,1,22,2233598.75
+Abuja,Gwarinpa,Duplex,1,2,64.5,Unfurnished,1,29,1581606.73
+Abuja,Gwarinpa,Apartment,3,4,174.4,Unfurnished,1,19,2657225.02
+Abuja,Wuse,Duplex,4,5,208.6,Semi-furnished,1,30,4413261.76
+Port Harcourt,Peter Odili,Detached house,3,5,198.2,Unfurnished,1,32,4186345.01
+Ibadan,Akobo,Detached house,1,2,96.7,Unfurnished,1,22,2007758.93
+Abuja,Kubwa,Apartment,5,5,251.6,Furnished,1,3,4561406.13
+Lagos,Ikeja,Duplex,3,5,182.7,Semi-furnished,0,19,4163872.03
+Port Harcourt,Rumuola,Duplex,5,7,236.4,Unfurnished,1,26,5081268.72
+Lagos,Lekki,Detached house,4,4,183.0,Furnished,0,16,5679106.74
+Abuja,Maitama,Apartment,4,4,180.0,Unfurnished,0,27,2123981.58
+Ibadan,Bodija,Apartment,2,4,130.6,Semi-furnished,1,19,1857262.55
+Ibadan,Akobo,Detached house,4,4,204.0,Unfurnished,1,22,4325590.43
+Port Harcourt,Rumuola,Apartment,2,4,149.7,Unfurnished,0,27,1940921.9
+Lagos,Yaba,Apartment,3,5,163.1,Unfurnished,1,28,2673064.93
+Abuja,Kubwa,Detached house,3,5,185.9,Semi-furnished,0,10,4793322.49
+Port Harcourt,Peter Odili,Bungalow,3,5,160.8,Unfurnished,1,21,2196777.66
+Abuja,Wuse,Apartment,5,7,230.3,Semi-furnished,0,30,2997827.14
+Ibadan,Akobo,Bungalow,2,3,148.8,Unfurnished,1,30,1486168.44
+Ibadan,UI,Duplex,4,6,191.6,Unfurnished,1,34,4321928.99
+Ibadan,Akobo,Apartment,5,6,199.2,Furnished,1,4,3878006.04
+Ibadan,Akobo,Apartment,5,5,259.0,Unfurnished,0,0,3816700.01
+Ibadan,Akobo,Apartment,1,1,97.9,Unfurnished,1,6,1386872.47
+Ibadan,Akobo,Detached house,5,6,199.9,Semi-furnished,1,25,4396051.92
+Ibadan,Akobo,Detached house,4,6,223.4,Semi-furnished,0,5,3458585.31
+Abuja,Wuse,Bungalow,1,1,102.0,Furnished,1,16,1783589.21
+Abuja,Wuse,Duplex,4,6,193.4,Unfurnished,1,33,3830317.69
+Ibadan,Bodija,Apartment,2,3,131.3,Unfurnished,1,15,1657068.55
+Ibadan,Akobo,Apartment,5,6,272.0,Unfurnished,1,4,3528786.02
+Ibadan,Bodija,Bungalow,2,3,164.2,Semi-furnished,1,11,2017930.48
+Port Harcourt,GRA,Duplex,3,5,181.0,Furnished,1,1,4346599.47
+Port Harcourt,GRA,Detached house,4,4,218.9,Semi-furnished,1,8,4093483.13
+Lagos,Surulere,Duplex,1,3,115.2,Unfurnished,1,19,2953109.98
+Lagos,Surulere,Apartment,4,6,227.5,Unfurnished,1,28,3154672.93
+Lagos,Ajah,Duplex,5,5,241.0,Semi-furnished,0,18,6460219.65
+Ibadan,UI,Apartment,1,2,96.2,Furnished,0,4,1202266.59
+Abuja,Wuse,Apartment,2,3,164.4,Unfurnished,1,23,2053560.98
+Ibadan,Ring Road,Bungalow,3,3,140.8,Unfurnished,1,10,1827139.23
+Lagos,Ajah,Apartment,3,4,186.4,Furnished,0,9,3456005.55
+Abuja,Gwarinpa,Detached house,2,3,129.5,Unfurnished,1,2,3010062.0
+Lagos,Ikeja,Detached house,1,1,88.7,Semi-furnished,1,27,2665649.44
+Abuja,Maitama,Detached house,2,4,106.7,Semi-furnished,0,25,2994898.4
+Lagos,Lekki,Duplex,5,6,237.4,Unfurnished,1,11,4276695.26
+Lagos,Lekki,Apartment,3,3,185.1,Unfurnished,0,14,3277367.41
+Abuja,Gwarinpa,Apartment,3,4,174.6,Unfurnished,1,4,2252325.99
+Abuja,Wuse,Detached house,1,3,99.2,Unfurnished,0,24,1987619.63
+Lagos,Ajah,Detached house,1,1,56.3,Semi-furnished,1,17,2607758.18
+Port Harcourt,Peter Odili,Apartment,1,1,90.3,Unfurnished,1,3,1841420.82
+Lagos,Ajah,Apartment,4,6,221.1,Semi-furnished,1,18,3483926.82
+Ibadan,Akobo,Apartment,4,6,231.6,Semi-furnished,1,25,2836231.32
+Abuja,Kubwa,Detached house,3,4,159.4,Furnished,0,14,6726335.7
+Lagos,Ikeja,Apartment,1,2,120.7,Unfurnished,0,31,1633175.67
+Ibadan,Ring Road,Apartment,2,2,159.3,Semi-furnished,0,27,1530521.4
+Abuja,Kubwa,Detached house,3,5,148.7,Unfurnished,1,2,3405635.22
+Lagos,Lekki,Duplex,2,3,95.3,Unfurnished,1,5,3660619.22
+Lagos,Surulere,Duplex,3,3,143.8,Furnished,1,28,4099258.25
+Port Harcourt,Rumuola,Duplex,3,4,151.9,Unfurnished,1,16,3396849.04
+Port Harcourt,GRA,Apartment,5,5,243.3,Unfurnished,1,7,2904777.29
+Ibadan,Ring Road,Detached house,5,6,279.7,Furnished,1,34,5869144.97
+Ibadan,Ring Road,Detached house,2,4,126.8,Unfurnished,1,2,1529938.2
+Abuja,Kubwa,Bungalow,5,5,268.8,Unfurnished,1,25,3593759.74
+Ibadan,Akobo,Apartment,3,4,165.9,Semi-furnished,1,12,2109248.84
+Lagos,Yaba,Apartment,4,5,209.8,Semi-furnished,1,4,3467010.52
+Ibadan,Ring Road,Duplex,4,6,164.6,Unfurnished,0,9,3620521.82
+Abuja,Gwarinpa,Apartment,3,3,202.3,Unfurnished,0,30,2034264.55
+Port Harcourt,Rumuola,Detached house,3,4,184.0,Unfurnished,1,17,4306059.0
+Abuja,Gwarinpa,Duplex,4,4,202.9,Semi-furnished,0,30,4264147.56
+Port Harcourt,Peter Odili,Detached house,4,4,176.4,Furnished,1,5,5860780.76
+Ibadan,Bodija,Apartment,3,5,140.2,Semi-furnished,0,1,2348722.02
+Lagos,Surulere,Detached house,2,2,140.1,Unfurnished,1,18,3936676.1
+Lagos,Ajah,Apartment,1,2,90.1,Unfurnished,1,31,1679533.27
+Port Harcourt,Rumuola,Detached house,5,6,209.5,Unfurnished,1,29,4608457.68
+Abuja,Kubwa,Apartment,3,5,159.5,Furnished,1,18,3086484.62
+Ibadan,Akobo,Apartment,1,2,127.2,Semi-furnished,1,21,1514251.19
+Abuja,Maitama,Duplex,2,4,127.9,Furnished,1,9,4397994.5
+Port Harcourt,GRA,Apartment,3,4,184.7,Unfurnished,0,23,1993984.45
+Lagos,Ajah,Detached house,4,6,237.8,Unfurnished,0,1,5799539.81
+Lagos,Yaba,Apartment,1,3,82.8,Semi-furnished,1,25,1736399.92
+Abuja,Maitama,Apartment,4,6,248.4,Semi-furnished,1,13,3258638.26
+Port Harcourt,Rumuola,Apartment,4,6,189.8,Unfurnished,1,16,2500243.25
+Port Harcourt,GRA,Apartment,2,2,137.9,Semi-furnished,1,1,1912259.96
+Port Harcourt,Rumuola,Duplex,5,7,203.1,Unfurnished,1,34,4639431.33
+Ibadan,Bodija,Bungalow,2,4,138.5,Unfurnished,1,6,2054490.69
+Lagos,Ajah,Apartment,1,3,92.3,Unfurnished,1,25,1575208.3
+Port Harcourt,Rumuola,Detached house,1,3,125.5,Semi-furnished,0,4,3311028.36
+Port Harcourt,Peter Odili,Bungalow,1,1,124.9,Semi-furnished,1,5,2144743.31
+Port Harcourt,Peter Odili,Apartment,5,5,249.3,Unfurnished,1,34,3032011.9
+Lagos,Surulere,Detached house,5,5,207.2,Furnished,1,12,7170425.14
+Abuja,Gwarinpa,Apartment,3,4,185.4,Unfurnished,0,31,1797319.65
+Lagos,Lekki,Apartment,4,5,179.5,Unfurnished,1,0,2489575.56
+Lagos,Surulere,Apartment,2,3,122.3,Semi-furnished,1,20,2563838.85
