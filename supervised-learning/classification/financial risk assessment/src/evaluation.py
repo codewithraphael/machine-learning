@@ -26,10 +26,17 @@ def evaluate_model(name, pipe, X_train, X_test, y_train, y_test):
         average='macro',
         zero_division=0
     )
-    report = classification_report(y_test, y_pred)
+    report = classification_report(y_test, y_pred, zero_division=0)
     cm = confusion_matrix(y_test, y_pred)
-    skf = StratifiedKFold(n_splits=5, shuffle=True, random_state=42)
-    cv = cross_val_score(pipe, X_train, y_train, cv=skf, scoring='roc_auc_ovr')
+    skf = StratifiedKFold(n_splits=3, shuffle=True, random_state=42)
+    cv = cross_val_score(
+        pipe,
+        X_train,
+        y_train,
+        cv=skf,
+        scoring='roc_auc_ovr',
+        n_jobs=1
+    )
 
 
     y_proba = None
@@ -37,19 +44,21 @@ def evaluate_model(name, pipe, X_train, X_test, y_train, y_test):
     roc_score = None
     feature_importance_df = None
 
-    try:
-        if hasattr(pipe, 'predict_proba'):
-            y_proba = pipe.predict_proba(X_test)
+    if hasattr(pipe, 'predict_proba'):
+        y_proba = pipe.predict_proba(X_test)
+        class_count = len(set(y_test))
+        if class_count == 2:
+            roc_score = roc_auc_score(
+                y_test,
+                y_proba[:, 1]
+            )
+        elif class_count > 2:
             roc_score = roc_auc_score(
                 y_test,
                 y_proba,
                 multi_class='ovr',
                 average='weighted'
             )
-    except Exception as e:
-        print(f'Error occurred while calculating ROC-AUC: {e}')
-        y_proba = None
-        roc_score = None
 
     try:
         if hasattr(pipe, 'decision_function'):
@@ -58,20 +67,20 @@ def evaluate_model(name, pipe, X_train, X_test, y_train, y_test):
         print(f'Error occurred while calculating decision scores: {e}')
         decision_scores = None
 
-    try:
-        if hasattr(pipe, 'feature_importances_'):
+    model = pipe.steps[-1][1] if hasattr(pipe, 'steps') else pipe
+    if hasattr(model, 'feature_importances_'):
+        if hasattr(pipe, 'steps') and len(pipe.steps) > 1:
+            feature_names = pipe[:-1].get_feature_names_out()
+        else:
             feature_names = getattr(
                 X_train,
                 'columns',
                 [f'feature_{idx}' for idx in range(X_train.shape[1])]
             )
-            feature_importance_df = pd.DataFrame({
-                'feature': feature_names,
-                'importance': pipe.feature_importances_
-            }).sort_values('importance', ascending=False)
-    except Exception as e:
-        print(f'Error occurred while evaluating pipe: {e}')
-        feature_importance_df = None
+        feature_importance_df = pd.DataFrame({
+            'feature': feature_names,
+            'importance': model.feature_importances_
+        }).sort_values('importance', ascending=False)
 
 
 
