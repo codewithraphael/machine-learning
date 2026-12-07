@@ -9,3 +9,12 @@ body {
     font: 16px/1.5 system-ui, sans-serif;
 }
 
+.container {
+    max-width: 680px;
+    margin: 40px auto;
+    padding: 28px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px #14213d12;
+}
+
