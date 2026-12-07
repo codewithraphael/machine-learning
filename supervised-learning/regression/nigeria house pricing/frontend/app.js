@@ -12,7 +12,7 @@ form.addEventListener("submit", async (event) => {
   try {
     const response = await fetch(API_URL, {
       method: "POST",
-      headers: {"Content-Type": "application/json"},
+      headers: { "Content-Type": "application/json" },
       body: JSON.stringify(values)
     });
     const body = await response.json();
