@@ -2,19 +2,116 @@
     box-sizing: border-box;
 }
 
+:root {
+    color-scheme: light;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #202b2a;
+    background: #f3f6f4;
+}
+
 body {
+    min-height: 100vh;
     margin: 0;
-    background: #f3f5f9;
-    color: #172033;
-    font: 16px/1.5 system-ui, sans-serif;
+    padding: 48px 20px;
 }
 
 .container {
-    max-width: 680px;
-    margin: 40px auto;
-    padding: 28px;
-    background: white;
+    width: min(100%, 620px);
+    margin: 0 auto;
+    padding: clamp(24px, 5vw, 44px);
+    background: #fff;
+    border: 1px solid #e4eae6;
     border-radius: 16px;
-    box-shadow: 0 8px 30px #14213d12;
+    box-shadow: 0 16px 48px rgb(25 48 38 / 7%);
 }
 
+h1 {
+    margin: 0;
+    color: #183c32;
+    font-size: clamp(1.7rem, 5vw, 2.15rem);
+    letter-spacing: -0.04em;
+}
+
+.muted {
+    margin: 10px 0 30px;
+    color: #687571;
+    line-height: 1.5;
+}
+
+#riskForm {
+    display: flex;
+    flex-direction: column;
+}
+
+#riskForm label {
+    margin-top: 16px;
+    color: #34443f;
+    font-size: 0.92rem;
+    font-weight: 600;
+}
+
+#riskForm > input,
+#riskForm select {
+    width: 100%;
+    min-height: 46px;
+    margin-top: 7px;
+    padding: 10px 12px;
+    color: #202b2a;
+    background: #fbfcfb;
+    border: 1px solid #d6dfda;
+    border-radius: 8px;
+    font: inherit;
+    transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+#riskForm select {
+    display: block;
+}
+
+#riskForm > input:focus,
+#riskForm select:focus {
+    outline: none;
+    border-color: #35836a;
+    box-shadow: 0 0 0 3px rgb(53 131 106 / 14%);
+}
+
+#riskForm button {
+    min-height: 48px;
+    margin-top: 28px;
+    padding: 12px 18px;
+    color: #fff;
+    background: #246b54;
+    border: 0;
+    border-radius: 8px;
+    font: inherit;
+    font-weight: 650;
+    cursor: pointer;
+    transition: background-color 150ms ease, transform 150ms ease;
+}
+
+#riskForm button:hover {
+    background: #1c5845;
+}
+
+#riskForm button:active {
+    transform: translateY(1px);
+}
+
+#riskForm button:focus-visible {
+    outline: 3px solid rgb(53 131 106 / 35%);
+    outline-offset: 3px;
+}
+
+#result {
+    margin-top: 20px;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .container {
+        border-radius: 12px;
+    }
+}
