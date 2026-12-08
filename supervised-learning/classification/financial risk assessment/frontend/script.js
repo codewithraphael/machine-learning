@@ -11,4 +11,19 @@ form.addEventListener("submit", async (event) => {
         return;
       }
     }
+
+    result.textContent = "Assessing risk…";
+    try {
+        const response = await fetch(API_URL, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(values)
+        });
+        const body = await response.json();
+        if (!response.ok) throw new Error(body.detail || "Request failed");
+        result.textContent = `Risk Assessment: ${body.risk_assessment} · Model ${body.model_version}. ${body.disclaimer}`;
+    }
+    catch (error) {
+        result.textContent = `Error: ${error.message}. Check that the API is running.`;
+    }
 });
