@@ -7,7 +7,6 @@
         <link rel="stylesheet" href="styles.css">
     </head>
 
-    </body>
         <div class="container">
             <h1>Financial Risk Assessment</h1>
 
@@ -15,10 +14,10 @@
 
             <form id="riskForm">
 
-                <label>Age</label>
+                <label for="age">Age</label>
                 <input type="number" id="age" name="age" required>
 
-                <label> Gender
+                <label for="gender"> Gender
                     <select name="gender">
                         <option>Male</option>
                         <option>Female</option>
@@ -26,7 +25,7 @@
                     </select>
                 </label>
 
-                <label> Education Level
+                <label for="education_level"> Education Level
                     <select name="education_level">
                         <option>Bachelor's</option>
                         <option>High School</option>
@@ -35,7 +34,7 @@
                     </select>
                 </label>
 
-                <label> Marital Status
+                <label for="marital_status"> Marital Status
                     <select name="marital_status">
                         <option>Single</option>
                         <option>Married</option>
@@ -44,16 +43,16 @@
                     </select>
                 </label>
                 
-                <label>Income</label>
+                <label for="income">Income</label>
                 <input type="number" id="income" name="income" required>
 
-                <label>Credit Score</label>
+                <label for="crdeit_score">Credit Score</label>
                 <input type="number" id="credit_score" name="credit_score" required>
 
-                <label>Loan Amount</label>
+                <label for="loan_amount">Loan Amount</label>
                 <input type="number" id="loan_amount" name="loan_amount" required>
 
-                <label> Loan Purpose
+                <label for="loan_purpose"> Loan Purpose
                     <select name="loan_purpose">
                         <option>Personal</option>
                         <option>Home</option>
@@ -62,7 +61,7 @@
                     </select>
                 </label>
 
-                <label> Employment Status
+                <label for="employment_status"> Employment Status
                     <select name="employment_status">
                         <option>Employed</option>
                         <option>Self-Employed</option>
@@ -70,10 +69,10 @@
                     </select>
                 </label>
 
-                <label>Years at Current Job</label>
-                <input type="number" id="year_at_current_job" name="year_at_current_job" min="0" max="20" required>
+                <label for="years_at_current_job">Years at Current Job</label>
+                <input type="number" id="years_at_current_job" name="years_at_current_job" min="0" max="20" required>
 
-                <label>Payment History
+                <label for="payment_history">Payment History
                     <select name="payment_history">
                         <option>Good</option>
                         <option>Excellent</option>
@@ -82,22 +81,25 @@
                     </select>
                 </label>
 
-                <label>Death to Income Ratio</label>
+                <label for="death_to_income_ratio">Death to Income Ratio</label>
                 <input type="number" id="death_to_income_ratio" name="death_to_income_ratio" required>
 
-                <label>Assets Value</label>
+                <label for="assets_value">Assets Value</label>
                 <input type="number" id="assets_value" name="assets_value" required>
 
-                <label>Number of Dependents</label>
+                <label for="number_of_dependents">Number of Dependents</label>
                 <input type="number" id="number_of_dependents" name="number_of_dependents" required>
 
-                <label>City</label>
+                <label for="city">City</label>
                 <input type="text" id="city" name="city" required>
 
-                <label>Country</label>
+                <label for="state">State</label>
+                <input type="text" id="state" name="state" required>
+
+                <label for="country">Country</label>
                 <input type="text" id="country" name="country" required>
 
-                <label> Previous Defaults
+                <label for="previous_defaults"> Previous Defaults
                     <select name="previous_defaults">
                         <option>1</option>
                         <option>2</option>
@@ -108,7 +110,7 @@
 
                 </label>
 
-                <label> Marital Status Change
+                <label for="marital_status_change"> Marital Status Change
                     <select name="marital_status_change">
                         <option>1</option>
                         <option>2</option>
@@ -119,8 +121,9 @@
                 <button type="submit">Assess Risk</button>
             </form>
 
-            <div id="result", aria-live="polite"></div>
+            <section id="result", aria-live="polite"></section>
         </div>
 
         <script src="script.js"></script>
+    </body>
 </html
