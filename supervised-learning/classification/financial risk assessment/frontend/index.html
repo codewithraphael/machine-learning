@@ -7,6 +7,7 @@
         <link rel="stylesheet" href="styles.css">
     </head>
 
+    <body>
         <div class="container">
             <h1>Financial Risk Assessment</h1>
 
@@ -44,13 +45,13 @@
                 </label>
                 
                 <label for="income">Income</label>
-                <input type="number" id="income" name="income" required>
+                <input type="number" id="income" name="income" step="any" required>
 
-                <label for="crdeit_score">Credit Score</label>
-                <input type="number" id="credit_score" name="credit_score" required>
+                <label for="credit_score">Credit Score</label>
+                <input type="number" id="credit_score" name="credit_score" step="any" required>
 
                 <label for="loan_amount">Loan Amount</label>
-                <input type="number" id="loan_amount" name="loan_amount" required>
+                <input type="number" id="loan_amount" name="loan_amount" step="any" required>
 
                 <label for="loan_purpose"> Loan Purpose
                     <select name="loan_purpose">
@@ -81,11 +82,11 @@
                     </select>
                 </label>
 
-                <label for="death_to_income_ratio">Death to Income Ratio</label>
-                <input type="number" id="death_to_income_ratio" name="death_to_income_ratio" required>
+                <label for="debt_to_income_ratio">Debt-to-Income Ratio</label>
+                <input type="number" id="debt_to_income_ratio" name="debt_to_income_ratio" step="any" required>
 
                 <label for="assets_value">Assets Value</label>
-                <input type="number" id="assets_value" name="assets_value" required>
+                <input type="number" id="assets_value" name="assets_value" step="any" required>
 
                 <label for="number_of_dependents">Number of Dependents</label>
                 <input type="number" id="number_of_dependents" name="number_of_dependents" required>
@@ -121,7 +122,7 @@
                 <button type="submit">Assess Risk</button>
             </form>
 
-            <section id="result", aria-live="polite"></section>
+            <section id="result" aria-live="polite" role="status"></section>
         </div>
 
         <script src="script.js"></script>
