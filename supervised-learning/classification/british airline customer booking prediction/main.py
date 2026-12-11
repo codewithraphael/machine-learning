@@ -1,0 +1,39 @@
+from src.configs.config import (
+    BASE_DIR,
+    MODEL_DIR,
+    DATA_DIR,
+    PLOTS_DIR,
+    CAT_COLS,
+    NUM_COLS,
+    TARGET_COL,
+    REQUIRED_COLS,
+    RANDOM_STATE,
+    TEST_SIZE,
+    VAL_SIZE
+)
+
+from src.data.ingestion import load_data
+from src.data.validation import validate_data
+from src.data.eda import eda
+from src.data.visualization import visualize_data
+from src.data.cleaning import clean_data
+from src.data.preprocessing import preprocess_data
+
+
+from src.models.selection import select_features
+from src.models.train import train_model
+from src.models.evaluate import evaluate_model
+
+
+def main():
+
+    pass
+
+
+
+
+
+
+
+if __name__ == "__main__":
+    main()
