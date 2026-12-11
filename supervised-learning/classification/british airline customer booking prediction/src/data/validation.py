@@ -10,6 +10,7 @@ def validate_data(data: pd.DataFrame, required_cols: list = REQUIRED_COLS) -> No
         required_cols (list): List of required column names.
 
     Returns:
+        None
         
     """
 
