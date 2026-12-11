@@ -6,7 +6,7 @@ from pydantic import BaseModel
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-MODEL_PATH = BASE_DIR / "models" / "best_multiclass_model.joblib"
+MODEL_PATH = BASE_DIR / "models" / "xgboost_classifier.joblib"
 
 
 app = FastAPI()
