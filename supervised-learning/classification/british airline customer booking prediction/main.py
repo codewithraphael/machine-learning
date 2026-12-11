@@ -25,6 +25,9 @@ from src.models.train import train_model
 from src.models.evaluate import evaluate_model
 
 
+import warnings; warnings.filterwarnings("ignore")
+
+
 def main():
 
     pass
