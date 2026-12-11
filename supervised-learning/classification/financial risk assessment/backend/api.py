@@ -2,6 +2,7 @@ import pandas as pd
 import numpy as np
 import joblib
 from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from pathlib import Path
 
@@ -10,6 +11,13 @@ MODEL_PATH = BASE_DIR / "models" / "xgboost_classifier.joblib"
 
 
 app = FastAPI()
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["null"],
+    allow_origin_regex=r"^https?://(localhost|127\.0\.0\.1)(:\d+)?$",
+    allow_methods=["GET", "POST"],
+    allow_headers=["Content-Type"],
+)
 
 model = joblib.load(MODEL_PATH)
 
@@ -17,7 +25,7 @@ class FinancialRiskAssessment(BaseModel):
     age: int
     gender: str
     education_level: str
-    martial_status: str
+    marital_status: str
     income: float
     credit_score: float
     loan_amount: float
