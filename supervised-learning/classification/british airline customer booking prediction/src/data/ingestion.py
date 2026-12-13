@@ -1,13 +1,13 @@
 import pandas as pd
 
-def load_data(path: str) -> pd.DataFrame:
+def load_data(filepath) -> pd.DataFrame:
 
 
     '''
     data loading function
 
     Args:
-        path (str): path to the data file
+        filepath (str): path to the data file
 
     checks:
         - if the file exists at the given path
@@ -18,15 +18,13 @@ def load_data(path: str) -> pd.DataFrame:
 
     '''
 
-    try:
 
-        if not path.exists():
-            raise FileNotFoundError(f"File not found at {path}")
-        else:
-            data = pd.read_csv(path)
-
-    except Exception as e:
-        print(f"An error occurred while loading the data: {e}")
+    if not filepath.exists():
         
+        raise FileNotFoundError(f"File not found at {filepath}")
+    else:
+
+        data = pd.read_csv(filepath)
+
 
     return data
