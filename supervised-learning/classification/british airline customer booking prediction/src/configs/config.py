@@ -1,12 +1,11 @@
 from pathlib import Path
 
-BASE_DIR = Path(__file__).resolve().parent.parent.parent
+BASE_DIR = Path(__file__).parents[2]
+DATA_DIR = BASE_DIR / 'dataset' / 'raw' / 'customer_booking.csv'
 MODEL_DIR = BASE_DIR / 'artifacts' / 'models'
-DATA_DIR = BASE_DIR / 'data' / 'raw' / 'customer_booking.csv'
 PLOTS_DIR  = BASE_DIR / 'outputs' / 'plots'
 
 MODEL_DIR.mkdir(exist_ok=True, parents=True)
-DATA_DIR.mkdir(exist_ok=True, parents=True)
 PLOTS_DIR.mkdir(exist_ok=True, parents=True)
 
 CAT_COLS = [
