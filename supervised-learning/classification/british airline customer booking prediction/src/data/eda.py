@@ -11,6 +11,7 @@ def eda(data: pd.DataFrame) -> None:
         - dataset information
         - missing values
         - duplicate records
+        - summary statistics
 
     args:
         data (pd.DataFrame)
