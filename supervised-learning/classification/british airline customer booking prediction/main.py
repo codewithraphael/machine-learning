@@ -15,14 +15,14 @@ from src.configs.config import (
 from src.data.ingestion import load_data
 from src.data.validation import validate_data
 from src.data.eda import eda
-from src.data.visualization import visualize_data
-from src.data.cleaning import clean_data
-from src.data.preprocessing import preprocess_data
+#from src.data.visualization import visualize_data
+#from src.data.cleaning import clean_data
+#from src.data.preprocessing import preprocess_data
 
 
-from src.models.selection import select_features
-from src.models.train import train_model
-from src.models.evaluate import evaluate_model
+#from src.models.selection import select_features
+#from src.models.train import train_model
+#from src.models.evaluate import evaluate_model
 
 
 import warnings; warnings.filterwarnings("ignore")
@@ -30,7 +30,9 @@ import warnings; warnings.filterwarnings("ignore")
 
 def main():
 
-    pass
+    data = load_data(DATA_DIR)
+    validate_data(data)
+    eda(data)
 
 
 
