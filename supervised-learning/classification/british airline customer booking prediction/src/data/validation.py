@@ -1,11 +1,16 @@
 import pandas as pd
 
-from configs.config import REQUIRED_COLS
+from src.configs.config import REQUIRED_COLS
 
 
 def validate_data(data: pd.DataFrame, required_cols: list = REQUIRED_COLS) -> None:
     """
     Validate the input data against the required columns.
+
+    checks:
+        - if dataset is empty
+        - missing columns in required columns of the dataset
+        - missing values in each columns
 
     Args:
         data (pd.DataFrame): The input data to validate.
@@ -17,14 +22,13 @@ def validate_data(data: pd.DataFrame, required_cols: list = REQUIRED_COLS) -> No
     """
 
     if data.empty:
-        raise ValueError("The input data is empty.")
+        raise ValueError("dataset cannot be empty.")
 
     missing_cols = [col for col in required_cols if col not in data.columns]
 
-
-    for col in required_cols:
-        if col not in data.columns:
-            raise ValueError(f"Missing required column: {col}")
-
     if missing_cols:
         raise ValueError(f"Missing required columns: {missing_cols}")
+
+    for col in required_cols:
+        if data[col].isnull().any:
+            print(f'Missing Values found in {col}')
