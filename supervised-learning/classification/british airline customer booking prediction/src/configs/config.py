@@ -31,10 +31,10 @@ TARGET_COL = 'booking_complete'
 
 REQUIRED_COLS =[
     'sales_channel',
-    'trip_types',
+    'trip_type',
     'flight_day',
     'route',
-    'booking_origin'
+    'booking_origin',
     'num_passengers',
     'purchase_lead',
     'length_of_stay',
