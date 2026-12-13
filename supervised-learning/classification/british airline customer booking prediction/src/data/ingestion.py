@@ -24,7 +24,7 @@ def load_data(filepath) -> pd.DataFrame:
         raise FileNotFoundError(f"File not found at {filepath}")
     else:
 
-        data = pd.read_csv(filepath)
+        data = pd.read_csv(filepath, encoding="ISO-8859-1")
 
 
     return data
