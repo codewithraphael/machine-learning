@@ -65,10 +65,11 @@ def handle_outliers(data: pd.DataFrame) -> pd.DataFrame:
     for col in data.select_dtypes(include=[np.number]).columns:
         mask = data[(data[col] < lower_bound[col]) & (data[col] > upper_bound[col])]
         count = mask.sum()
-        print(f'\n ==== {col} - OUTLIERS ==== \n {count} | '
-              f'bounds: {lower_bound[col]:.2f},  {upper_bound[col]:.2f} |'
-              f'actual_min: {data[col].min():.2f}, actual_max: {data[col].max():.2f}')
-        
+        if count > 0:
+            print(f'\n ==== {col} - OUTLIERS ==== \n {count} | '
+                f'bounds: {lower_bound[col]:.2f},  {upper_bound[col]:.2f} |'
+                f'actual_min: {data[col].min():.2f}, actual_max: {data[col].max():.2f}')
+            
 
     plt.figure(figsize=(15, 10))
 
