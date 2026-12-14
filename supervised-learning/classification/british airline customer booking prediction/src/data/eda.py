@@ -43,6 +43,7 @@ def handle_outliers(data: pd.DataFrame) -> pd.DataFrame:
     """
         Handle outliers in the dataset using the IQR method.
         Visualize outliers
+        Normalize outliers using log transformation
 
         Args:
             data (pd.DataFrame): The input data to handle outliers.
@@ -72,6 +73,7 @@ def handle_outliers(data: pd.DataFrame) -> pd.DataFrame:
                 f'actual_min: {data[col].min():.2f}, actual_max: {data[col].max():.2f}')
             
 
+    '''Visualizing outliers'''
     plt.figure(figsize=(15, 10))
 
     outliers = data.select_dtypes(include=[np.number])
@@ -82,4 +84,15 @@ def handle_outliers(data: pd.DataFrame) -> pd.DataFrame:
     plt.tight_layout()
     plt.savefig(PLOTS_DIR / 'outliers_boxplot.png')
     plt.close()
+
+
+
+def transform_outliers(data: pd.DataFrame) -> pd.DataFrame:
+
+    ''' Applying Log transformation to normalize the data'''
+    
+    data['length_of_stay'] = np.log1p(data['length_of_stay'])
+    data['purchase_lead'] = np.log1p(data['purchase_lead'])
+
+    return data
 
