@@ -16,9 +16,12 @@ def train_models(x_train, y_train):
     models = {
         'LOGISTIC REGRESSION': LogisticRegression(
             class_weight='balanced',
+            max_iter=1000,
             random_state=RANDOM_STATE
         ),
         'RANDOMFOREST CLASSIFIER': RandomForestClassifier(
+            n_estimators=200,
+            class_weight='balanced',
             random_state=RANDOM_STATE
         ),
         'DECISION TREE CLASSIFIER': DecisionTreeClassifier(
