@@ -37,7 +37,11 @@ def train_models(x_train, y_train):
             [
                 (
                     'smote',
-                    SMOTE
+                    SMOTE(
+                        sampling_strategy='auto',
+                        random_state=RANDOM_STATE,
+                        k_neighbors=5
+                    )
                 ),
                 (
                     'model',
