@@ -6,7 +6,7 @@ import seaborn as sns; sns.set_theme()
 from src.configs.config import PLOTS_DIR
 
 
-def eda(data: pd.DataFrame) -> None:
+def eda(data: pd.DataFrame) -> pd.DataFrame:
 
     '''
     explanatory data analysis
@@ -22,7 +22,7 @@ def eda(data: pd.DataFrame) -> None:
         data (pd.DataFrame)
 
     returns:
-        None
+        pd.DataFrame
     '''
 
     print('='*100)
@@ -38,8 +38,13 @@ def eda(data: pd.DataFrame) -> None:
     print(f'\n ==== DUPLICATE VALUES ==== \n {data.duplicated().sum()}')
     print(f'\n ==== SUMMARY STATISTICS ==== \n {data.describe()}')
 
+    data.drop_duplicates(inplace=True)
 
-def handle_outliers(data: pd.DataFrame) -> None:
+    return data
+
+
+def handle_outliers(data: pd.DataFrame) -> pd.DataFrame:
+
     """
         Handle outliers in the dataset using the IQR method.
         Visualize outliers
@@ -93,5 +98,4 @@ def transform_outliers(data: pd.DataFrame) -> pd.DataFrame:
     data['length_of_stay'] = np.log1p(data['length_of_stay'])
     data['purchase_lead'] = np.log1p(data['purchase_lead'])
 
-    return data 
-
+    return data
