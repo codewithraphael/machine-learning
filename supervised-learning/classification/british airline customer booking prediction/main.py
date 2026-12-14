@@ -28,10 +28,8 @@ from src.data.visualization import (
 )
 
 from src.data.preprocessing import preprocess_data
-
-
-#from src.models.selection import select_features
-#from src.models.train import train_model
+from src.models.selection import split_features
+from src.models.train import train_model
 #from src.models.evaluate import evaluate_model
 
 
@@ -49,6 +47,10 @@ def main():
     plot_heatmap(num_col)
 
     preprocessor = preprocess_data()
+
+    x_train, x_test, y_train, y_test = split_features(data)
+    trained_models = train_model(x_train, y_train)
+
 
 
 
