@@ -1,0 +1,52 @@
+from imblearn.over_sampling import SMOTE
+from imblearn.pipeline import Pipeline as imbpipeline
+
+from sklearn.linear_model import LogisticRegression
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.tree import DecisionTreeClassifier
+from sklearn.neighbors import KNeighborsClassifier
+
+from xgboost import XGBClassifier
+
+from src.configs.config import RANDOM_STATE
+
+
+def train_models(x_train, y_train):
+
+    models = {
+        'LOGISTIC REGRESSION': LogisticRegression(
+            class_weight='balanced',
+            random_state=RANDOM_STATE
+        ),
+        'RANDOMFOREST CLASSIFIER': RandomForestClassifier(
+            random_state=RANDOM_STATE
+        ),
+        'DECISION TREE CLASSIFIER': DecisionTreeClassifier(
+            random_state=RANDOM_STATE
+        ),
+        'KNEIGHBORS CLASSIFIER': KNeighborsClassifier(
+            n_neighbors=5
+        ),
+        'XGBOOST CLASSIFIER': XGBClassifier()
+    }
+
+    trained_models = {}
+
+    for name, model in models.items():
+        pipe = imbpipeline(
+            [
+                (
+                    'smote',
+                    SMOTE
+                ),
+                (
+                    'model',
+                    model
+                )
+            ]
+        )
+
+        pipe.fit(x_train, y_train)
+        trained_models[name] = pipe
+
+    return trained_models
