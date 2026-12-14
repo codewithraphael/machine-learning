@@ -19,11 +19,14 @@ from src.data.eda import (
     handle_outliers,
     transform_outliers
 )
+
+from src.data.cleaning import transform_outliers
+
 from src.data.visualization import (
     plot_pairplot,
     plot_heatmap
 )
-#from src.data.cleaning import clean_data
+
 #from src.data.preprocessing import preprocess_data
 
 
