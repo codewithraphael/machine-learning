@@ -30,5 +30,5 @@ def validate_data(data: pd.DataFrame, required_cols: list = REQUIRED_COLS) -> No
         raise ValueError(f"Missing required columns: {missing_cols}")
 
     for col in required_cols:
-        if data[col].isnull().any:
+        if data[col].isnull().any():
             print(f'Missing Values found in {col}')
