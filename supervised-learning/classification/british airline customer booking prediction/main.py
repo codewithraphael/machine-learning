@@ -14,7 +14,11 @@ from src.configs.config import (
 
 from src.data.ingestion import load_data
 from src.data.validation import validate_data
-from src.data.eda import eda, handle_outliers
+from src.data.eda import (
+    eda,
+    handle_outliers,
+    transform_outliers
+)
 #from src.data.visualization import visualize_data
 #from src.data.cleaning import clean_data
 #from src.data.preprocessing import preprocess_data
@@ -34,6 +38,7 @@ def main():
     validate_data(data)
     eda(data)
     handle_outliers(data)
+    data = transform_outliers(data)
 
 
 
