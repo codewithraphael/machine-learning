@@ -27,7 +27,7 @@ from src.data.visualization import (
     plot_heatmap
 )
 
-#from src.data.preprocessing import preprocess_data
+from src.data.preprocessing import preprocess_data
 
 
 #from src.models.selection import select_features
@@ -48,7 +48,7 @@ def main():
     num_col = plot_pairplot(data)
     plot_heatmap(num_col)
 
-
+    preprocessor = preprocess_data()
 
 
 
