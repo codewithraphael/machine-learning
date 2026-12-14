@@ -19,7 +19,10 @@ from src.data.eda import (
     handle_outliers,
     transform_outliers
 )
-from src.data.visualization import visualize_data
+from src.data.visualization import (
+    plot_pairplot,
+    plot_heatmap
+)
 #from src.data.cleaning import clean_data
 #from src.data.preprocessing import preprocess_data
 
@@ -39,7 +42,8 @@ def main():
     data = eda(data)
     handle_outliers(data)
     data = transform_outliers(data)
-    visualize_data(data)
+    num_col = plot_pairplot(data)
+    plot_heatmap(num_col)
 
 
 
