@@ -28,10 +28,15 @@ def evaluate_models(x_train, x_test, y_train, y_test, name, pipe):
         scoring='roc_auc'
     )
 
-    y_prob = None
+    roc = None
     desc_func = None
     feature_importances = None
 
     try:
         if hasattr(pipe, 'predict_proba'):
             y_prob = pipe.predict_proba(x_test)[:, 1]
+            roc = roc_auc_score(y_test, y_prob)
+    except Exception as e:
+        raise ValueError
+
+    
