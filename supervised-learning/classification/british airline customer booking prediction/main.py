@@ -19,7 +19,7 @@ from src.data.eda import (
     handle_outliers,
     transform_outliers
 )
-#from src.data.visualization import visualize_data
+from src.data.visualization import visualize_data
 #from src.data.cleaning import clean_data
 #from src.data.preprocessing import preprocess_data
 
@@ -36,9 +36,10 @@ def main():
 
     data = load_data(DATA_DIR)
     validate_data(data)
-    eda(data)
+    data = eda(data)
     handle_outliers(data)
     data = transform_outliers(data)
+    visualize_data(data)
 
 
 
