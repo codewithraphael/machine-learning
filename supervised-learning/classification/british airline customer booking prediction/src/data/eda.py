@@ -42,6 +42,7 @@ def eda(data: pd.DataFrame) -> None:
 def handle_outliers(data: pd.DataFrame) -> pd.DataFrame:
     """
         Handle outliers in the dataset using the IQR method.
+        Visualize outliers
 
         Args:
             data (pd.DataFrame): The input data to handle outliers.
