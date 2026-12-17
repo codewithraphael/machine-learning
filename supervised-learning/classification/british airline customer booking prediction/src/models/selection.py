@@ -7,7 +7,7 @@ from src.configs.config import TARGET_COL, RANDOM_STATE, TEST_SIZE
 
 def split_features(data: pd.DataFrame) -> pd.DataFrame:
 
-    x = data.drop(TARGET_COL)
+    x = data.drop(TARGET_COL, axis=1)
     y = data[TARGET_COL]
 
     x_train, x_test, y_train, y_test = train_test_split(
