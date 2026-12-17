@@ -16,8 +16,7 @@ from src.data.ingestion import load_data
 from src.data.validation import validate_data
 from src.data.eda import (
     eda,
-    handle_outliers,
-    transform_outliers
+    handle_outliers
 )
 
 from src.data.cleaning import transform_outliers
@@ -29,8 +28,8 @@ from src.data.visualization import (
 
 from src.data.preprocessing import preprocess_data
 from src.models.selection import split_features
-from src.models.train import train_model
-#from src.models.evaluate import evaluate_model
+from src.models.train import train_models
+from src.models.evaluate import evaluate_models
 
 
 import warnings; warnings.filterwarnings("ignore")
@@ -49,7 +48,10 @@ def main():
     preprocessor = preprocess_data()
 
     x_train, x_test, y_train, y_test = split_features(data)
-    trained_models = train_model(x_train, y_train)
+    trained_models = train_models(x_train, y_train)
+
+    for name, pipe in trained_models.items():
+        evaluate_models(x_train, x_test, y_train, y_test, name, pipe)
 
 
 
