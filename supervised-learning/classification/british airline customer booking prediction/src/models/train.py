@@ -11,7 +11,7 @@ from xgboost import XGBClassifier
 from src.configs.config import RANDOM_STATE
 
 
-def train_models(x_train, y_train):
+def train_models(x_train, y_train, preprocessor):
 
     models = {
         'LOGISTIC REGRESSION': LogisticRegression(
@@ -46,6 +46,12 @@ def train_models(x_train, y_train):
                         k_neighbors=5
                     )
                 ),
+
+                (
+                    'preprocessor',
+                    preprocessor
+                ),
+
                 (
                     'model',
                     model
