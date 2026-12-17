@@ -48,7 +48,7 @@ def main():
     preprocessor = preprocess_data()
 
     x_train, x_test, y_train, y_test = split_features(data)
-    trained_models = train_models(x_train, y_train)
+    trained_models = train_models(x_train, y_train, preprocessor)
 
     for name, pipe in trained_models.items():
         evaluate_models(x_train, x_test, y_train, y_test, name, pipe)
