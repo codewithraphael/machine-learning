@@ -38,6 +38,12 @@ def train_models(x_train, y_train, preprocessor):
     for name, model in models.items():
         pipe = imbpipeline(
             [
+
+                (
+                    'preprocessor',
+                    preprocessor
+                ),
+
                 (
                     'smote',
                     SMOTE(
@@ -45,11 +51,6 @@ def train_models(x_train, y_train, preprocessor):
                         random_state=RANDOM_STATE,
                         k_neighbors=5
                     )
-                ),
-
-                (
-                    'preprocessor',
-                    preprocessor
                 ),
 
                 (
