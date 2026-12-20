@@ -93,10 +93,7 @@ def train_models(x_train, y_train, preprocessor):
             mlflow.sklearn.log_model(
                 pipe,
                 name='model',
-                skops_trusted_types=[
-                    'imblearn.over_sampling._smote.base.SMOTE',
-                    'imblearn.pipeline.Pipeline'
-                ]
+                serialization_format='pickle'
             )
 
             trained_models[name] = pipe
