@@ -1,3 +1,5 @@
+import time
+
 from src.configs.config import (
     BASE_DIR,
     MODEL_DIR,
@@ -9,7 +11,7 @@ from src.configs.config import (
     REQUIRED_COLS,
     RANDOM_STATE,
     TEST_SIZE,
-    VAL_SIZE
+    THRESHOLD
 )
 
 from src.data.ingestion import load_data
@@ -48,10 +50,15 @@ def main():
     preprocessor = preprocess_data()
 
     x_train, x_test, y_train, y_test = split_features(data)
+
     trained_models = train_models(x_train, y_train, preprocessor)
 
     for name, pipe in trained_models.items():
+        start_pred = time.time()
         evaluate_models(x_train, x_test, y_train, y_test, name, pipe)
+        pred_time = time.time() - start_pred
+        print(f'Evaluation Time:{pred_time:.4f} seconds')
+
 
 
 
