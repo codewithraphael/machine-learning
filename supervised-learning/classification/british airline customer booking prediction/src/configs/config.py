@@ -10,7 +10,7 @@ PLOTS_DIR.mkdir(exist_ok=True, parents=True)
 
 CAT_COLS = [
     'sales_channel',
-    'trip_types',
+    'trip_type',
     'flight_day',
     'route',
     'booking_origin'
@@ -48,4 +48,4 @@ REQUIRED_COLS =[
 
 RANDOM_STATE = 42
 TEST_SIZE = 0.25
-VAL_SIZE = 0.25
+THRESHOLD = 0.3
