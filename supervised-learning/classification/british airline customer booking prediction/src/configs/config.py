@@ -8,6 +8,7 @@ MLRUNS_DIR = BASE_DIR / 'mlruns' / 'artifacts'
 
 MODEL_DIR.mkdir(exist_ok=True, parents=True)
 PLOTS_DIR.mkdir(exist_ok=True, parents=True)
+MLRUNS_DIR.mkdir(exist_ok=True, parents=True)
 
 CAT_COLS = [
     'sales_channel',
