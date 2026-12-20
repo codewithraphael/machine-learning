@@ -54,10 +54,8 @@ def main():
     trained_models = train_models(x_train, y_train, preprocessor)
 
     for name, pipe in trained_models.items():
-        start_pred = time.time()
         evaluate_models(x_train, x_test, y_train, y_test, name, pipe)
-        pred_time = time.time() - start_pred
-        print(f'Evaluation Time:{pred_time:.4f} seconds')
+
 
 
 
