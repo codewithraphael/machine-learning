@@ -2,13 +2,15 @@ from imblearn.over_sampling import SMOTE
 from imblearn.pipeline import Pipeline as imbpipeline
 
 from sklearn.linear_model import LogisticRegression
-from sklearn.ensemble import RandomForestClassifier
+from sklearn.ensemble import RandomForestClassifier, GradientBoostingClassifier
 from sklearn.tree import DecisionTreeClassifier
 from sklearn.neighbors import KNeighborsClassifier
 
 from xgboost import XGBClassifier
 
-from src.configs.config import RANDOM_STATE
+import mlflow
+
+from src.configs.config import RANDOM_STATE 
 
 
 def train_models(x_train, y_train, preprocessor):
@@ -21,7 +23,13 @@ def train_models(x_train, y_train, preprocessor):
         ),
         'RANDOMFOREST CLASSIFIER': RandomForestClassifier(
             n_estimators=200,
+            criterion='gini',
+            min_samples_leaf=1,
+            max_features='sqrt',
             class_weight='balanced',
+            random_state=RANDOM_STATE
+        ),
+        'GRADIENT BOOSTING CLASSIFIER': GradientBoostingClassifier(
             random_state=RANDOM_STATE
         ),
         'DECISION TREE CLASSIFIER': DecisionTreeClassifier(
@@ -61,6 +69,7 @@ def train_models(x_train, y_train, preprocessor):
         )
 
         pipe.fit(x_train, y_train)
+
         trained_models[name] = pipe
 
     return trained_models
