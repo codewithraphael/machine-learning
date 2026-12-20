@@ -10,7 +10,7 @@ from xgboost import XGBClassifier
 
 import mlflow
 
-from src.configs.config import RANDOM_STATE 
+from src.configs.config import RANDOM_STATE , MLRUNS_DIR
 
 
 def train_models(x_train, y_train, preprocessor):
@@ -68,8 +68,17 @@ def train_models(x_train, y_train, preprocessor):
             ]
         )
 
-        pipe.fit(x_train, y_train)
+        with mlflow.run():
 
-        trained_models[name] = pipe
+            mlflow.set_tracking_uri(
+                MLRUNS_DIR
+            )
+            mlflow.set_experiment(
+                'British Airline Customer Booking Prediction'
+            )   
+
+            pipe.fit(x_train, y_train)
+
+            trained_models[name] = pipe
 
     return trained_models
