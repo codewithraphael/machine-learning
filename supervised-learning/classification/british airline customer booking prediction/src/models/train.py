@@ -9,11 +9,15 @@ from sklearn.neighbors import KNeighborsClassifier
 from xgboost import XGBClassifier
 
 import mlflow
+import mlflow.sklearn
 
 from src.configs.config import RANDOM_STATE , MLRUNS_DIR
 
 
 def train_models(x_train, y_train, preprocessor):
+    
+    mlflow.set_tracking_uri(MLRUNS_DIR.resolve().as_uri())
+    mlflow.set_experiment('British Airline Customer Booking Prediction')
 
     models = {
         'LOGISTIC REGRESSION': LogisticRegression(
@@ -38,7 +42,12 @@ def train_models(x_train, y_train, preprocessor):
         'KNEIGHBORS CLASSIFIER': KNeighborsClassifier(
             n_neighbors=5
         ),
-        'XGBOOST CLASSIFIER': XGBClassifier()
+        'XGBOOST CLASSIFIER': XGBClassifier(
+            n_estimator=200,
+            max_depth=5,
+            learning_rate=0.1,
+            random_state = RANDOM_STATE
+        )
     }
 
     trained_models = {}
@@ -68,16 +77,11 @@ def train_models(x_train, y_train, preprocessor):
             ]
         )
 
-        with mlflow.run():
-
-            mlflow.set_tracking_uri(
-                MLRUNS_DIR
-            )
-            mlflow.set_experiment(
-                'British Airline Customer Booking Prediction'
-            )   
-
+        with mlflow.start_run(run_name=name):
             pipe.fit(x_train, y_train)
+
+            mlflow.log_params(model.get_params())
+            mlflow.sklearn.log_model(pipe, name='model')
 
             trained_models[name] = pipe
 
