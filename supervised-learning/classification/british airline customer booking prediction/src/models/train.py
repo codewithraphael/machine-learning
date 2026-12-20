@@ -16,8 +16,17 @@ from src.configs.config import RANDOM_STATE , MLRUNS_DIR
 
 def train_models(x_train, y_train, preprocessor):
     
-    mlflow.set_tracking_uri(MLRUNS_DIR.resolve().as_uri())
-    mlflow.set_experiment('British Airline Customer Booking Prediction')
+    MLRUNS_DIR.mkdir(parents=True, exist_ok=True)
+    tracking_db = MLRUNS_DIR.parent / 'mlflow.db'
+    mlflow.set_tracking_uri(f'sqlite:///{tracking_db.as_posix()}')
+
+    experiment_name = 'British Airline Customer Booking Prediction'
+    if mlflow.get_experiment_by_name(experiment_name) is None:
+        mlflow.create_experiment(
+            experiment_name,
+            artifact_location=MLRUNS_DIR.resolve().as_uri()
+        )
+    mlflow.set_experiment(experiment_name)
 
     models = {
         'LOGISTIC REGRESSION': LogisticRegression(
@@ -81,7 +90,14 @@ def train_models(x_train, y_train, preprocessor):
             pipe.fit(x_train, y_train)
 
             mlflow.log_params(model.get_params())
-            mlflow.sklearn.log_model(pipe, name='model')
+            mlflow.sklearn.log_model(
+                pipe,
+                name='model',
+                skops_trusted_types=[
+                    'imblearn.over_sampling._smote.base.SMOTE',
+                    'imblearn.pipeline.Pipeline'
+                ]
+            )
 
             trained_models[name] = pipe
 
