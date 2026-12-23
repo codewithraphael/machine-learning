@@ -1,0 +1,483 @@
+====================================================================================================
+                                        BRITISH AIRLINE CUSTOMER BOOKING PREDICTION
+====================================================================================================
+   num_passengers sales_channel  trip_type  purchase_lead  ...  wants_preferred_seat  wants_in_flight_meals flight_duration booking_complete
+0               2      Internet  RoundTrip            262  ...                     0                      0            5.52                0
+1               1      Internet  RoundTrip            112  ...                     0                      0            5.52                0
+2               2      Internet  RoundTrip            243  ...                     1                      0            5.52                0
+3               1      Internet  RoundTrip             96  ...                     0                      1            5.52                0
+4               2      Internet  RoundTrip             68  ...                     0                      1            5.52                0
+5               1      Internet  RoundTrip              3  ...                     0                      1            5.52                0
+6               3      Internet  RoundTrip            201  ...                     0                      1            5.52                0
+7               2      Internet  RoundTrip            238  ...                     0                      1            5.52                0
+8               1      Internet  RoundTrip             80  ...                     0                      1            5.52                0
+9               1        Mobile  RoundTrip            378  ...                     0                      0            5.52                0
+
+[10 rows x 14 columns]
+
+ ==== SHAPE OF DATASET ====
+ (50000, 14)
+
+ ==== DATASET INFORMATION ====
+
+<class 'pandas.DataFrame'>
+RangeIndex: 50000 entries, 0 to 49999
+Data columns (total 14 columns):
+ #   Column                 Non-Null Count  Dtype
+---  ------                 --------------  -----
+ 0   num_passengers         50000 non-null  int64
+ 1   sales_channel          50000 non-null  str
+ 2   trip_type              50000 non-null  str
+ 3   purchase_lead          50000 non-null  int64
+ 4   length_of_stay         50000 non-null  int64
+ 5   flight_hour            50000 non-null  int64
+ 6   flight_day             50000 non-null  str
+ 7   route                  50000 non-null  str
+ 8   booking_origin         50000 non-null  str
+ 9   wants_extra_baggage    50000 non-null  int64
+ 10  wants_preferred_seat   50000 non-null  int64
+ 11  wants_in_flight_meals  50000 non-null  int64
+ 12  flight_duration        50000 non-null  float64
+ 13  booking_complete       50000 non-null  int64
+dtypes: float64(1), int64(8), str(5)
+memory usage: 7.0 MB
+None
+
+ ==== MISSING VALUES ====
+ num_passengers           0
+sales_channel            0
+trip_type                0
+purchase_lead            0
+length_of_stay           0
+flight_hour              0
+flight_day               0
+route                    0
+booking_origin           0
+wants_extra_baggage      0
+wants_preferred_seat     0
+wants_in_flight_meals    0
+flight_duration          0
+booking_complete         0
+dtype: int64
+
+ ==== DUPLICATE VALUES ====
+ 719
+
+ ==== SUMMARY STATISTICS ====
+        num_passengers  purchase_lead  length_of_stay  flight_hour  ...  wants_preferred_seat  wants_in_flight_meals  flight_duration  booking_complete
+count    50000.000000   50000.000000     50000.00000  50000.00000  ...          50000.000000           50000.000000     50000.000000      50000.000000
+mean         1.591240      84.940480        23.04456      9.06634  ...              0.296960               0.427140         7.277561          0.149560
+std          1.020165      90.451378        33.88767      5.41266  ...              0.456923               0.494668         1.496863          0.356643
+min          1.000000       0.000000         0.00000      0.00000  ...              0.000000               0.000000         4.670000          0.000000
+25%          1.000000      21.000000         5.00000      5.00000  ...              0.000000               0.000000         5.620000          0.000000
+50%          1.000000      51.000000        17.00000      9.00000  ...              0.000000               0.000000         7.570000          0.000000
+75%          2.000000     115.000000        28.00000     13.00000  ...              1.000000               1.000000         8.830000          0.000000
+max          9.000000     867.000000       778.00000     23.00000  ...              1.000000               1.000000         9.500000          1.000000
+
+[8 rows x 9 columns]
+
+ ==== LOWER BOUND ====
+ num_passengers            -0.500
+purchase_lead           -120.000
+length_of_stay           -29.500
+flight_hour               -7.000
+wants_extra_baggage       -1.500
+wants_preferred_seat      -1.500
+wants_in_flight_meals     -1.500
+flight_duration            0.805
+booking_complete           0.000
+dtype: float64
+
+ ==== UPPER BOUND ====
+ num_passengers             3.500
+purchase_lead            256.000
+length_of_stay            62.500
+flight_hour               25.000
+wants_extra_baggage        2.500
+wants_preferred_seat       2.500
+wants_in_flight_meals      2.500
+flight_duration           13.645
+booking_complete           0.000
+dtype: float64
+
+ ==== num_passengers - OUTLIERS ====
+ num_passengers             0
+sales_channel
+trip_type
+purchase_lead              0
+length_of_stay             0
+flight_hour                0
+flight_day
+route
+booking_origin
+wants_extra_baggage        0
+wants_preferred_seat       0
+wants_in_flight_meals      0
+flight_duration          0.0
+booking_complete           0
+dtype: object | bounds: -0.50,  3.50 |actual_min: 1.00, actual_max: 9.00
+
+ ==== purchase_lead - OUTLIERS ====
+ num_passengers             0
+sales_channel
+trip_type
+purchase_lead              0
+length_of_stay             0
+flight_hour                0
+flight_day
+route
+booking_origin
+wants_extra_baggage        0
+wants_preferred_seat       0
+wants_in_flight_meals      0
+flight_duration          0.0
+booking_complete           0
+dtype: object | bounds: -120.00,  256.00 |actual_min: 0.00, actual_max: 867.00
+
+ ==== length_of_stay - OUTLIERS ====
+ num_passengers             0
+sales_channel
+trip_type
+purchase_lead              0
+length_of_stay             0
+flight_hour                0
+flight_day
+route
+booking_origin
+wants_extra_baggage        0
+wants_preferred_seat       0
+wants_in_flight_meals      0
+flight_duration          0.0
+booking_complete           0
+dtype: object | bounds: -29.50,  62.50 |actual_min: 0.00, actual_max: 778.00
+
+ ==== flight_hour - OUTLIERS ====
+ num_passengers             0
+sales_channel
+trip_type
+purchase_lead              0
+length_of_stay             0
+flight_hour                0
+flight_day
+route
+booking_origin
+wants_extra_baggage        0
+wants_preferred_seat       0
+wants_in_flight_meals      0
+flight_duration          0.0
+booking_complete           0
+dtype: object | bounds: -7.00,  25.00 |actual_min: 0.00, actual_max: 23.00
+
+ ==== wants_extra_baggage - OUTLIERS ====
+ num_passengers             0
+sales_channel
+trip_type
+purchase_lead              0
+length_of_stay             0
+flight_hour                0
+flight_day
+route
+booking_origin
+wants_extra_baggage        0
+wants_preferred_seat       0
+wants_in_flight_meals      0
+flight_duration          0.0
+booking_complete           0
+dtype: object | bounds: -1.50,  2.50 |actual_min: 0.00, actual_max: 1.00
+
+ ==== wants_preferred_seat - OUTLIERS ====
+ num_passengers             0
+sales_channel
+trip_type
+purchase_lead              0
+length_of_stay             0
+flight_hour                0
+flight_day
+route
+booking_origin
+wants_extra_baggage        0
+wants_preferred_seat       0
+wants_in_flight_meals      0
+flight_duration          0.0
+booking_complete           0
+dtype: object | bounds: -1.50,  2.50 |actual_min: 0.00, actual_max: 1.00
+
+ ==== wants_in_flight_meals - OUTLIERS ====
+ num_passengers             0
+sales_channel
+trip_type
+purchase_lead              0
+length_of_stay             0
+flight_hour                0
+flight_day
+route
+booking_origin
+wants_extra_baggage        0
+wants_preferred_seat       0
+wants_in_flight_meals      0
+flight_duration          0.0
+booking_complete           0
+dtype: object | bounds: -1.50,  2.50 |actual_min: 0.00, actual_max: 1.00
+
+ ==== flight_duration - OUTLIERS ====
+ num_passengers             0
+sales_channel
+trip_type
+purchase_lead              0
+length_of_stay             0
+flight_hour                0
+flight_day
+route
+booking_origin
+wants_extra_baggage        0
+wants_preferred_seat       0
+wants_in_flight_meals      0
+flight_duration          0.0
+booking_complete           0
+dtype: object | bounds: 0.81,  13.64 |actual_min: 4.67, actual_max: 9.50
+
+ ==== booking_complete - OUTLIERS ====
+ num_passengers             0
+sales_channel
+trip_type
+purchase_lead              0
+length_of_stay             0
+flight_hour                0
+flight_day
+route
+booking_origin
+wants_extra_baggage        0
+wants_preferred_seat       0
+wants_in_flight_meals      0
+flight_duration          0.0
+booking_complete           0
+dtype: object | bounds: 0.00,  0.00 |actual_min: 0.00, actual_max: 1.00
+================================================================================
+
+LOGISTIC REGRESSION
+================================================================================
+
+ ===== TRAINING SCORE =====
+ 0.737
+
+ ===== TEST SCORE (ACCURACY) =====
+ 0.718
+
+ ===== PREDICTION PROBABILITIES =====
+ [0.20843845 0.42115982 0.30563787 ... 0.68793412 0.58484926 0.16870704]
+
+ ===== RECEIVER OPERATING CHARACTERISTICS CURVE SCORE =====
+ 0.776338806487761
+
+ ===== DECISION SCORES =====
+ [-1.33436385 -0.31801401 -0.82059266 ...  0.79047877  0.34271248
+ -1.59481852]
+
+ ===== FEATURE IMPORTANCES =====
+ feature importances not available for this model
+
+ ===== CROSS VALIDATION SCORE =====
+ [0.79868763 0.78175397 0.77952286 0.76901351 0.7843529 ]
+
+ ===== CONFUSION MATRIX =====
+ [[7565 2908]
+ [ 571 1277]]
+
+ ===== CLASSIFICATION REPORT =====
+               precision    recall  f1-score   support
+
+           0       0.93      0.72      0.81     10473
+           1       0.31      0.69      0.42      1848
+
+    accuracy                           0.72     12321
+   macro avg       0.62      0.71      0.62     12321
+weighted avg       0.84      0.72      0.75     12321
+
+================================================================================
+
+RANDOMFOREST CLASSIFIER
+================================================================================
+
+ ===== TRAINING SCORE =====
+ 1.000
+
+ ===== TEST SCORE (ACCURACY) =====
+ 0.837
+
+ ===== PREDICTION PROBABILITIES =====
+ [0.15 0.28 0.02 ... 0.21 0.16 0.18]
+
+ ===== RECEIVER OPERATING CHARACTERISTICS CURVE SCORE =====
+ 0.760810342860615
+
+ ===== FEATURE IMPORTANCES =====
+ feature importances not available for this model
+
+ ===== CROSS VALIDATION SCORE =====
+ [0.77560569 0.76825657 0.76992448 0.76448514 0.76304266]
+
+ ===== CONFUSION MATRIX =====
+ [[9955  518]
+ [1491  357]]
+
+ ===== CLASSIFICATION REPORT =====
+               precision    recall  f1-score   support
+
+           0       0.87      0.95      0.91     10473
+           1       0.41      0.19      0.26      1848
+
+    accuracy                           0.84     12321
+   macro avg       0.64      0.57      0.59     12321
+weighted avg       0.80      0.84      0.81     12321
+
+================================================================================
+
+GRADIENT BOOSTING CLASSIFIER
+================================================================================
+
+ ===== TRAINING SCORE =====
+ 0.813
+
+ ===== TEST SCORE (ACCURACY) =====
+ 0.807
+
+ ===== PREDICTION PROBABILITIES =====
+ [0.31387587 0.21210404 0.13008553 ... 0.35960404 0.40586529 0.1346999 ]
+
+ ===== RECEIVER OPERATING CHARACTERISTICS CURVE SCORE =====
+ 0.7515521514196679
+
+ ===== DECISION SCORES =====
+ [-0.78206096 -1.31228917 -1.9002027  ... -0.57708312 -0.38108478
+ -1.86002701]
+
+ ===== FEATURE IMPORTANCES =====
+ feature importances not available for this model
+
+ ===== CROSS VALIDATION SCORE =====
+ [0.7729934  0.75401175 0.76512566 0.74811359 0.74938299]
+
+ ===== CONFUSION MATRIX =====
+ [[9326 1147]
+ [1235  613]]
+
+ ===== CLASSIFICATION REPORT =====
+               precision    recall  f1-score   support
+
+           0       0.88      0.89      0.89     10473
+           1       0.35      0.33      0.34      1848
+
+    accuracy                           0.81     12321
+   macro avg       0.62      0.61      0.61     12321
+weighted avg       0.80      0.81      0.80     12321
+
+================================================================================
+
+DECISION TREE CLASSIFIER
+================================================================================
+
+ ===== TRAINING SCORE =====
+ 1.000
+
+ ===== TEST SCORE (ACCURACY) =====
+ 0.784
+
+ ===== PREDICTION PROBABILITIES =====
+ [0. 1. 0. ... 0. 0. 0.]
+
+ ===== RECEIVER OPERATING CHARACTERISTICS CURVE SCORE =====
+ 0.5920614046509205
+
+ ===== FEATURE IMPORTANCES =====
+ feature importances not available for this model
+
+ ===== CROSS VALIDATION SCORE =====
+ [0.5915298  0.5839106  0.58697242 0.5878234  0.58821936]
+
+ ===== CONFUSION MATRIX =====
+ [[9069 1404]
+ [1260  588]]
+
+ ===== CLASSIFICATION REPORT =====
+               precision    recall  f1-score   support
+
+           0       0.88      0.87      0.87     10473
+           1       0.30      0.32      0.31      1848
+
+    accuracy                           0.78     12321
+   macro avg       0.59      0.59      0.59     12321
+weighted avg       0.79      0.78      0.79     12321
+
+================================================================================
+
+KNEIGHBORS CLASSIFIER
+================================================================================
+
+ ===== TRAINING SCORE =====
+ 0.751
+
+ ===== TEST SCORE (ACCURACY) =====
+ 0.618
+
+ ===== PREDICTION PROBABILITIES =====
+ [0.8 0.8 0.  ... 0.8 1.  0. ]
+
+ ===== RECEIVER OPERATING CHARACTERISTICS CURVE SCORE =====
+ 0.6667539349793719
+
+ ===== FEATURE IMPORTANCES =====
+ feature importances not available for this model
+
+ ===== CROSS VALIDATION SCORE =====
+ [0.67411563 0.67762829 0.66240791 0.67311474 0.6638791 ]
+
+ ===== CONFUSION MATRIX =====
+ [[6411 4062]
+ [ 649 1199]]
+
+ ===== CLASSIFICATION REPORT =====
+               precision    recall  f1-score   support
+
+           0       0.91      0.61      0.73     10473
+           1       0.23      0.65      0.34      1848
+
+    accuracy                           0.62     12321
+   macro avg       0.57      0.63      0.53     12321
+weighted avg       0.81      0.62      0.67     12321
+
+================================================================================
+
+XGBOOST CLASSIFIER
+================================================================================
+
+ ===== TRAINING SCORE =====
+ 0.851
+
+ ===== TEST SCORE (ACCURACY) =====
+ 0.839
+
+ ===== PREDICTION PROBABILITIES =====
+ [0.20530479 0.11674294 0.07243481 ... 0.20495816 0.23975989 0.10290941]
+
+ ===== RECEIVER OPERATING CHARACTERISTICS CURVE SCORE =====
+ 0.7708589093041972
+
+ ===== FEATURE IMPORTANCES =====
+ feature importances not available for this model
+
+ ===== CROSS VALIDATION SCORE =====
+ [0.78982745 0.77392379 0.78060597 0.76915502 0.77329626]
+
+ ===== CONFUSION MATRIX =====
+ [[9993  480]
+ [1509  339]]
+
+ ===== CLASSIFICATION REPORT =====
+               precision    recall  f1-score   support
+
+           0       0.87      0.95      0.91     10473
+           1       0.41      0.18      0.25      1848
+
+    accuracy                           0.84     12321
+   macro avg       0.64      0.57      0.58     12321
+weighted avg       0.80      0.84      0.81     12321
