@@ -81,10 +81,6 @@ mlartifacts/
 *.keras
 *.onnx
 
-# Datasets
-data/raw/
-data/interim/
-
 # Environment / secrets
 .env
 secrets.yaml
