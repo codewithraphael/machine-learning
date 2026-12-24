@@ -32,6 +32,7 @@ from src.data.preprocessing import preprocess_data
 from src.models.selection import split_features
 from src.models.train import train_models
 from src.models.evaluate import evaluate_models
+from src.models.eval_plots import evaluation_plots
 
 
 import warnings; warnings.filterwarnings("ignore")
@@ -55,6 +56,9 @@ def main():
 
     for name, pipe in trained_models.items():
         metrics, y_pred, y_prob = evaluate_models(x_train, x_test, y_train, y_test, name, pipe)
+
+    for name, pipe in trained_models.items():
+        evaluation_plots(trained_models, x_test, y_test)
 
 
 
