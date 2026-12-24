@@ -91,7 +91,7 @@ def train_models(x_train, y_train, preprocessor):
             mlflow.log_params(model.get_params())
             mlflow.sklearn.log_model(
                 pipe,
-                name='model',
+                name=(f'{name}_model').replace(' ', '_').lower().strip(),
                 serialization_format='pickle'
             )
 
