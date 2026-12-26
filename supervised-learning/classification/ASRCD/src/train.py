@@ -27,7 +27,16 @@ def train_model(x_train, y_train, pipe, tune=False):
             search = GridSearchCV(
                 estimator= pipe,
                 param_grid={
+                    'tfidf__ngram_range': [
+                        (1, 1),
+                        (1, 2)
+                    ],
+                    'tfidf__min_df': [
+                        1,
+                        2
+                    ],
                     'classifier__C': [
+                        0.01,
                         0.1,
                         1.0,
                         3.0,
