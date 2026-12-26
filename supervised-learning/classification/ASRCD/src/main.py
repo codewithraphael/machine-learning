@@ -47,6 +47,7 @@ def main():
             print(f'{target}: best params {best_params}')
 
         evaluate_model(pipe, x_train, x_test, y_train, y_test, target_name=target)
+        pipe.fit(data[TEXT_COLUMN].astype(str), data[target].astype(str))
         trained_models[target] = pipe
 
     save_model(trained_models)
